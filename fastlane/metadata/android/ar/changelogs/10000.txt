@@ -1,0 +1,1 @@
+Initial release with localized Arabic support, roof pitch protractor, and material takeoff.

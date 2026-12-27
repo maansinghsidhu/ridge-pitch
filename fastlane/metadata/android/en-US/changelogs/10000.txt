@@ -1,0 +1,1 @@
+Initial 1.0.0 release: Interactive roof pitch protractor canvas, CameraX optical pitch reticle + Quick Settings Tile, full shingle/underlayment/flashing takeoff, IRC 1:150 & 1:300 NFA ventilation balancer, CSV/PDF exports, and optional AI photo parser.

@@ -1,0 +1,3 @@
+• Lokalisierte deutsche Benutzeroberfläche für Dachneigung, Schindelpakete und IRC-Belüftung
+• Verbesserte Unterstützung für Kaltregionen mit doppelter Trauf-Eissperre
+• Leistungsoptimierungen für CameraX-Neigungsmessung und Material-Stücklisten

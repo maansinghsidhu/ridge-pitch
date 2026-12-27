@@ -1,0 +1,1 @@
+Versión inicial con goniómetro de pendiente offline, cálculos de paquetes de tejas, metraje NFA de cumbrera, exportaciones CSV y soporte opcional para Gemini AI y sincronización en la nube Pro.

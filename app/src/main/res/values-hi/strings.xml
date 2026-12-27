@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation & Top HUD -->
+    <string name="nav_pitch_facets">पitch</string> <!-- pitch/दाल -->
+    <string name="nav_takeoff_nfa">टेकऑफ़</string>
+    <string name="nav_jobs_quotes">कोट्स</string>
+    <string name="nav_sync_pro">सिंक और प्रो</string>
+    <string name="badge_pro">प्रो</string>
+    <string name="badge_free">फ्री</string>
+    <string name="cd_open_camera_reticle">CameraX ऑप्टिकल पिच रेटिकल खोलें</string>
+
+    <!-- Quick Settings Tile, Shortcuts & Glance Widget -->
+    <string name="tile_sight_pitch">छत की पिच देखें</string>
+    <string name="shortcut_sight_short">पिच देखें</string>
+    <string name="shortcut_sight_long">कैमरे से छत की पिच देखें</string>
+    <string name="shortcut_gable_short">नया गेबल</string>
+    <string name="shortcut_gable_long">नया गेबल रूफ टेकऑफ़</string>
+    <string name="widget_name">RidgePitch टेकऑफ़ कार्ड</string>
+    <string name="widget_description">सक्रिय छत पिच, मल्टीप्लायर, स्क्वायर और शिंगल बंडल दिखाता है।</string>
+    <string name="widget_tap_open">वर्कबेंच खोलने के लिए टैप करें</string>
+
+    <!-- Pitch & Facets Workbench -->
+    <string name="label_pitch_protractor">रूफ पिच प्रोटेक्टर</string>
+    <string name="cd_pitch_protractor_canvas">इंटरएक्टिव रूफ पिच प्रोटेक्टर वर्तमान में 12 पर %1$s है</string>
+    <string name="action_sight_pitch">पिच देखें</string>
+    <string name="cd_decrease_pitch">पिच को आधे यूनिट से कम करें</string>
+    <string name="cd_increase_pitch">पिच को आधे यूनिट से बढ़ाएं</string>
+    <string name="section_roof_presets">त्वरित छत प्रीसेट</string>
+    <string name="preset_gable">गेबल 24x40</string>
+    <string name="preset_hip">हिप 30x48</string>
+    <string name="preset_valley">वैली विंग</string>
+    <string name="preset_gambrel">गैम्ब्रेल बार्न</string>
+    <string name="action_ai_parse">AI फोटो स्पेसिफिकेशन</string>
+    <string name="action_ai_parse_pro">AI स्पेसिफिकेशन (प्रो)</string>
+    <string name="section_shingle_spec">शिंगल सिस्टम और वेस्ट</string>
+    <string name="shingle_architectural">आर्किटेक्चरल (3/sq)</string>
+    <string name="shingle_three_tab">3-टैब (3/sq)</string>
+    <string name="shingle_designer">डिजाइनर (4/sq)</string>
+    <string name="label_waste_factor">वेस्ट भत्ता: %1$d%%</string>
+    <string name="action_auto_waste">ऑटो वेस्ट</string>
+    <string name="label_double_ice_eave">कोल्ड-क्लाइमेट डबल आइस ईव</string>
+    <string name="sub_double_ice_eave">सभी ईव्स पर 6 फीट आइस और वाटर बैरियर लागू करता है</string>
+    <string name="section_roof_facets">रूफ फेसेट्स (%1$d)</string>
+    <string name="action_add_facet">फेसेट जोड़ें</string>
+    <string name="empty_facets_title">अभी तक कोई रूफ फेसेट नहीं जोड़ा गया</string>
+    <string name="empty_facets_body">एक मानक गेबल प्रीसेट लोड करें या अपना पहला छत प्लेन जोड़ें।</string>
+    <string name="cd_edit_facet">रूफ फेसेट संपादित करें</string>
+    <string name="cd_delete_facet">रूफ फेसेट हटाएं</string>
+
+    <!-- CameraX Optical Reticle -->
+    <string name="reticle_title">ड्राइववे ऑप्टिकल पिच रेटिकल</string>
+    <string name="camera_fallback_title">सेंसर झुकाव मोड</string>
+    <string name="camera_fallback_body">लाइव गेबल फ्रेमिंग ओवरले करने के लिए कैमरा अनुमति दें, या लाइव लेवल रेटिकल का उपयोग करके ढलान देखें।</string>
+    <string name="action_enable_camera">कैमरा सक्षम करें</string>
+    <string name="cd_close">बंद करें</string>
+    <string name="reticle_sensor_live">एक्सीलरोमीटर रेटिकल लाइव</string>
+    <string name="reticle_manual_trim">मैनुअल रेटिकल ट्रिम</string>
+    <string name="action_manual_trim">मैनुअल ट्रिम</string>
+    <string name="action_use_sensor">सेंसर का उपयोग करें</string>
+    <string name="action_lock_pitch">लॉक %1$s/12 पिच</string>
+
+    <!-- Takeoff & IRC Ventilation Workbench -->
+    <string name="kpi_gross_squares">सकल स्क्वायर</string>
+    <string name="kpi_net_sq">शुद्ध %1$s sq</string>
+    <string name="kpi_field_bundles">फ़ील्ड बंडल</string>
+    <string name="kpi_cap_bundles">+%1$d रिज कैप bdl</string>
+    <string name="section_material_bom">सामग्री टेकऑफ़ सूची</string>
+    <string name="bom_field_shingles">फ़ील्ड शिंगल्स</string>
+    <string name="bom_hip_ridge_cap">हिप और रिज कैप</string>
+    <string name="bom_starter_strip">स्टार्टर स्ट्रिप</string>
+    <string name="bom_ice_water">आइस और वाटर शील्ड</string>
+    <string name="bom_synthetic_underlayment">सिंथेटिक अंडरलेमेंट</string>
+    <string name="bom_drip_edge">10-ft ड्रिप एज</string>
+    <string name="bom_valley_flashing">10-ft W-वैली फ्लैशिंग</string>
+    <string name="bom_coil_nails">1-1/4 in कॉइल नेल्स</string>
+    <string name="unit_bundles">%1$d bdl</string>
+    <string name="unit_rolls">%1$d रोल</string>
+    <string name="unit_sticks">%1$d स्टिक</string>
+    <string name="unit_boxes">%1$d बॉक्स</string>
+    <string name="section_irc_ventilation">IRC R806.2 NFA वेंटिलेशन</string>
+    <string name="vent_status_balanced">संतुलित</string>
+    <string name="vent_status_exhaust_deficit">एग्जॉस्ट की कमी</string>
+    <string name="vent_status_intake_deficit">इंटेक की कमी</string>
+    <string name="vent_status_both_deficit">इंटेक और एग्जॉस्ट कम</string>
+    <string name="vent_ratio_300">IRC 1:300</string>
+    <string name="vent_ratio_150">IRC 1:150</string>
+    <string name="vent_exhaust_readout">रिज एग्जॉस्ट: %1$d / %2$d sq in NFA</string>
+    <string name="vent_intake_readout">सोफिट इंटेक: %1$d / %2$d sq in NFA</string>
+    <string name="label_ridge_vent_ft">रिज वेंट: %1$d lin ft</string>
+    <string name="label_soffit_vent_ft">सोफिट वेंट: %1$d lin ft</string>
+    <string name="cd_decrease_ridge">रिज वेंट लंबाई घटाएं</string>
+    <string name="cd_increase_ridge">रिज वेंट लंबाई बढ़ाएं</string>
+    <string name="cd_decrease_soffit">सोफिट वेंट लंबाई घटाएं</string>
+    <string name="cd_increase_soffit">सोफिट वेंट लंबाई बढ़ाएं</string>
+    <string name="vent_recommended_ridge">अनुशंसित रिज वेंट रन: %1$d lin ft</string>
+    <string name="action_share_order">ऑर्डर साझा करें</string>
+    <string name="action_export_csv">CSV निर्यात करें</string>
+
+    <!-- Jobs & Quotes Workbench -->
+    <string name="section_job_details">निरीक्षण और क्लाइंट कोट</string>
+    <string name="field_job_title">प्रोजेक्ट शीर्षक</string>
+    <string name="field_client_name">क्लाइंट का नाम</string>
+    <string name="field_job_address">जॉब का पता</string>
+    <string name="action_save_estimate">जॉब सहेजें</string>
+    <string name="action_edit_rates">क्षेत्रीय दरें</string>
+    <string name="action_rates_pro">दरें (प्रो)</string>
+    <string name="section_good_better_best">अच्छा / बेहतर / सर्वश्रेष्ठ प्रस्ताव</string>
+    <string name="badge_steep_slope">स्टीप स्लोप दर</string>
+    <string name="badge_standard_slope">मानक ढलान</string>
+    <string name="tier_good_label">अच्छा • 3-टैब वैल्यू</string>
+    <string name="tier_better_label">बेहतर • आर्किटेक्चरल लैमिनेट</string>
+    <string name="tier_best_label">सर्वश्रेष्ठ • क्लास-4 इम्पैक्ट डिजाइनर</string>
+    <string name="tier_cost_breakdown">सामग्री $%1$d • श्रम $%2$d • टियर $%3$d</string>
+    <string name="tier_margin_label">%1$d%% मार्जिन</string>
+    <string name="section_margin_analytics">लागत बनाम मार्जिन एनालिटिक्स</string>
+    <string name="action_export_pdf">ब्रांडेड PDF प्रस्ताव निर्यात करें</string>
+    <string name="action_export_pdf_pro">ब्रांडेड PDF प्रस्ताव (प्रो)</string>
+    <string name="action_export_json">JSON निर्यात करें</string>
+    <string name="action_import_json">JSON आयात करें</string>
+    <string name="section_saved_inspections">सहेजे गए रूफ जॉब (%1$d)</string>
+    <string name="empty_saved_title">कोई सहेजा गया निरीक्षण नहीं</string>
+    <string name="empty_saved_body">इस टेकऑफ़ को ऑफ़लाइन संग्रहीत करने के लिए ऊपर जॉब सहेजें टैप करें।</string>
+    <string name="cd_delete_estimate">सहेजा गया रूफ जॉब हटाएं</string>
+
+    <!-- Dialogs & AI Parser -->
+    <string name="title_add_facet">रूफ फेसेट जोड़ें</string>
+    <string name="title_edit_facet">रूफ फेसेट संपादित करें</string>
+    <string name="field_facet_name">फेसेट का नाम</string>
+    <string name="field_facet_type">ज्यामिति प्रकार</string>
+    <string name="field_length_ft">लंबाई (ft)</string>
+    <string name="field_width_ft">चौड़ाई (ft)</string>
+    <string name="field_pitch_rise">पिच (/12)</string>
+    <string name="field_valley_ft">वैली (ft)</string>
+    <string name="field_hip_ft">हिप (ft)</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_save">सहेजें</string>
+    <string name="action_close">बंद करें</string>
+    <string name="ai_parser_title">AI छत और शिंगल पार्सर</string>
+    <string name="ai_parser_subtitle">फेसेट जटिलता और एक्सपोजर विनिर्देशों को वर्गीकृत करने के लिए एक एरियल रूफ स्क्रीनशॉट या शिंगल रैपर फोटो चुनें।</string>
+    <string name="action_pick_photo">फोटो चुनें</string>
+    <string name="action_ai_sample">नमूना स्कैन</string>
+    <string name="ai_analyzing">Gemini 2.5 Flash के साथ छत की फोटो का विश्लेषण किया जा रहा है…</string>
+    <string name="action_apply_ai_spec">टेकऑफ़ पर स्पेसिफिकेशन लागू करें</string>
+    <string name="title_regional_rates">क्षेत्रीय श्रम और टियर-ऑफ दरें</string>
+    <string name="field_material_sq_rate">आर्किटेक्चरल सामग्री ($/sq)</string>
+    <string name="field_labor_sq_rate">आधार श्रम ($/sq)</string>
+    <string name="field_tearoff_sq_rate">टियर-ऑफ ($/sq)</string>
+    <string name="field_tearoff_layers">टियर-ऑफ परतें (0-3)</string>
+    <string name="field_margin_pct" formatted="false">लक्ष्य सकल मार्जिन (%)</string>
+
+    <!-- Paywall & Billing -->
+    <string name="paywall_title">RidgePitch प्रो</string>
+    <string name="paywall_subtitle">AI एरियल/रैपर फोटो पार्सिंग, ब्रांडेड अच्छा/बेहतर/सर्वश्रेष्ठ PDF प्रस्ताव, क्षेत्रीय टियर-ऑफ मूल्य निर्धारण, और एन्क्रिप्टेड क्लाउड सिंक अनलॉक करें।</string>
+    <string name="pro_benefit_ai">Gemini 2.5 Flash एरियल रूफ और शिंगल रैपर फोटो पार्सर</string>
+    <string name="pro_benefit_pdf">क्लाइंट-तैयार अच्छा/बेहतर/सर्वश्रेष्ठ PDF छत प्रस्ताव</string>
+    <string name="pro_benefit_sync">Google साइन-इन के साथ मल्टी-डिवाइस क्लाउड सिंक</string>
+    <string name="pro_benefit_analytics">कस्टम टियर-ऑफ/श्रम दरें और मार्जिन एनालिटिक्स</string>
+    <string name="sku_yearly_title">प्रो वार्षिक</string>
+    <string name="sku_yearly_badge" formatted="false">सर्वोत्तम मूल्य • 44% बचाएं</string>
+    <string name="sku_monthly_title">प्रो मासिक</string>
+    <string name="sku_monthly_sub">लचीली जॉब-सीज़न एक्सेस</string>
+    <string name="sku_lifetime_title">प्रो लाइफटाइम</string>
+    <string name="sku_lifetime_sub">एक बार का अनलॉक, शून्य नवीनीकरण</string>
+    <string name="billing_pending_notice">भुगतान Google Play पुष्टि की प्रतीक्षा कर रहा है।</string>
+    <string name="debug_pro_preview_title">QA / डिबग प्रो पूर्वावलोकन</string>
+    <string name="debug_pro_preview_sub">ऑफ़लाइन परीक्षण के लिए अस्थायी रूप से प्रो टूल का पूर्वावलोकन करें</string>
+    <string name="action_restore_purchases">पुनर्स्थापित करें</string>
+
+    <!-- Sync & Settings Workbench -->
+    <string name="pro_status_active">RidgePitch प्रो सक्रिय</string>
+    <string name="pro_status_free">RidgePitch फ्री एस्टीमेटर</string>
+    <string name="pro_status_summary" formatted="false">ऑफ़लाइन पिच प्रोटेक्टर, शिंगल बंडल, NFA रिज-वेंट गणित, और CSV निर्यात हमेशा 100% निःशुल्क हैं।</string>
+    <string name="action_manage_pro">प्रो योजनाएं देखें</string>
+    <string name="action_upgrade_pro">प्रो में अपग्रेड करें</string>
+    <string name="section_cloud_sync">वैकल्पिक क्लाउड बैकअप और सिंक</string>
+    <string name="sync_signed_in_as">%1$s के रूप में साइन इन हैं</string>
+    <string name="sync_optional_ready">यदि आप मल्टी-डिवाइस Firestore बैकअप चाहते हैं तो ही Google से साइन इन करें।</string>
+    <string name="sync_offline_preview">ऑफ़लाइन मोड सक्रिय। सभी अनुमान आपके डिवाइस पर निजी रहते हैं।</string>
+    <string name="action_google_signin">Google साइन-इन</string>
+    <string name="action_sign_out">साइन आउट करें</string>
+    <string name="action_sync_now">अभी सिंक करें</string>
+    <string name="section_preferences">वर्कबेंच प्राथमिकताएं</string>
+    <string name="pref_dynamic_color">मटेरियल यू डायनेमिक कलर</string>
+    <string name="pref_dynamic_color_sub">स्लेट और कॉपर पैलेट के बजाय वॉलपेपर रंगों का उपयोग करें</string>
+    <string name="pref_double_ice">डिफ़ॉल्ट डबल आइस बैरियर</string>
+    <string name="pref_double_ice_sub">6 फीट ईव आइस-एंड-वाटर सुरक्षा के साथ नए जॉब शुरू करें</string>
+    <string name="pref_default_vent_code">डिफ़ॉल्ट IRC वेंटिलेशन कोड</string>
+    <string name="app_legal_footer">RidgePitch v%1$s • Northfield Software LTD</string>
+    <string name="action_privacy_policy">गोपनीयता नीति</string>
+</resources>

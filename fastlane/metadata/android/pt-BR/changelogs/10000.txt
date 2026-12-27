@@ -1,0 +1,1 @@
+Versão inicial com transferidor de inclinação offline, cálculos de pacotes de telhas, medição NFA de cumeeira, exportações CSV e suporte opcional ao Gemini AI e sincronização na nuvem Pro.

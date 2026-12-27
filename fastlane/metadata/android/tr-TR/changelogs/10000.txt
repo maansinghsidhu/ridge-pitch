@@ -1,0 +1,3 @@
+• Çatı eğimi, shingle paketleri ve IRC havalandırma için Türkçe arayüz desteği
+• Soğuk iklimler için çift kat saçak buz bariyeri iyileştirmeleri
+• CameraX optik retikül ve malzeme listesi için performans iyileştirmeleri

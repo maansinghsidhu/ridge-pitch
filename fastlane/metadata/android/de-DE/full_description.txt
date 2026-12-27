@@ -1,0 +1,14 @@
+Berechnen Sie Dachneigungsfaktoren, Schindelpakete, Eis- und Wassersperre, Unterlage, Bleche und den IRC-Firstlüftungsausgleich in Sekunden – offline, ohne Registrierung und ohne Werbung.
+
+HAUPTFUNKTIONEN (100% GRATIS):
+• Interaktiver Dachneigungs-Winkelmesser (2/12 bis 18/12) mit Multiplikator und Flächengeometrie
+• CameraX Optisches Neigungs-Fadenkreuz & Quick Settings Tile: Dachneigung direkt von der Einfahrt aus anvisieren
+• Vollständiges Material-Aufmaß: Quadratmeter, Schindelpakete, Firstkappen, Startstreifen, Eis- und Wassersperre, synthetische Unterlage, Traufblech, W-Kehlblech und Nägel
+• IRC R806.2 1:150 & 1:300 NFA Belüftungsprüfung: Firstlüftung gegen Traufzulüftung ausgleichen
+• Sofortige CSV-Bestellexporte & Jetpack Glance Start-Screen-Widget
+
+RIDGEPITCH PRO WERKZEUGE:
+• Gemini 2.5 Flash KI-Luftbild- & Schindelfoto-Parser über Fotopuauswahl
+• Kundenfertige PDF-Dachdeckerangebote mit Gut/Besser/Best Schindelstufen und Abrisskosten
+• Individuelle regionale Lohnsätze, Steildachzuschläge und Bruttomargen-Analysen
+• Optionaler Google-Login und geräteübergreifendes Cloud-Backup in Firestore

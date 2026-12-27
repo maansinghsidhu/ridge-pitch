@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation & Top HUD -->
+    <string name="nav_pitch_facets">الميل</string>
+    <string name="nav_takeoff_nfa">الحصر</string>
+    <string name="nav_jobs_quotes">العروض</string>
+    <string name="nav_sync_pro">المزامنة والاحترافي</string>
+    <string name="badge_pro">احترافي</string>
+    <string name="badge_free">مجاني</string>
+    <string name="cd_open_camera_reticle">فتح شبكة ميل الكاميرا البصرية</string>
+
+    <!-- Quick Settings Tile, Shortcuts & Glance Widget -->
+    <string name="tile_sight_pitch">قياس ميل السقف</string>
+    <string name="shortcut_sight_short">قياس الميل</string>
+    <string name="shortcut_sight_long">قياس ميل السقف عبر الكاميرا</string>
+    <string name="shortcut_gable_short">جمالون جديد</string>
+    <string name="shortcut_gable_long">حصر سقف جمالون جديد</string>
+    <string name="widget_name">بطاقة حصر RidgePitch</string>
+    <string name="widget_description">يعرض ميل السقف النشط، والمضاعف، والمربعات، وحزم القرميد.</string>
+    <string name="widget_tap_open">انقر لفتح لوحة العمل</string>
+
+    <!-- Pitch & Facets Workbench -->
+    <string name="label_pitch_protractor">منقلة ميل السقف</string>
+    <string name="cd_pitch_protractor_canvas">منقلة ميل السقف التفاعلية حالياً عند %1$s من 12</string>
+    <string name="action_sight_pitch">قياس الميل</string>
+    <string name="cd_decrease_pitch">تقليل الميل بمقدار نصف وحدة</string>
+    <string name="cd_increase_pitch">زيادة الميل بمقدار نصف وحدة</string>
+    <string name="section_roof_presets">إعدادات الأسطح السريعة</string>
+    <string name="preset_gable">جمالون 24x40</string>
+    <string name="preset_hip">هرمي 30x48</string>
+    <string name="preset_valley">وادي متقاطع</string>
+    <string name="preset_gambrel">حظيرة جمالونية</string>
+    <string name="action_ai_parse">مواصفات صورة الذكاء الاصطناعي</string>
+    <string name="action_ai_parse_pro">مواصفات الذكاء الاصطناعي (احترافي)</string>
+    <string name="section_shingle_spec">نظام القرميد والهدر</string>
+    <string name="shingle_architectural">معماري (3/sq)</string>
+    <string name="shingle_three_tab">3-علامات (3/sq)</string>
+    <string name="shingle_designer">تصميمي (4/sq)</string>
+    <string name="label_waste_factor">بدل الهدر: %1$d%%</string>
+    <string name="action_auto_waste">هدر تلقائي</string>
+    <string name="label_double_ice_eave">حاجز الجليد المزدوج للمناخ البارد</string>
+    <string name="sub_double_ice_eave">يطبق حاجز جليد وماء بطول 6 أقدام على طول الحواف</string>
+    <string name="section_roof_facets">واجهات السقف (%1$d)</string>
+    <string name="action_add_facet">إضافة واجهة</string>
+    <string name="empty_facets_title">لم تتم إضافة واجهات للسقف بعد</string>
+    <string name="empty_facets_body">قم بتحميل إعداد جمالون قياسي أو أضف مستوى السقف الأول.</string>
+    <string name="cd_edit_facet">تعديل واجهة السقف</string>
+    <string name="cd_delete_facet">حذف واجهة السقف</string>
+
+    <!-- CameraX Optical Reticle -->
+    <string name="reticle_title">شبكة ميل الكاميرا البصرية للممر</string>
+    <string name="camera_fallback_title">وضع ميل المستشعر</string>
+    <string name="camera_fallback_body">امنح إذن الكاميرا لتراكب إطار الجمالون المباشر، أو قم بقياس الانحدار باستخدام شبكة التسوية المباشرة.</string>
+    <string name="action_enable_camera">تمكين الكاميرا</string>
+    <string name="cd_close">إغلاق</string>
+    <string name="reticle_sensor_live">شبكة مقياس التسارع مباشرة</string>
+    <string name="reticle_manual_trim">ضبط الشبكة يدوياً</string>
+    <string name="action_manual_trim">ضبط يدوي</string>
+    <string name="action_use_sensor">استخدام المستشعر</string>
+    <string name="action_lock_pitch">قفل ميل %1$s/12</string>
+
+    <!-- Takeoff & IRC Ventilation Workbench -->
+    <string name="kpi_gross_squares">المربعات الإجمالية</string>
+    <string name="kpi_net_sq">صافي %1$s sq</string>
+    <string name="kpi_field_bundles">حزم الحقل</string>
+    <string name="kpi_cap_bundles">+%1$d حزمة غطاء الحافة</string>
+    <string name="section_material_bom">قائمة حصر المواد</string>
+    <string name="bom_field_shingles">قرميد الحقل</string>
+    <string name="bom_hip_ridge_cap">غطاء الحافة والزاوية</string>
+    <string name="bom_starter_strip">شريط البداية</string>
+    <string name="bom_ice_water">درع الجليد والماء</string>
+    <string name="bom_synthetic_underlayment">طبقة تحتية اصطناعية</string>
+    <string name="bom_drip_edge">حافة قطرة 10 قدم</string>
+    <string name="bom_valley_flashing">وميض وادي W بطول 10 قدم</string>
+    <string name="bom_coil_nails">مسامير ملفوفة 1-1/4 بوصة</string>
+    <string name="unit_bundles">%1$d حزمة</string>
+    <string name="unit_rolls">%1$d لفة</string>
+    <string name="unit_sticks">%1$d عود</string>
+    <string name="unit_boxes">%1$d صندوق</string>
+    <string name="section_irc_ventilation">تهوية NFA حسب IRC R806.2</string>
+    <string name="vent_status_balanced">متوازن</string>
+    <string name="vent_status_exhaust_deficit">عجز في العادم</string>
+    <string name="vent_status_intake_deficit">عجز في السحب</string>
+    <string name="vent_status_both_deficit">السحب والعادم منخفض</string>
+    <string name="vent_ratio_300">IRC 1:300</string>
+    <string name="vent_ratio_150">IRC 1:150</string>
+    <string name="vent_exhaust_readout">عادم الحافة: %1$d / %2$d sq in NFA</string>
+    <string name="vent_intake_readout">سحب السقف: %1$d / %2$d sq in NFA</string>
+    <string name="label_ridge_vent_ft">فتحة الحافة: %1$d قدم طولي</string>
+    <string name="label_soffit_vent_ft">فتحة السقف: %1$d قدم طولي</string>
+    <string name="cd_decrease_ridge">تقليل طول فتحة الحافة</string>
+    <string name="cd_increase_ridge">زيادة طول فتحة الحافة</string>
+    <string name="cd_decrease_soffit">تقليل طول فتحة السقف</string>
+    <string name="cd_increase_soffit">زيادة طول فتحة السقف</string>
+    <string name="vent_recommended_ridge">تشغيل فتحة الحافة الموصى به: %1$d قدم طولي</string>
+    <string name="action_share_order">مشاركة الطلب</string>
+    <string name="action_export_csv">تصدير CSV</string>
+
+    <!-- Jobs & Quotes Workbench -->
+    <string name="section_job_details">الفحص وعرض أسعار العميل</string>
+    <string name="field_job_title">عنوان المشروع</string>
+    <string name="field_client_name">اسم العميل</string>
+    <string name="field_job_address">عنوان العمل</string>
+    <string name="action_save_estimate">حفظ العمل</string>
+    <string name="action_edit_rates">الأسعار الإقليمية</string>
+    <string name="action_rates_pro">الأسعار (احترافي)</string>
+    <string name="section_good_better_best">عرض جيد / أفضل / الأفضل</string>
+    <string name="badge_steep_slope">معدل الانحدار الشديد</string>
+    <string name="badge_standard_slope">انحدار قياسي</string>
+    <string name="tier_good_label">جيد • قيمة 3-علامات</string>
+    <string name="tier_better_label">أفضل • صفائح معمارية</string>
+    <string name="tier_best_label">الأفضل • مصمم مقاوم للصدمات من الفئة 4</string>
+    <string name="tier_cost_breakdown">مواد $%1$d • عمالة $%2$d • إزالة $%3$d</string>
+    <string name="tier_margin_label">هامش %1$d%%</string>
+    <string name="section_margin_analytics">تحليلات التكلفة مقابل الهامش</string>
+    <string name="action_export_pdf">تصدير عرض PDF معتمد</string>
+    <string name="action_export_pdf_pro">عرض PDF معتمد (احترافي)</string>
+    <string name="action_export_json">تصدير JSON</string>
+    <string name="action_import_json">استيراد JSON</string>
+    <string name="section_saved_inspections">أعمال السقف المحفوظة (%1$d)</string>
+    <string name="empty_saved_title">لا توجد فحوصات محفوظة</string>
+    <string name="empty_saved_body">انقر فوق حفظ العمل أعلاه لتخزين هذا الحصر دون اتصال.</string>
+    <string name="cd_delete_estimate">حذف عمل السقف المحفوظ</string>
+
+    <!-- Dialogs & AI Parser -->
+    <string name="title_add_facet">إضافة واجهة سقف</string>
+    <string name="title_edit_facet">تعديل واجهة سقف</string>
+    <string name="field_facet_name">اسم الواجهة</string>
+    <string name="field_facet_type">نوع الهندسة</string>
+    <string name="field_length_ft">الطول (ft)</string>
+    <string name="field_width_ft">العرض (ft)</string>
+    <string name="field_pitch_rise">الميل (/12)</string>
+    <string name="field_valley_ft">الوادي (ft)</string>
+    <string name="field_hip_ft">الزاوية (ft)</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_close">إغلاق</string>
+    <string name="ai_parser_title">محلل الأسطح والقرميد بالذكاء الاصطناعي</string>
+    <string name="ai_parser_subtitle">اختر لقطة جوية للسقف أو صورة غلاف القرميد لتصنيف تعقيد الواجهة ومواصفات التعرض.</string>
+    <string name="action_pick_photo">اختر صورة</string>
+    <string name="action_ai_sample">فحص عيني</string>
+    <string name="ai_analyzing">جاري تحليل صورة السقف باستخدام Gemini 2.5 Flash…</string>
+    <string name="action_apply_ai_spec">تطبيق المواصفات على الحصر</string>
+    <string name="title_regional_rates">أسعار العمالة والإزالة الإقليمية</string>
+    <string name="field_material_sq_rate">مواد معمارية ($/sq)</string>
+    <string name="field_labor_sq_rate">العمالة الأساسية ($/sq)</string>
+    <string name="field_tearoff_sq_rate">الإزالة ($/sq)</string>
+    <string name="field_tearoff_layers">طبقات الإزالة (0-3)</string>
+    <string name="field_margin_pct" formatted="false">هامش الربح الإجمالي المستهدف (%)</string>
+
+    <!-- Paywall & Billing -->
+    <string name="paywall_title">RidgePitch الاحترافي</string>
+    <string name="paywall_subtitle">افتح محلل الصور الجوية والغلاف بالذكاء الاصطناعي، عروض PDF المعتمدة لجيد/أفضل/الأفضل، تسعير الإزالة الإقليمي، والمزامنة السحابية المشفرة.</string>
+    <string name="pro_benefit_ai">محلل الأسطح والقرميد الجوي Gemini 2.5 Flash</string>
+    <string name="pro_benefit_pdf">عروض أسعار سقف PDF جاهزة للعملاء (جيد/أفضل/الأفضل)</string>
+    <string name="pro_benefit_sync">مزامنة سحابية متعددة الأجهزة باستخدام تسجيل دخول Google</string>
+    <string name="pro_benefit_analytics">أسعار إزالة/عمالة مخصصة وتحليلات الهامش</string>
+    <string name="sku_yearly_title">احترافي سنوي</string>
+    <string name="sku_yearly_badge" formatted="false">أفضل قيمة • توفير 44%</string>
+    <string name="sku_monthly_title">احترافي شهري</string>
+    <string name="sku_monthly_sub">إمكانية الوصول لموسم العمل بمرونة</string>
+    <string name="sku_lifetime_title">احترافي مدى الحياة</string>
+    <string name="sku_lifetime_sub">فتح لمرة واحدة، بدون تجديدات</string>
+    <string name="billing_pending_notice">الدفع في انتظار تأكيد Google Play.</string>
+    <string name="debug_pro_preview_title">معاينة ضمان الجودة / التصحيح الاحترافي</string>
+    <string name="debug_pro_preview_sub">معاينة الأدوات الاحترافية مؤقتاً للاختبار دون اتصال</string>
+    <string name="action_restore_purchases">استعادة</string>
+
+    <!-- Sync & Settings Workbench -->
+    <string name="pro_status_active">RidgePitch الاحترافي مفعل</string>
+    <string name="pro_status_free">مُقدّر RidgePitch المجاني</string>
+    <string name="pro_status_summary" formatted="false">منقلة الميل دون اتصال، حزم القرميد، رياضيات تهوية الحافة NFA، وتصدير CSV مجانية 100% دائماً.</string>
+    <string name="action_manage_pro">عرض الخطط الاحترافية</string>
+    <string name="action_upgrade_pro">الترقية إلى الاحترافي</string>
+    <string name="section_cloud_sync">النسخ الاحتياطي السحابي والمزامنة الاختيارية</string>
+    <string name="sync_signed_in_as">مسجل الدخول باسم %1$s</string>
+    <string name="sync_optional_ready">سجل الدخول باستخدام Google فقط إذا كنت تريد نسخة احتياطية لـ Firestore على عدة أجهزة.</string>
+    <string name="sync_offline_preview">وضع عدم الاتصال مفعل. تظل جميع التقديرات الخاصة على جهازك.</string>
+    <string name="action_google_signin">تسجيل الدخول بـ Google</string>
+    <string name="action_sign_out">تسجيل الخروج</string>
+    <string name="action_sync_now">مزامنة الآن</string>
+    <string name="section_preferences">تفضيلات لوحة العمل</string>
+    <string name="pref_dynamic_color">لون Material You الديناميكي</string>
+    <string name="pref_dynamic_color_sub">استخدام ألوان الخلفية بدلاً من لوحة الأردواز والنحاس</string>
+    <string name="pref_double_ice">حاجز الجليد المزدوج الافتراضي</string>
+    <string name="pref_double_ice_sub">ابدأ الوظائف الجديدة حماية جليد وماء للحافة بطول 6 أقدام</string>
+    <string name="pref_default_vent_code">كود تهوية IRC الافتراضي</string>
+    <string name="app_legal_footer">RidgePitch v%1$s • Northfield Software LTD</string>
+    <string name="action_privacy_policy">سياسة الخصوصية</string>
+</resources>

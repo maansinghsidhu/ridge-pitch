@@ -1,0 +1,14 @@
+Estime multiplicadores de pendiente de techos, paquetes de tejas, membrana impermeable, fieltro, molduras y balance de ventilación IRC en segundos — offline, sin registro obligatorio y sin anuncios.
+
+CARACTERÍSTICAS GRATUITAS PRINCIPALES:
+• Goniómetro interactivo de pendiente (2/12 a 18/12) con multiplicador en vivo y esquema poligonal
+• Retícula óptica de pendiente por CameraX y acceso directo: calcule la pendiente desde el patio
+• Metraje completo de materiales: cuadrados de techo, paquetes de 3 lengüetas / arquitectónicas / de diseño, cumbreras, tiras de inicio, rollos de membrana, fieltro sintético, goterón, moldura de valle y clavos
+• Verificación de ventilación IRC R806.2 1:150 y 1:300 NFA: balancee la extracción de cumbrera y la admisión en soffit
+• Exportaciones instantáneas a texto y CSV para distribuidores, además de widget de pantalla de inicio con Jetpack Glance
+
+HERRAMIENTAS RIDGEPITCH PRO:
+• Analizador IA de techos y envolturas con Gemini 2.5 Flash mediante selector de fotos
+• Propuestas profesionales de techos en PDF con niveles Bueno / Mejor / Óptimo y partidas de retirada
+• Tarifas regionales personalizadas de mano de obra y pendientes elevadas con análisis de margen de beneficio
+• Sopia de seguridad opcional en la nube con Google Sign-In y Firestore

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_pitch"
+        android:shortcutId="sight_roof_pitch"
+        android:shortcutLongLabel="@string/shortcut_sight_long"
+        android:shortcutShortLabel="@string/shortcut_sight_short">
+        <intent
+            android:action="com.northfield.ridgepitch.ACTION_SIGHT_PITCH"
+            android:targetClass="com.northfield.ridgepitch.MainActivity"
+            android:targetPackage="com.northfield.ridgepitch" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:shortcutId="new_gable_takeoff"
+        android:shortcutLongLabel="@string/shortcut_gable_long"
+        android:shortcutShortLabel="@string/shortcut_gable_short">
+        <intent
+            android:action="com.northfield.ridgepitch.ACTION_NEW_GABLE"
+            android:targetClass="com.northfield.ridgepitch.MainActivity"
+            android:targetPackage="com.northfield.ridgepitch" />
+    </shortcut>
+</shortcuts>

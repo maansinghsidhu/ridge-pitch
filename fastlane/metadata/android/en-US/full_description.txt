@@ -1,0 +1,14 @@
+Estimate roof pitch multipliers, shingle bundles, ice-and-water shield, underlayment, flashing, and IRC ridge-vent balance in seconds — offline, with zero forced sign-up and zero ads.
+
+KEY FREE FEATURES:
+• Interactive Roof Pitch Protractor Canvas (2/12 to 18/12) with live slope multiplier and facet polygon schematic
+• CameraX Driveway Optical Pitch Reticle & Quick Settings Tile: sight gable roof slope directly from the driveway
+• Complete Roofing Material Takeoff: roofing squares, 3-tab / architectural / designer bundles, hip & ridge cap, starter strip, ice & water rolls, synthetic underlayment, 10-ft drip edge, W-valley flashing, and coil nails
+• IRC R806.2 1:150 & 1:300 NFA Ventilation Check: balance ridge-vent exhaust against soffit intake
+• Instant plain-text & CSV distributor pickup exports plus Jetpack Glance home-screen widget
+
+RIDGEPITCH PRO TOOLS:
+• Gemini 2.5 Flash AI Aerial Roof & Shingle Wrapper Spec Parser via Photo Picker
+• Branded client-ready PDF roofing proposals with Good / Better / Best shingle tiers and tear-off disposal lines
+• Custom regional labor, steep-slope, and tear-off square rates with profit margin analytics
+• Optional Google Sign-In and multi-device Cloud Firestore backup
