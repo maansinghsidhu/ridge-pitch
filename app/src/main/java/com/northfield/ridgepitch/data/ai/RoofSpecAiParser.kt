@@ -50,7 +50,8 @@ class RoofSpecAiParser(context: Context) {
                 deterministicFallback(
                     sourceLabel = sourceLabel,
                     aspectRatio = bitmap.width.toDouble() / bitmap.height.coerceAtLeast(1),
-                    note = "Firebase unprovisioned in offline/CI preview; deterministic roof & wrapper heuristic applied.",
+                    note = "Firebase unprovisioned in offline/CI preview; " +
+                        "deterministic roof & wrapper heuristic applied.",
                 ),
             )
         }

@@ -66,10 +66,11 @@ fun TakeoffNfaWorkbench(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.spacedBy(10.dp),
             ) {
+                val netSqText = RoofTakeoffEngine.formatTwoDecimals(takeoff.netSquares)
                 MetricHeroCard(
                     label = stringResource(R.string.kpi_gross_squares),
                     value = RoofTakeoffEngine.formatTwoDecimals(takeoff.grossSquares),
-                    sub = stringResource(R.string.kpi_net_sq, RoofTakeoffEngine.formatTwoDecimals(takeoff.netSquares)),
+                    sub = stringResource(R.string.kpi_net_sq, netSqText),
                     tag = "text_gross_squares",
                     modifier = Modifier.weight(1f),
                 )
@@ -254,31 +255,35 @@ fun TakeoffNfaWorkbench(
                         Row {
                             IconButton(
                                 onClick = {
+                                    val nextRidge = (ventilationInput.ridgeVentLengthFt - 4.0).coerceAtLeast(0.0)
                                     onVentilationChanged(
-                                        ventilationInput.copy(
-                                            ridgeVentLengthFt = (ventilationInput.ridgeVentLengthFt - 4.0).coerceAtLeast(0.0),
-                                        ),
+                                        ventilationInput.copy(ridgeVentLengthFt = nextRidge),
                                     )
                                 },
                                 modifier = Modifier
                                     .size(48.dp)
                                     .testTag("btn_ridge_vent_minus"),
                             ) {
-                                Icon(Icons.Outlined.Remove, contentDescription = stringResource(R.string.cd_decrease_ridge))
+                                Icon(
+                                    imageVector = Icons.Outlined.Remove,
+                                    contentDescription = stringResource(R.string.cd_decrease_ridge),
+                                )
                             }
                             IconButton(
                                 onClick = {
+                                    val nextRidge = (ventilationInput.ridgeVentLengthFt + 4.0).coerceAtMost(300.0)
                                     onVentilationChanged(
-                                        ventilationInput.copy(
-                                            ridgeVentLengthFt = (ventilationInput.ridgeVentLengthFt + 4.0).coerceAtMost(300.0),
-                                        ),
+                                        ventilationInput.copy(ridgeVentLengthFt = nextRidge),
                                     )
                                 },
                                 modifier = Modifier
                                     .size(48.dp)
                                     .testTag("btn_ridge_vent_plus"),
                             ) {
-                                Icon(Icons.Outlined.Add, contentDescription = stringResource(R.string.cd_increase_ridge))
+                                Icon(
+                                    imageVector = Icons.Outlined.Add,
+                                    contentDescription = stringResource(R.string.cd_increase_ridge),
+                                )
                             }
                         }
                     }
@@ -316,31 +321,35 @@ fun TakeoffNfaWorkbench(
                         Row {
                             IconButton(
                                 onClick = {
+                                    val nextSoffit = (ventilationInput.soffitVentLengthFt - 8.0).coerceAtLeast(0.0)
                                     onVentilationChanged(
-                                        ventilationInput.copy(
-                                            soffitVentLengthFt = (ventilationInput.soffitVentLengthFt - 8.0).coerceAtLeast(0.0),
-                                        ),
+                                        ventilationInput.copy(soffitVentLengthFt = nextSoffit),
                                     )
                                 },
                                 modifier = Modifier
                                     .size(48.dp)
                                     .testTag("btn_soffit_minus"),
                             ) {
-                                Icon(Icons.Outlined.Remove, contentDescription = stringResource(R.string.cd_decrease_soffit))
+                                Icon(
+                                    imageVector = Icons.Outlined.Remove,
+                                    contentDescription = stringResource(R.string.cd_decrease_soffit),
+                                )
                             }
                             IconButton(
                                 onClick = {
+                                    val nextSoffit = (ventilationInput.soffitVentLengthFt + 8.0).coerceAtMost(400.0)
                                     onVentilationChanged(
-                                        ventilationInput.copy(
-                                            soffitVentLengthFt = (ventilationInput.soffitVentLengthFt + 8.0).coerceAtMost(400.0),
-                                        ),
+                                        ventilationInput.copy(soffitVentLengthFt = nextSoffit),
                                     )
                                 },
                                 modifier = Modifier
                                     .size(48.dp)
                                     .testTag("btn_soffit_plus"),
                             ) {
-                                Icon(Icons.Outlined.Add, contentDescription = stringResource(R.string.cd_increase_soffit))
+                                Icon(
+                                    imageVector = Icons.Outlined.Add,
+                                    contentDescription = stringResource(R.string.cd_increase_soffit),
+                                )
                             }
                         }
                     }

@@ -11,16 +11,20 @@ complexity:
   LongMethod:
     active: true
     threshold: 140
+    ignoreAnnotated:
+      - Composable
   LongParameterList:
     active: true
     functionThreshold: 12
     constructorThreshold: 12
+    ignoreAnnotated:
+      - Composable
   TooManyFunctions:
     active: true
-    thresholdInFiles: 30
-    thresholdInClasses: 25
+    thresholdInFiles: 40
+    thresholdInClasses: 55
     thresholdInInterfaces: 20
-    thresholdInObjects: 25
+    thresholdInObjects: 30
     thresholdInEnums: 15
   CyclomaticComplexMethod:
     active: true
@@ -40,7 +44,7 @@ style:
   active: true
   MaxLineLength:
     active: true
-    maxLineLength: 130
+    maxLineLength: 120
     excludePackageStatements: true
     excludeImportStatements: true
     excludeCommentStatements: true

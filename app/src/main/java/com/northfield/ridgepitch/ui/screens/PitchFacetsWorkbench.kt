@@ -314,10 +314,11 @@ fun PitchFacetsWorkbench(
                                 text = "${facet.name} (${facet.facetType.name})",
                                 style = MaterialTheme.typography.titleMedium,
                             )
+                            val dims = "${facet.horizontalLengthFt.roundToInt()}x${facet.horizontalWidthFt.roundToInt()}"
+                            val riseTxt = RoofTakeoffEngine.formatRise(facet.risePer12)
+                            val areaTxt = metrics?.slopedAreaSqFt?.roundToInt() ?: 0
                             Text(
-                                text = "${facet.horizontalLengthFt.roundToInt()}x${facet.horizontalWidthFt.roundToInt()} ft • " +
-                                    "${RoofTakeoffEngine.formatRise(facet.risePer12)}/12 • " +
-                                    "${metrics?.slopedAreaSqFt?.roundToInt() ?: 0} sq ft",
+                                text = "$dims ft • $riseTxt/12 • $areaTxt sq ft",
                                 style = TabularMetricSmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                             )

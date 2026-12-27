@@ -42,9 +42,7 @@ import androidx.compose.ui.unit.dp
 import com.northfield.ridgepitch.R
 import com.northfield.ridgepitch.domain.ProposalComparison
 import com.northfield.ridgepitch.domain.ProposalTierEstimate
-import com.northfield.ridgepitch.domain.RegionalRates
 import com.northfield.ridgepitch.domain.RoofTakeoffEngine
-import com.northfield.ridgepitch.domain.RoofTakeoffResult
 import com.northfield.ridgepitch.domain.SavedEstimateSnapshot
 import com.northfield.ridgepitch.ui.theme.TabularMetricMedium
 import com.northfield.ridgepitch.ui.theme.TabularMetricSmall
@@ -59,8 +57,6 @@ fun JobsQuotesWorkbench(
     onClientNameChanged: (String) -> Unit,
     onAddressChanged: (String) -> Unit,
     savedEstimates: List<SavedEstimateSnapshot>,
-    takeoff: RoofTakeoffResult,
-    rates: RegionalRates,
     comparison: ProposalComparison,
     isPro: Boolean,
     onSaveCurrentJob: () -> Unit,

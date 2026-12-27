@@ -115,42 +115,55 @@ class RoofExportManager(context: Context) {
         var y = 132f
         canvas.drawText("Project: $jobTitle", 36f, y, bodyBoldPaint)
         y += 18f
-        canvas.drawText("Client: ${clientName.ifBlank { "Homeowner" }}  |  Address: ${address.ifBlank { "On-Site Inspection" }}", 36f, y, bodyPaint)
+        val clientText = clientName.ifBlank { "Homeowner" }
+        val addrText = address.ifBlank { "On-Site Inspection" }
+        canvas.drawText("Client: $clientText  |  Address: $addrText", 36f, y, bodyPaint)
         y += 26f
 
         canvas.drawText("ROOF GEOMETRY & MATERIAL TAKEOFF", 36f, y, bodyBoldPaint)
         y += 18f
+        val pitchStr = RoofTakeoffEngine.formatRise(takeoff.primaryPitchRise)
+        val degStr = RoofTakeoffEngine.formatOneDecimal(takeoff.primarySlopeDegrees)
+        val multStr = RoofTakeoffEngine.formatThreeDecimals(takeoff.weightedPitchMultiplier)
         canvas.drawText(
-            "Primary Pitch: ${RoofTakeoffEngine.formatRise(takeoff.primaryPitchRise)}/12 " +
-                "(${RoofTakeoffEngine.formatOneDecimal(takeoff.primarySlopeDegrees)} deg, x${RoofTakeoffEngine.formatThreeDecimals(takeoff.weightedPitchMultiplier)})",
+            "Primary Pitch: $pitchStr/12 ($degStr deg, x$multStr)",
+            36f,
+            y,
+            monoPaint,
+        )
+        y += 16f
+        val slopedAreaStr = "${takeoff.totalSlopedSqFt.roundToInt()} sq ft"
+        val grossSqStr = RoofTakeoffEngine.formatTwoDecimals(takeoff.grossSquares)
+        canvas.drawText(
+            "Sloped Area: $slopedAreaStr | Gross (${takeoff.wastePercent}% waste): $grossSqStr sq",
             36f,
             y,
             monoPaint,
         )
         y += 16f
         canvas.drawText(
-            "Sloped Area: ${takeoff.totalSlopedSqFt.roundToInt()} sq ft | Gross Squares (${takeoff.wastePercent}% waste): ${RoofTakeoffEngine.formatTwoDecimals(takeoff.grossSquares)} sq",
-            36f,
-            y,
-            monoPaint,
-        )
-        y += 16f
-        canvas.drawText(
-            "Shingles: ${takeoff.fieldBundles} field bdl + ${takeoff.hipRidgeCapBundles} cap bdl + ${takeoff.starterStripBundles} starter bdl (${shingleSpec.manufacturerName})",
+            "Shingles: ${takeoff.fieldBundles} field + ${takeoff.hipRidgeCapBundles} cap + " +
+                "${takeoff.starterStripBundles} starter (${shingleSpec.manufacturerName})",
             36f,
             y,
             bodyPaint,
         )
         y += 16f
         canvas.drawText(
-            "Underlayment & Metal: ${takeoff.iceAndWaterRolls} Ice/Water, ${takeoff.syntheticUnderlaymentRolls} Synthetic, ${takeoff.dripEdgeSticks10Ft} Drip Edge, ${takeoff.wValleyFlashingSticks10Ft} W-Valley",
+            "Underlayment: ${takeoff.iceAndWaterRolls} Ice/Water, " +
+                "${takeoff.syntheticUnderlaymentRolls} Synthetic, " +
+                "${takeoff.dripEdgeSticks10Ft} Drip Edge, " +
+                "${takeoff.wValleyFlashingSticks10Ft} Valley",
             36f,
             y,
             bodyPaint,
         )
         y += 16f
+        val exhaustNfa = takeoff.ventilation.providedExhaustNfaSqIn.roundToInt()
+        val intakeNfa = takeoff.ventilation.providedIntakeNfaSqIn.roundToInt()
         canvas.drawText(
-            "IRC ${takeoff.ventilation.codeRatio.name} Ventilation: Exhaust ${takeoff.ventilation.providedExhaustNfaSqIn.roundToInt()} sq in / Intake ${takeoff.ventilation.providedIntakeNfaSqIn.roundToInt()} sq in (${takeoff.ventilation.status.name})",
+            "IRC ${takeoff.ventilation.codeRatio.name}: " +
+                "Exhaust $exhaustNfa sq in / Intake $intakeNfa sq in (${takeoff.ventilation.status.name})",
             36f,
             y,
             bodyPaint,
@@ -167,15 +180,16 @@ class RoofExportManager(context: Context) {
         tiers.forEach { (label, est) ->
             canvas.drawText(label, 36f, y, bodyBoldPaint)
             y += 15f
+            val tierSummary = String.format(
+                Locale.US,
+                "Mat: $%.0f | Lab: $%.0f | Tear (${rates.tearOffLayers}L): $%.0f | TOTAL: $%.0f",
+                est.materialCost,
+                est.laborCost,
+                est.tearOffAndDisposalCost,
+                est.clientTotalPrice,
+            )
             canvas.drawText(
-                String.format(
-                    Locale.US,
-                    "Material: $%.0f  |  Labor: $%.0f  |  Tear-off (${rates.tearOffLayers}L) & Disposal: $%.0f  |  TOTAL: $%.0f",
-                    est.materialCost,
-                    est.laborCost,
-                    est.tearOffAndDisposalCost,
-                    est.clientTotalPrice,
-                ),
+                tierSummary,
                 44f,
                 y,
                 monoPaint,
@@ -185,7 +199,8 @@ class RoofExportManager(context: Context) {
 
         y += 16f
         canvas.drawText(
-            "Includes full tear-off (${rates.tearOffLayers} layer), dump disposal ($${rates.disposalFlatFee.roundToInt()}), ice-and-water valley/eave protection, and magnetic nail sweep.",
+            "Includes ${rates.tearOffLayers}-layer tear-off, dump ($${rates.disposalFlatFee.roundToInt()}), " +
+                "ice/water barrier, and nail sweep.",
             36f,
             y,
             bodyPaint,

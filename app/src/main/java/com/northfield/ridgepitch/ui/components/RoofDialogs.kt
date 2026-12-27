@@ -227,6 +227,11 @@ fun FacetEditorSheet(
                         } else {
                             len
                         }
+                        val computedRake = if (facetType == FacetType.HIP) {
+                            0.0
+                        } else {
+                            wid * RoofTakeoffEngine.pitchMultiplier(rise) * 2.0
+                        }
                         onSave(
                             RoofFacet(
                                 id = existingFacet?.id ?: UUID.randomUUID().toString(),
@@ -237,7 +242,7 @@ fun FacetEditorSheet(
                                 risePer12 = rise,
                                 upperRisePer12 = existingFacet?.upperRisePer12 ?: 4.0,
                                 eaveLengthFt = eaveFt,
-                                rakeLengthFt = if (facetType == FacetType.HIP) 0.0 else wid * RoofTakeoffEngine.pitchMultiplier(rise) * 2.0,
+                                rakeLengthFt = computedRake,
                                 ridgeLengthFt = ridgeFt,
                                 hipLengthFt = hipFt,
                                 valleyLengthFt = valFt,
@@ -356,8 +361,9 @@ fun AiRoofParserSheet(
                             style = MaterialTheme.typography.titleMedium,
                         )
                         Spacer(modifier = Modifier.height(4.dp))
+                        val pitchLabel = RoofTakeoffEngine.formatRise(item.suggestedPitchRise)
                         Text(
-                            text = "${item.shingleManufacturer} • ${RoofTakeoffEngine.formatRise(item.suggestedPitchRise)}/12 • ${item.suggestedWastePct}% waste",
+                            text = "${item.shingleManufacturer} • $pitchLabel/12 • ${item.suggestedWastePct}% waste",
                             style = TabularMetricSmall,
                             color = MaterialTheme.colorScheme.primary,
                         )
@@ -470,15 +476,19 @@ fun RegionalRatesDialog(
             Button(
                 onClick = {
                     val mat = (betterMat.toDoubleOrNull() ?: rates.betterMaterialPerSq).coerceIn(40.0, 1200.0)
+                    val lab = (laborSq.toDoubleOrNull() ?: rates.baseLaborPerSq).coerceIn(50.0, 1200.0)
+                    val tear = (tearOffSq.toDoubleOrNull() ?: rates.tearOffPerSq).coerceIn(0.0, 500.0)
+                    val lay = (layers.toIntOrNull() ?: rates.tearOffLayers).coerceIn(0, 3)
+                    val marg = (marginPct.toDoubleOrNull() ?: rates.overheadAndMarginPct).coerceIn(5.0, 60.0)
                     onSave(
                         rates.copy(
                             goodMaterialPerSq = (mat * 0.78),
                             betterMaterialPerSq = mat,
                             bestMaterialPerSq = (mat * 1.44),
-                            baseLaborPerSq = (laborSq.toDoubleOrNull() ?: rates.baseLaborPerSq).coerceIn(50.0, 1200.0),
-                            tearOffPerSq = (tearOffSq.toDoubleOrNull() ?: rates.tearOffPerSq).coerceIn(0.0, 500.0),
-                            tearOffLayers = (layers.toIntOrNull() ?: rates.tearOffLayers).coerceIn(0, 3),
-                            overheadAndMarginPct = (marginPct.toDoubleOrNull() ?: rates.overheadAndMarginPct).coerceIn(5.0, 60.0),
+                            baseLaborPerSq = lab,
+                            tearOffPerSq = tear,
+                            tearOffLayers = lay,
+                            overheadAndMarginPct = marg,
                         ),
                     )
                 },

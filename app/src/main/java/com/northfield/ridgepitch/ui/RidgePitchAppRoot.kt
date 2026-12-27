@@ -225,8 +225,6 @@ fun RidgePitchAppRoot(
                         onClientNameChanged = { viewModel.updateJobMeta(client = it) },
                         onAddressChanged = { viewModel.updateJobMeta(address = it) },
                         savedEstimates = state.savedEstimates,
-                        takeoff = takeoff,
-                        rates = state.settings.regionalRates,
                         comparison = state.proposalComparison,
                         isPro = state.isPro,
                         onSaveCurrentJob = viewModel::saveCurrentEstimate,

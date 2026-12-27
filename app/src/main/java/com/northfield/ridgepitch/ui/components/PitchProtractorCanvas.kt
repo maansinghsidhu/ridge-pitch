@@ -108,8 +108,10 @@ fun PitchProtractorCanvasCard(
                         style = MaterialTheme.typography.titleLarge,
                         color = inkColor,
                     )
+                    val riseLabel = RoofTakeoffEngine.formatRise(risePer12)
+                    val degLabel = RoofTakeoffEngine.formatOneDecimal(slopeDeg)
                     Text(
-                        text = "${RoofTakeoffEngine.formatRise(risePer12)}/12  •  ${RoofTakeoffEngine.formatOneDecimal(slopeDeg)}°",
+                        text = "$riseLabel/12  •  $degLabel°",
                         style = TabularMetricLarge,
                         color = copperColor,
                         modifier = Modifier.testTag("text_active_pitch_readout"),
@@ -325,11 +327,13 @@ fun PitchProtractorCanvasCard(
                     )
                     when (facetType) {
                         FacetType.HIP -> {
-                            drawLine(copperColor, Offset(planLeft, planTop), Offset(planLeft + inset, planMidY), 3f)
-                            drawLine(copperColor, Offset(planLeft, planBottom), Offset(planLeft + inset, planMidY), 3f)
-                            drawLine(copperColor, Offset(planRight, planTop), Offset(planRight - inset, planMidY), 3f)
-                            drawLine(copperColor, Offset(planRight, planBottom), Offset(planRight - inset, planMidY), 3f)
-                            drawLine(pineColor, Offset(planLeft + inset, planMidY), Offset(planRight - inset, planMidY), 4f)
+                            val leftHip = Offset(planLeft + inset, planMidY)
+                            val rightHip = Offset(planRight - inset, planMidY)
+                            drawLine(copperColor, Offset(planLeft, planTop), leftHip, 3f)
+                            drawLine(copperColor, Offset(planLeft, planBottom), leftHip, 3f)
+                            drawLine(copperColor, Offset(planRight, planTop), rightHip, 3f)
+                            drawLine(copperColor, Offset(planRight, planBottom), rightHip, 3f)
+                            drawLine(pineColor, leftHip, rightHip, 4f)
                         }
                         FacetType.VALLEY -> {
                             val cx = (planLeft + planRight) / 2f

@@ -413,10 +413,9 @@ object RoofTakeoffEngine {
     ): String = buildString {
         appendLine("RIDGEPITCH MATERIAL ORDER — $jobTitle")
         appendLine("Shingle Spec: ${shingleSpec.manufacturerName} (${shingleSpec.shingleType.name})")
-        appendLine(
-            "Pitch: ${formatRise(takeoff.primaryPitchRise)}/12 " +
-                "(${formatOneDecimal(takeoff.primarySlopeDegrees)} deg, x${formatThreeDecimals(takeoff.weightedPitchMultiplier)})",
-        )
+        val degText = formatOneDecimal(takeoff.primarySlopeDegrees)
+        val multText = formatThreeDecimals(takeoff.weightedPitchMultiplier)
+        appendLine("Pitch: ${formatRise(takeoff.primaryPitchRise)}/12 ($degText deg, x$multText)")
         appendLine(
             "Sloped Area: ${takeoff.totalSlopedSqFt.roundToInt()} sq ft | " +
                 "Gross Squares (${takeoff.wastePercent}% waste): ${formatTwoDecimals(takeoff.grossSquares)} sq",
@@ -430,9 +429,11 @@ object RoofTakeoffEngine {
         appendLine("• 10-ft Drip Edge: ${takeoff.dripEdgeSticks10Ft} sticks")
         appendLine("• 10-ft W-Valley Flashing: ${takeoff.wValleyFlashingSticks10Ft} sticks")
         appendLine("• 1-1/4\" Coil Roofing Nails: ${takeoff.coilNailBoxes} boxes")
+        val exhaustIn = takeoff.ventilation.providedExhaustNfaSqIn.roundToInt()
+        val intakeIn = takeoff.ventilation.providedIntakeNfaSqIn.roundToInt()
         appendLine(
-            "• IRC ${takeoff.ventilation.codeRatio.name}: Exhaust ${takeoff.ventilation.providedExhaustNfaSqIn.roundToInt()} sq in / " +
-                "Intake ${takeoff.ventilation.providedIntakeNfaSqIn.roundToInt()} sq in (${takeoff.ventilation.status.name})",
+            "• IRC ${takeoff.ventilation.codeRatio.name}: Exhaust $exhaustIn sq in / " +
+                "Intake $intakeIn sq in (${takeoff.ventilation.status.name})",
         )
     }
 

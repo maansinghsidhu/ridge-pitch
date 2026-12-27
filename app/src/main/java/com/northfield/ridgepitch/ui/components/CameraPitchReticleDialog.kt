@@ -229,8 +229,10 @@ fun CameraPitchReticleDialog(
                                 style = MaterialTheme.typography.labelLarge,
                                 color = Color(0xFFB8BCC4),
                             )
+                            val riseTxt = RoofTakeoffEngine.formatRise(activeRise)
+                            val degTxt = RoofTakeoffEngine.formatOneDecimal(activeDegrees)
                             Text(
-                                text = "${RoofTakeoffEngine.formatRise(activeRise)}/12  (${RoofTakeoffEngine.formatOneDecimal(activeDegrees)}°)",
+                                text = "$riseTxt/12  ($degTxt°)",
                                 style = TabularMetricLarge,
                                 color = Color(0xFFEF7459),
                                 modifier = Modifier.testTag("text_reticle_pitch"),

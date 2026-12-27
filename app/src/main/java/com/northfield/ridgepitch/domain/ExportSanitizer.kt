@@ -32,15 +32,51 @@ object ExportSanitizer {
         takeoff: RoofTakeoffResult,
     ): String = buildString {
         appendLine("Job,Item,Quantity,Unit,Notes")
-        appendRow(jobTitle, "Field Shingles", takeoff.fieldBundles.toString(), "bundles", shingleSpec.manufacturerName)
-        appendRow(jobTitle, "Hip & Ridge Cap", takeoff.hipRidgeCapBundles.toString(), "bundles", "${takeoff.totalRidgeFt + takeoff.totalHipFt} lin ft")
-        appendRow(jobTitle, "Starter Strip", takeoff.starterStripBundles.toString(), "bundles", "${takeoff.totalEaveFt + takeoff.totalRakeFt} lin ft")
+        appendRow(
+            jobTitle,
+            "Field Shingles",
+            takeoff.fieldBundles.toString(),
+            "bundles",
+            shingleSpec.manufacturerName,
+        )
+        appendRow(
+            jobTitle,
+            "Hip & Ridge Cap",
+            takeoff.hipRidgeCapBundles.toString(),
+            "bundles",
+            "${takeoff.totalRidgeFt + takeoff.totalHipFt} lin ft",
+        )
+        appendRow(
+            jobTitle,
+            "Starter Strip",
+            takeoff.starterStripBundles.toString(),
+            "bundles",
+            "${takeoff.totalEaveFt + takeoff.totalRakeFt} lin ft",
+        )
         appendRow(jobTitle, "Ice & Water Shield", takeoff.iceAndWaterRolls.toString(), "rolls", "Eaves + Valleys")
-        appendRow(jobTitle, "Synthetic Underlayment", takeoff.syntheticUnderlaymentRolls.toString(), "rolls", "Net overlap 900 sq ft/roll")
+        appendRow(
+            jobTitle,
+            "Synthetic Underlayment",
+            takeoff.syntheticUnderlaymentRolls.toString(),
+            "rolls",
+            "Net overlap 900 sq ft/roll",
+        )
         appendRow(jobTitle, "10-ft Drip Edge", takeoff.dripEdgeSticks10Ft.toString(), "sticks", "5% overlap")
-        appendRow(jobTitle, "10-ft W-Valley Flashing", takeoff.wValleyFlashingSticks10Ft.toString(), "sticks", "${takeoff.totalValleyFt} lin ft valley")
+        appendRow(
+            jobTitle,
+            "10-ft W-Valley Flashing",
+            takeoff.wValleyFlashingSticks10Ft.toString(),
+            "sticks",
+            "${takeoff.totalValleyFt} lin ft valley",
+        )
         appendRow(jobTitle, "Coil Roofing Nails", takeoff.coilNailBoxes.toString(), "boxes", "7200 nails/box")
-        appendRow(jobTitle, "Gross Squares", RoofTakeoffEngine.formatTwoDecimals(takeoff.grossSquares), "squares", "${takeoff.wastePercent}% waste")
+        appendRow(
+            jobTitle,
+            "Gross Squares",
+            RoofTakeoffEngine.formatTwoDecimals(takeoff.grossSquares),
+            "squares",
+            "${takeoff.wastePercent}% waste",
+        )
     }
 
     private fun StringBuilder.appendRow(
