@@ -35,6 +35,7 @@ import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.collect
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
@@ -128,14 +129,6 @@ class RidgePitchViewModel @JvmOverloads constructor(
                 billingRepository.state,
                 cloudSyncRepository.state,
             ) { settings, estimates, billing, sync ->
-                listOf(settings, estimates, billing, sync)
-            }.collect { values ->
-                @Suppress("UNCHECKED_CAST")
-                val settings = values[0] as UserSettingsState
-                @Suppress("UNCHECKED_CAST")
-                val estimates = values[1] as List<SavedEstimateSnapshot>
-                val billing = values[2] as BillingUiState
-                val sync = values[3] as CloudSyncState
                 _uiState.update { prev ->
                     prev.copy(
                         settings = settings,
@@ -144,7 +137,7 @@ class RidgePitchViewModel @JvmOverloads constructor(
                         cloudSyncState = sync,
                     )
                 }
-            }
+            }.collect()
         }
     }
 
