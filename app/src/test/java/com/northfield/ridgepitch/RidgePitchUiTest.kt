@@ -1,11 +1,13 @@
 package com.northfield.ridgepitch
 
 import android.app.Application
+import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performSemanticsAction
 import androidx.test.core.app.ApplicationProvider
 import com.northfield.ridgepitch.ui.RidgePitchAppRoot
 import com.northfield.ridgepitch.ui.RidgePitchViewModel
@@ -57,7 +59,9 @@ class RidgePitchUiTest {
         composeRule.onNodeWithTag("sheet_paywall").assertIsDisplayed()
 
         // Enable QA Debug Pro Preview
-        composeRule.onNodeWithTag("switch_debug_pro_preview").performScrollTo().performClick()
+        composeRule.onNodeWithTag("switch_debug_pro_preview")
+            .performScrollTo()
+            .performSemanticsAction(SemanticsActions.OnClick)
         composeRule.waitUntil(timeoutMillis = 5000) {
             viewModel.uiState.value.isPro
         }

@@ -275,7 +275,7 @@ fun RidgePitchAppRoot(
         if (state.showPaywall) {
             PaywallSheet(
                 billingState = state.billingState,
-                debugProPreview = state.settings.debugProPreview,
+                debugProPreview = state.debugProOverride ?: state.settings.debugProPreview,
                 onToggleDebugPreview = viewModel::toggleDebugProPreview,
                 onPurchaseSku = viewModel::purchaseSku,
                 onRestorePurchases = viewModel::restorePurchases,

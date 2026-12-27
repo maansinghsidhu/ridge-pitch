@@ -155,9 +155,12 @@ fun PaywallSheet(
             if (BuildConfig.DEBUG) {
                 Spacer(modifier = Modifier.height(12.dp))
                 Surface(
+                    onClick = { onToggleDebugPreview(!debugProPreview) },
                     color = MaterialTheme.colorScheme.surfaceVariant,
                     shape = RoundedCornerShape(12.dp),
-                    modifier = Modifier.fillMaxWidth(),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("card_debug_pro_preview"),
                 ) {
                     Row(
                         modifier = Modifier

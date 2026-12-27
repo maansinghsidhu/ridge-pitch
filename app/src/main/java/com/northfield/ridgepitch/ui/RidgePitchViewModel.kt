@@ -79,9 +79,11 @@ data class RidgePitchUiState(
     val isAiLoading: Boolean = false,
     val aiSuggestion: AiRoofSpecSuggestion? = null,
     val showRatesDialog: Boolean = false,
+    val debugProOverride: Boolean? = null,
 ) {
     val isPro: Boolean
-        get() = billingState.isPlayProActive || (BuildConfig.DEBUG && settings.debugProPreview)
+        get() = billingState.isPlayProActive ||
+            (BuildConfig.DEBUG && (debugProOverride ?: settings.debugProPreview))
 
     val takeoff: RoofTakeoffResult
         get() = RoofTakeoffEngine.calculateTakeoff(
@@ -509,7 +511,10 @@ class RidgePitchViewModel @JvmOverloads constructor(
     fun toggleDebugProPreview(enabled: Boolean) {
         if (!BuildConfig.DEBUG) return
         _uiState.update {
-            it.copy(settings = it.settings.copy(debugProPreview = enabled))
+            it.copy(
+                debugProOverride = enabled,
+                settings = it.settings.copy(debugProPreview = enabled),
+            )
         }
         viewModelScope.launch {
             repository.preferences.setDebugProPreview(enabled)
