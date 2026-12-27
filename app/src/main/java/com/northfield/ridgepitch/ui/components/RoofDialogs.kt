@@ -37,7 +37,7 @@ import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.ExperimentalComposeUiApi
@@ -64,25 +64,25 @@ fun FacetEditorSheet(
     onSave: (RoofFacet) -> Unit,
     onDismiss: () -> Unit,
 ) {
-    var name by remember(existingFacet) {
+    var name by rememberSaveable(existingFacet) {
         mutableStateOf(existingFacet?.name ?: "Garage Wing")
     }
-    var facetType by remember(existingFacet) {
+    var facetType by rememberSaveable(existingFacet) {
         mutableStateOf(existingFacet?.facetType ?: FacetType.GABLE)
     }
-    var lengthText by remember(existingFacet) {
+    var lengthText by rememberSaveable(existingFacet) {
         mutableStateOf((existingFacet?.horizontalLengthFt ?: 24.0).toInt().toString())
     }
-    var widthText by remember(existingFacet) {
+    var widthText by rememberSaveable(existingFacet) {
         mutableStateOf((existingFacet?.horizontalWidthFt ?: 22.0).toInt().toString())
     }
-    var riseText by remember(existingFacet) {
+    var riseText by rememberSaveable(existingFacet) {
         mutableStateOf((existingFacet?.risePer12 ?: 6.0).let { RoofTakeoffEngine.formatRise(it) })
     }
-    var valleyText by remember(existingFacet) {
+    var valleyText by rememberSaveable(existingFacet) {
         mutableStateOf((existingFacet?.valleyLengthFt ?: 0.0).toInt().toString())
     }
-    var hipText by remember(existingFacet) {
+    var hipText by rememberSaveable(existingFacet) {
         mutableStateOf((existingFacet?.hipLengthFt ?: 0.0).toInt().toString())
     }
 
@@ -418,11 +418,11 @@ fun RegionalRatesDialog(
     onSave: (RegionalRates) -> Unit,
     onDismiss: () -> Unit,
 ) {
-    var betterMat by remember(rates) { mutableStateOf(rates.betterMaterialPerSq.toInt().toString()) }
-    var laborSq by remember(rates) { mutableStateOf(rates.baseLaborPerSq.toInt().toString()) }
-    var tearOffSq by remember(rates) { mutableStateOf(rates.tearOffPerSq.toInt().toString()) }
-    var layers by remember(rates) { mutableStateOf(rates.tearOffLayers.toString()) }
-    var marginPct by remember(rates) { mutableStateOf(rates.overheadAndMarginPct.toInt().toString()) }
+    var betterMat by rememberSaveable(rates) { mutableStateOf(rates.betterMaterialPerSq.toInt().toString()) }
+    var laborSq by rememberSaveable(rates) { mutableStateOf(rates.baseLaborPerSq.toInt().toString()) }
+    var tearOffSq by rememberSaveable(rates) { mutableStateOf(rates.tearOffPerSq.toInt().toString()) }
+    var layers by rememberSaveable(rates) { mutableStateOf(rates.tearOffLayers.toString()) }
+    var marginPct by rememberSaveable(rates) { mutableStateOf(rates.overheadAndMarginPct.toInt().toString()) }
 
     AlertDialog(
         onDismissRequest = onDismiss,

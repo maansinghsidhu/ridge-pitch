@@ -1,0 +1,27 @@
+appId: com.northfield.ridgepitch
+---
+- launchApp:
+    clearState: false
+- tapOn:
+    id: "nav_tab_takeoff"
+- scrollUntilVisible:
+    element:
+      id: "text_vent_status"
+    direction: DOWN
+- tapOn:
+    id: "chip_vent_1_150"
+- assertVisible:
+    id: "text_vent_status"
+- scrollUntilVisible:
+    element:
+      id: "btn_ridge_vent_plus"
+    direction: DOWN
+- tapOn:
+    id: "btn_ridge_vent_plus"
+- scrollUntilVisible:
+    element:
+      id: "btn_soffit_plus"
+    direction: DOWN
+- tapOn:
+    id: "btn_soffit_plus"
+- takeScreenshot: "02-ridge-vent-nfa-balance"

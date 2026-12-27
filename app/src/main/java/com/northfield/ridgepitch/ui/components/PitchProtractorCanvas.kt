@@ -16,6 +16,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -135,7 +136,7 @@ fun PitchProtractorCanvasCard(
                     FilledTonalButton(
                         onClick = onOpenCameraReticle,
                         modifier = Modifier
-                            .height(48.dp)
+                            .heightIn(min = 48.dp)
                             .testTag("btn_open_camera_reticle"),
                     ) {
                         Icon(
@@ -146,7 +147,6 @@ fun PitchProtractorCanvasCard(
                         Spacer(modifier = Modifier.width(6.dp))
                         Text(
                             text = stringResource(R.string.action_sight_pitch),
-                            maxLines = 1,
                         )
                     }
                 }

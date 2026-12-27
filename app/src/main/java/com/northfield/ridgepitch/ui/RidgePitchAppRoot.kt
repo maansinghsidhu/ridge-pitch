@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -367,7 +368,9 @@ private fun HudTopInstrumentBar(
                     } else {
                         MaterialTheme.colorScheme.primaryContainer
                     },
-                    modifier = Modifier.testTag("chip_hud_pro"),
+                    modifier = Modifier
+                        .heightIn(min = 48.dp)
+                        .testTag("chip_hud_pro"),
                 ) {
                     Row(
                         modifier = Modifier.padding(horizontal = 10.dp, vertical = 8.dp),

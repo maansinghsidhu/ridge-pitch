@@ -38,6 +38,7 @@ import com.northfield.ridgepitch.R
 import com.northfield.ridgepitch.data.preferences.UserSettingsState
 import com.northfield.ridgepitch.data.sync.CloudSyncState
 import com.northfield.ridgepitch.domain.VentilationCodeRatio
+import com.northfield.ridgepitch.ui.components.findActivity
 
 @Composable
 fun SyncProWorkbench(
@@ -55,7 +56,7 @@ fun SyncProWorkbench(
     modifier: Modifier = Modifier,
 ) {
     val context = LocalContext.current
-    val activity = context as? Activity
+    val activity = context.findActivity()
 
     LazyColumn(
         modifier = modifier

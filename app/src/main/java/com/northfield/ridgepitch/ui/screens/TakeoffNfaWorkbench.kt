@@ -162,10 +162,15 @@ fun TakeoffNfaWorkbench(
                 VentilationStatus.INTAKE_DEFICIT -> stringResource(R.string.vent_status_intake_deficit)
                 VentilationStatus.BOTH_DEFICIT -> stringResource(R.string.vent_status_both_deficit)
             }
-            val statusColor = if (vent.status == VentilationStatus.BALANCED) {
-                MaterialTheme.colorScheme.secondary
+            val statusContainerColor = if (vent.status == VentilationStatus.BALANCED) {
+                MaterialTheme.colorScheme.secondaryContainer
             } else {
-                MaterialTheme.colorScheme.primary
+                MaterialTheme.colorScheme.primaryContainer
+            }
+            val statusContentColor = if (vent.status == VentilationStatus.BALANCED) {
+                MaterialTheme.colorScheme.onSecondaryContainer
+            } else {
+                MaterialTheme.colorScheme.onPrimaryContainer
             }
 
             Surface(
@@ -182,15 +187,17 @@ fun TakeoffNfaWorkbench(
                         Text(
                             text = stringResource(R.string.section_irc_ventilation),
                             style = MaterialTheme.typography.titleLarge,
+                            modifier = Modifier.weight(1f),
                         )
+                        Spacer(modifier = Modifier.width(8.dp))
                         Surface(
-                            color = statusColor.copy(alpha = 0.14f),
+                            color = statusContainerColor,
                             shape = RoundedCornerShape(8.dp),
                         ) {
                             Text(
                                 text = statusText,
                                 style = TabularMetricSmall,
-                                color = statusColor,
+                                color = statusContentColor,
                                 modifier = Modifier
                                     .padding(horizontal = 8.dp, vertical = 4.dp)
                                     .testTag("text_vent_status"),

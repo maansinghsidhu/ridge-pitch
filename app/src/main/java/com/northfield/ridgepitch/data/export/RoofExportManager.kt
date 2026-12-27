@@ -16,6 +16,7 @@ import com.northfield.ridgepitch.domain.RoofTakeoffResult
 import com.northfield.ridgepitch.domain.ShingleSpec
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import java.io.ByteArrayOutputStream
 import java.io.File
 import java.io.FileOutputStream
 import java.util.Locale
@@ -46,9 +47,23 @@ class RoofExportManager(context: Context) {
 
     suspend fun readBoundedBackupFromUri(uri: Uri): Result<EstimateBackupPayload> = withContext(Dispatchers.IO) {
         runCatching {
+            val maxAllowed = ExportSanitizer.MAX_JSON_IMPORT_BYTES
             val bytes = appContext.contentResolver.openInputStream(uri)?.use { input ->
-                val raw = input.readBytes()
-                raw
+                val buffer = ByteArray(8192)
+                val out = ByteArrayOutputStream()
+                var total = 0
+                while (true) {
+                    val read = input.read(buffer)
+                    if (read == -1) break
+                    total += read
+                    if (total > maxAllowed) {
+                        throw IllegalArgumentException(
+                            "Backup exceeds ${maxAllowed / 1024} KB limit.",
+                        )
+                    }
+                    out.write(buffer, 0, read)
+                }
+                out.toByteArray()
             } ?: error("Cannot open selected backup file.")
             ExportSanitizer.decodeBoundedBackupJson(bytes).getOrThrow()
         }
