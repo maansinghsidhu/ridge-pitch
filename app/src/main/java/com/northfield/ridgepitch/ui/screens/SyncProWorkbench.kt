@@ -13,9 +13,9 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.outlined.Login
+import androidx.compose.material.icons.automirrored.outlined.Logout
 import androidx.compose.material.icons.outlined.CloudSync
-import androidx.compose.material.icons.outlined.Login
-import androidx.compose.material.icons.outlined.Logout
 import androidx.compose.material.icons.outlined.Policy
 import androidx.compose.material.icons.outlined.WorkspacePremium
 import androidx.compose.material3.Button
@@ -162,7 +162,7 @@ fun SyncProWorkbench(
                                     .height(48.dp)
                                     .testTag("btn_google_signin"),
                             ) {
-                                Icon(Icons.Outlined.Login, contentDescription = null)
+                                Icon(Icons.AutoMirrored.Outlined.Login, contentDescription = null)
                                 Spacer(modifier = Modifier.width(6.dp))
                                 Text(stringResource(R.string.action_google_signin))
                             }
@@ -174,7 +174,7 @@ fun SyncProWorkbench(
                                     .height(48.dp)
                                     .testTag("btn_google_signout"),
                             ) {
-                                Icon(Icons.Outlined.Logout, contentDescription = null)
+                                Icon(Icons.AutoMirrored.Outlined.Logout, contentDescription = null)
                                 Spacer(modifier = Modifier.width(6.dp))
                                 Text(stringResource(R.string.action_sign_out))
                             }

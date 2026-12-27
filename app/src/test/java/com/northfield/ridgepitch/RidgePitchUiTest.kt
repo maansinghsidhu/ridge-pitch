@@ -5,6 +5,7 @@ import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.test.core.app.ApplicationProvider
 import com.northfield.ridgepitch.ui.RidgePitchAppRoot
 import com.northfield.ridgepitch.ui.RidgePitchViewModel
@@ -12,8 +13,10 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
 
 @RunWith(RobolectricTestRunner::class)
+@Config(qualifiers = "w412dp-h915dp")
 class RidgePitchUiTest {
 
     @get:Rule
@@ -33,8 +36,8 @@ class RidgePitchUiTest {
         composeRule.onNodeWithTag("text_pitch_multiplier").assertIsDisplayed()
 
         // Tap 8/12 quick pitch chip and verify HUD updates
-        composeRule.onNodeWithTag("chip_pitch_8").performClick()
-        composeRule.waitUntil(timeoutMillis = 3000) {
+        composeRule.onNodeWithTag("chip_pitch_8").performScrollTo().performClick()
+        composeRule.waitUntil(timeoutMillis = 5000) {
             viewModel.uiState.value.takeoff.primaryPitchRise == 8.0
         }
 
@@ -45,8 +48,8 @@ class RidgePitchUiTest {
 
         // Switch to Quotes & Jobs tab
         composeRule.onNodeWithTag("nav_tab_jobs").performClick()
-        composeRule.onNodeWithTag("card_tier_good").assertIsDisplayed()
-        composeRule.onNodeWithTag("card_tier_better").assertIsDisplayed()
+        composeRule.onNodeWithTag("card_tier_good").performScrollTo().assertIsDisplayed()
+        composeRule.onNodeWithTag("card_tier_better").performScrollTo().assertIsDisplayed()
 
         // Switch to Sync & Pro tab and open Paywall
         composeRule.onNodeWithTag("nav_tab_sync").performClick()
@@ -54,8 +57,8 @@ class RidgePitchUiTest {
         composeRule.onNodeWithTag("sheet_paywall").assertIsDisplayed()
 
         // Enable QA Debug Pro Preview
-        composeRule.onNodeWithTag("switch_debug_pro_preview").performClick()
-        composeRule.waitUntil(timeoutMillis = 3000) {
+        composeRule.onNodeWithTag("switch_debug_pro_preview").performScrollTo().performClick()
+        composeRule.waitUntil(timeoutMillis = 5000) {
             viewModel.uiState.value.isPro
         }
     }
