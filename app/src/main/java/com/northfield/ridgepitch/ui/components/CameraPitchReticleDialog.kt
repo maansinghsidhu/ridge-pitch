@@ -7,6 +7,7 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.camera.core.CameraSelector
 import androidx.camera.core.Preview
 import androidx.camera.lifecycle.ProcessCameraProvider
+import androidx.camera.lifecycle.awaitInstance
 import androidx.camera.view.PreviewView
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
@@ -34,6 +35,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableDoubleStateOf
@@ -118,32 +120,26 @@ fun CameraPitchReticleDialog(
         ) {
             Box(modifier = Modifier.fillMaxSize()) {
                 if (hasCameraPermission && !cameraFailed) {
+                    val previewView = remember(context) { PreviewView(context) }
+                    LaunchedEffect(previewView, lifecycleOwner) {
+                        runCatching {
+                            val provider = ProcessCameraProvider.awaitInstance(context)
+                            val preview = Preview.Builder().build().also {
+                                it.surfaceProvider = previewView.surfaceProvider
+                            }
+                            provider.unbindAll()
+                            provider.bindToLifecycle(
+                                lifecycleOwner,
+                                CameraSelector.DEFAULT_BACK_CAMERA,
+                                preview,
+                            )
+                        }.onFailure {
+                            cameraFailed = true
+                        }
+                    }
                     AndroidView(
                         modifier = Modifier.fillMaxSize(),
-                        factory = { ctx ->
-                            val previewView = PreviewView(ctx)
-                            val future = ProcessCameraProvider.getInstance(ctx)
-                            future.addListener(
-                                {
-                                    runCatching {
-                                        val provider: ProcessCameraProvider = future.get()
-                                        val preview = Preview.Builder().build().also {
-                                            it.surfaceProvider = previewView.surfaceProvider
-                                        }
-                                        provider.unbindAll()
-                                        provider.bindToLifecycle(
-                                            lifecycleOwner,
-                                            CameraSelector.DEFAULT_BACK_CAMERA,
-                                            preview,
-                                        )
-                                    }.onFailure {
-                                        cameraFailed = true
-                                    }
-                                },
-                                ContextCompat.getMainExecutor(ctx),
-                            )
-                            previewView
-                        },
+                        factory = { previewView },
                     )
                 } else {
                     Column(
