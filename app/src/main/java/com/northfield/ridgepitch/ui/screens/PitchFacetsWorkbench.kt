@@ -314,7 +314,9 @@ fun PitchFacetsWorkbench(
                                 text = "${facet.name} (${facet.facetType.name})",
                                 style = MaterialTheme.typography.titleMedium,
                             )
-                            val dims = "${facet.horizontalLengthFt.roundToInt()}x${facet.horizontalWidthFt.roundToInt()}"
+                            val lenFt = facet.horizontalLengthFt.roundToInt()
+                            val widFt = facet.horizontalWidthFt.roundToInt()
+                            val dims = "${lenFt}x$widFt"
                             val riseTxt = RoofTakeoffEngine.formatRise(facet.risePer12)
                             val areaTxt = metrics?.slopedAreaSqFt?.roundToInt() ?: 0
                             Text(
