@@ -1,0 +1,3 @@
+• Interfaccia in italiano per pendenza tetti, pacchi tegole e ventilazione IRC
+• Migliorata gestione barriere antigelo per climi freddi
+• Ottimizzazioni delle prestazioni per il reticolo CameraX e la distinta materiali

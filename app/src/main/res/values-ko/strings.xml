@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation & Top HUD -->
+    <string name="nav_pitch_facets">경사</string>
+    <string name="nav_takeoff_nfa">물량산출</string>
+    <string name="nav_jobs_quotes">견적</string>
+    <string name="nav_sync_pro">동기화 &amp; Pro</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_free">FREE</string>
+    <string name="cd_open_camera_reticle">CameraX 광학 지붕 경사 레티클 열기</string>
+
+    <!-- Quick Settings Tile, Shortcuts & Glance Widget -->
+    <string name="tile_sight_pitch">지붕 경사 측정</string>
+    <string name="shortcut_sight_short">경사 측정</string>
+    <string name="shortcut_sight_long">카메라로 지붕 경사 측정</string>
+    <string name="shortcut_gable_short">신규 박스</string>
+    <string name="shortcut_gable_long">신규 박스 지붕 물량산출</string>
+    <string name="widget_name">RidgePitch 물량 카드</string>
+    <string name="widget_description">활성 지붕 경사, 승수, 스퀘어 및 싱글 번들을 표시합니다.</string>
+    <string name="widget_tap_open">탭하여 워크벤치 열기</string>
+
+    <!-- Pitch & Facets Workbench -->
+    <string name="label_pitch_protractor">지붕 경사 각도기</string>
+    <string name="cd_pitch_protractor_canvas">인터랙티브 지붕 경사 각도기 (현재 12분의 %1$s)</string>
+    <string name="action_sight_pitch">경사 측정</string>
+    <string name="cd_decrease_pitch">경사를 0.5단 낮추기</string>
+    <string name="cd_increase_pitch">경사를 0.5단 높이기</string>
+    <string name="section_roof_presets">빠른 지붕 프리셋</string>
+    <string name="preset_gable">박스 24x40피트</string>
+    <string name="preset_hip">힙 30x48피트</string>
+    <string name="preset_valley">밸리 윙</string>
+    <string name="preset_gambrel">갬브렐 헛간</string>
+    <string name="action_ai_parse">AI 사진 사양 분석</string>
+    <string name="action_ai_parse_pro">AI 사양 (Pro)</string>
+    <string name="section_shingle_spec">싱글 시스템 &amp; 폐기 로스</string>
+    <string name="shingle_architectural">아키텍처럴 (3번들/sq)</string>
+    <string name="shingle_three_tab">3탭 (3번들/sq)</string>
+    <string name="shingle_designer">디자이너 (4번들/sq)</string>
+    <string name="label_waste_factor">폐기 허용치: %1$d%%</string>
+    <string name="action_auto_waste">자동 로스 계산</string>
+    <string name="label_double_ice_eave">한랭지용 이중 아이스 바리어</string>
+    <string name="sub_double_ice_eave">모든 처마에 6피트 방수 멤브레인 적용</string>
+    <string name="section_roof_facets">지붕 면 (%1$d)</string>
+    <string name="action_add_facet">면 추가</string>
+    <string name="empty_facets_title">추가된 지붕 면이 없습니다</string>
+    <string name="empty_facets_body">표준 박스 프리셋을 불러오거나 첫 번째 지붕 평면을 추가하세요.</string>
+    <string name="cd_edit_facet">지붕 면 편집</string>
+    <string name="cd_delete_facet">지붕 면 삭제</string>
+
+    <!-- CameraX Optical Reticle -->
+    <string name="reticle_title">차도 광학 경사 레티클</string>
+    <string name="camera_fallback_title">센서 기울기 모드</string>
+    <string name="camera_fallback_body">카메라 권한을 허용하여 실시간 박스 프레이밍을 오버레이하거나, 라이브 레벨 레티클로 경사를 측정하세요.</string>
+    <string name="action_enable_camera">카메라 활성화</string>
+    <string name="cd_close">닫기</string>
+    <string name="reticle_sensor_live">가속도계 레티클 라이브</string>
+    <string name="reticle_manual_trim">수동 레티클 조절</string>
+    <string name="action_manual_trim">수동 조절</string>
+    <string name="action_use_sensor">센서 사용</string>
+    <string name="action_lock_pitch">%1$s/12 경사 고정</string>
+
+    <!-- Takeoff & IRC Ventilation Workbench -->
+    <string name="kpi_gross_squares">총 스퀘어</string>
+    <string name="kpi_net_sq">순수 %1$s sq</string>
+    <string name="kpi_field_bundles">필드 번들</string>
+    <string name="kpi_cap_bundles">+%1$d 용마루 캡 번들</string>
+    <string name="section_material_bom">자재 물량 산출 목록</string>
+    <string name="bom_field_shingles">필드 싱글</string>
+    <string name="bom_hip_ridge_cap">힙 &amp; 릿지 캡</string>
+    <string name="bom_starter_strip">스타터 스트립</string>
+    <string name="bom_ice_water">아이스 &amp; 워터 쉴드</string>
+    <string name="bom_synthetic_underlayment">합성 언더레이먼트</string>
+    <string name="bom_drip_edge">10피트 드립 에지</string>
+    <string name="bom_valley_flashing">10피트 W-밸리 후레싱</string>
+    <string name="bom_coil_nails">1-1/4인치 코일 네일</string>
+    <string name="unit_bundles">%1$d 번들</string>
+    <string name="unit_rolls">%1$d 롤</string>
+    <string name="unit_sticks">%1$d 개</string>
+    <string name="unit_boxes">%1$d 상자</string>
+    <string name="section_irc_ventilation">IRC R806.2 NFA 환기</string>
+    <string name="vent_status_balanced">균형 잡힘</string>
+    <string name="vent_status_exhaust_deficit">배기 부족</string>
+    <string name="vent_status_intake_deficit">흡기 부족</string>
+    <string name="vent_status_both_deficit">흡기 및 배기 부족</string>
+    <string name="vent_ratio_300">IRC 1:300</string>
+    <string name="vent_ratio_150">IRC 1:150</string>
+    <string name="vent_exhaust_readout">용마루 배기: %1$d / %2$d 평방인치 NFA</string>
+    <string name="vent_intake_readout">소핏 흡기: %1$d / %2$d 평방인치 NFA</string>
+    <string name="label_ridge_vent_ft">용마루 환기: %1$d 리니어 피트</string>
+    <string name="label_soffit_vent_ft">소핏 환기: %1$d 리니어 피트</string>
+    <string name="cd_decrease_ridge">용마루 환기 길이 줄이기</string>
+    <string name="cd_increase_ridge">용마루 환기 길이 늘리기</string>
+    <string name="cd_decrease_soffit">소핏 환기 길이 줄이기</string>
+    <string name="cd_increase_soffit">소핏 환기 길이 늘리기</string>
+    <string name="vent_recommended_ridge">권장 용마루 환기 길이: %1$d 리니어 피트</string>
+    <string name="action_share_order">주문 공유</string>
+    <string name="action_export_csv">CSV 내보내기</string>
+
+    <!-- Jobs & Quotes Workbench -->
+    <string name="section_job_details">실측 조사 &amp; 고객 견적</string>
+    <string name="field_job_title">프로젝트명</string>
+    <string name="field_client_name">고객명</string>
+    <string name="field_job_address">현장 주소</string>
+    <string name="action_save_estimate">견적 저장</string>
+    <string name="action_edit_rates">지역별 단가</string>
+    <string name="action_rates_pro">단가 (Pro)</string>
+    <string name="section_good_better_best">굿 / 베터 / 베스트 제안</string>
+    <string name="badge_steep_slope">급경사 할증 요율</string>
+    <string name="badge_standard_slope">표준 경사</string>
+    <string name="tier_good_label">굿 • 3탭 이코노미</string>
+    <string name="tier_better_label">베터 • 아키텍처럴 라미네이트</string>
+    <string name="tier_best_label">베스트 • 클래스4 내충격 디자이너</string>
+    <string name="tier_cost_breakdown">자재 $%1$d • 노임 $%2$d • 철거 $%3$d</string>
+    <string name="tier_margin_label">마진 %1$d%%</string>
+    <string name="section_margin_analytics">원가 대 마진 분석</string>
+    <string name="action_export_pdf">브랜드 PDF 제안서 내보내기</string>
+    <string name="action_export_pdf_pro">브랜드 PDF 제안서 (Pro)</string>
+    <string name="action_export_json">JSON 내보내기</string>
+    <string name="action_import_json">JSON 가져오기</string>
+    <string name="section_saved_inspections">저장된 지붕 견적 (%1$d)</string>
+    <string name="empty_saved_title">저장된 실측 조사 없음</string>
+    <string name="empty_saved_body">위의 견적 저장을 탭하여 이 물량산출을 오프라인에 저장하세요.</string>
+    <string name="cd_delete_estimate">저장된 지붕 견적 삭제</string>
+
+    <!-- Dialogs & AI Parser -->
+    <string name="title_add_facet">지붕 면 추가</string>
+    <string name="title_edit_facet">지붕 면 편집</string>
+    <string name="field_facet_name">면 이름</string>
+    <string name="field_facet_type">기하학 유형</string>
+    <string name="field_length_ft">길이 (피트)</string>
+    <string name="field_width_ft">너비 (피트)</string>
+    <string name="field_pitch_rise">경사 (/12)</string>
+    <string name="field_valley_ft">밸리 (피트)</string>
+    <string name="field_hip_ft">힙 (피트)</string>
+    <string name="action_cancel">취소</string>
+    <string name="action_save">저장</string>
+    <string name="action_close">닫기</string>
+    <string name="ai_parser_title">AI 지붕 &amp; 싱글 파서</string>
+    <string name="ai_parser_subtitle">항공 지붕 스크린샷이나 싱글 포장 사진을 선택하여 면 복잡성과 사양을 분류하세요.</string>
+    <string name="action_pick_photo">사진 선택</string>
+    <string name="action_ai_sample">샘플 스캔</string>
+    <string name="ai_analyzing">Gemini 2.5 Flash로 지붕 사진 분석 중…</string>
+    <string name="action_apply_ai_spec">사양을 물량산출에 적용</string>
+    <string name="title_regional_rates">지역별 노임 &amp; 철거 단가</string>
+    <string name="field_material_sq_rate">아키 자재비 ($/sq)</string>
+    <string name="field_labor_sq_rate">기본 노임 ($/sq)</string>
+    <string name="field_tearoff_sq_rate">철거비 ($/sq)</string>
+    <string name="field_tearoff_layers">철거 층수 (0-3)</string>
+    <string name="field_margin_pct" formatted="false">목표 총 마진 (%)</string>
+
+    <!-- Paywall & Billing -->
+    <string name="paywall_title">RidgePitch Pro</string>
+    <string name="paywall_subtitle">AI 항공/포장 사진 분석, 브랜드 굿/베터/베스트 PDF 제안서, 지역별 철거 가격 및 암호화된 클라우드 동기화 잠금 해제.</string>
+    <string name="pro_benefit_ai">Gemini 2.5 Flash 항공 지붕 &amp; 싱글 포장 파서</string>
+    <string name="pro_benefit_pdf">고객용 굿/베터/베스트 PDF 지붕 제안서</string>
+    <string name="pro_benefit_sync">Google 로그인을 통한 멀티 기기 클라우드 동기화</string>
+    <string name="pro_benefit_analytics">맞춤형 철거/노임 단가 &amp; 마진 분석</string>
+    <string name="sku_yearly_title">Pro 연간</string>
+    <string name="sku_yearly_badge" formatted="false">최고 가성비 • 44% 할인</string>
+    <string name="sku_monthly_title">Pro 월간</string>
+    <string name="sku_monthly_sub">유연한 성수기 이용</string>
+    <string name="sku_lifetime_title">Pro 평생 소장</string>
+    <string name="sku_lifetime_sub">일회성 구매, 갱신 없음</string>
+    <string name="billing_pending_notice">Google Play 승인 대기 중.</string>
+    <string name="debug_pro_preview_title">QA / 디버그 Pro 미리보기</string>
+    <string name="debug_pro_preview_sub">오프라인 테스트를 위해 Pro 도구를 일시적으로 미리보기</string>
+    <string name="action_restore_purchases">복원</string>
+
+    <!-- Sync & Settings Workbench -->
+    <string name="pro_status_active">RidgePitch Pro 활성화됨</string>
+    <string name="pro_status_free">RidgePitch 무료 견적기</string>
+    <string name="pro_status_summary" formatted="false">오프라인 경사 각도기, 싱글 번들, NFA 용마루 환기 계산 및 CSV 내보내기는 항상 100% 무료입니다.</string>
+    <string name="action_manage_pro">Pro 플랜 보기</string>
+    <string name="action_upgrade_pro">Pro로 업그레이드</string>
+    <string name="section_cloud_sync">선택적 클라우드 백업 &amp; 동기화</string>
+    <string name="sync_signed_in_as">%1$s(으)로 로그인됨</string>
+    <string name="sync_optional_ready">멀티 기기 Firestore 백업을 원할 때만 Google로 로그인하세요.</string>
+    <string name="sync_offline_preview">오프라인 모드 활성화됨. 모든 견적은 기기에 비공개로 유지됩니다.</string>
+    <string name="action_google_signin">Google 로그인</string>
+    <string name="action_sign_out">로그아웃</string>
+    <string name="action_sync_now">지금 동기화</string>
+    <string name="section_preferences">워크벤치 환경설정</string>
+    <string name="pref_dynamic_color">Material You 다이내믹 컬러</string>
+    <string name="pref_dynamic_color_sub">슬레이트 &amp; 코퍼 팔레트 대신 배경화면 색상 사용</string>
+    <string name="pref_double_ice">기본 이중 아이스 바리어</string>
+    <string name="pref_double_ice_sub">6피트 처마 얼음 및 물 보호 기능으로 새 작업 시작</string>
+    <string name="pref_default_vent_code">기본 IRC 환기 코드</string>
+    <string name="app_legal_footer">RidgePitch v%1$s • Northfield Software LTD</string>
+    <string name="action_privacy_policy">개인정보 처리방침</string>
+</resources>

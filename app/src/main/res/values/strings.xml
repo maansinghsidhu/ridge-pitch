@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">RidgePitch</string>
+
+    <!-- Navigation & Top HUD -->
+    <string name="nav_pitch_facets">Pitch</string>
+    <string name="nav_takeoff_nfa">Takeoff</string>
+    <string name="nav_jobs_quotes">Quotes</string>
+    <string name="nav_sync_pro">Sync &amp; Pro</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_free">FREE</string>
+    <string name="cd_open_camera_reticle">Open CameraX optical pitch reticle</string>
+
+    <!-- Quick Settings Tile, Shortcuts & Glance Widget -->
+    <string name="tile_sight_pitch">Sight Roof Pitch</string>
+    <string name="shortcut_sight_short">Sight Pitch</string>
+    <string name="shortcut_sight_long">Sight Roof Pitch via Camera</string>
+    <string name="shortcut_gable_short">New Gable</string>
+    <string name="shortcut_gable_long">New Gable Roof Takeoff</string>
+    <string name="widget_name">RidgePitch Takeoff Card</string>
+    <string name="widget_description">Shows active roof pitch, multiplier, squares, and shingle bundles.</string>
+    <string name="widget_tap_open">Tap to open workbench</string>
+
+    <!-- Pitch & Facets Workbench -->
+    <string name="label_pitch_protractor">Roof Pitch Protractor</string>
+    <string name="cd_pitch_protractor_canvas">Interactive roof pitch protractor currently at %1$s over 12</string>
+    <string name="action_sight_pitch">Sight Pitch</string>
+    <string name="cd_decrease_pitch">Decrease pitch by half unit</string>
+    <string name="cd_increase_pitch">Increase pitch by half unit</string>
+    <string name="section_roof_presets">Quick Roof Presets</string>
+    <string name="preset_gable">Gable 24x40</string>
+    <string name="preset_hip">Hip 30x48</string>
+    <string name="preset_valley">Valley Wing</string>
+    <string name="preset_gambrel">Gambrel Barn</string>
+    <string name="action_ai_parse">AI Photo Spec</string>
+    <string name="action_ai_parse_pro">AI Spec (Pro)</string>
+    <string name="section_shingle_spec">Shingle System &amp; Waste</string>
+    <string name="shingle_architectural">Architectural (3/sq)</string>
+    <string name="shingle_three_tab">3-Tab (3/sq)</string>
+    <string name="shingle_designer">Designer (4/sq)</string>
+    <string name="label_waste_factor">Waste Allowance: %1$d%%</string>
+    <string name="action_auto_waste">Auto Waste</string>
+    <string name="label_double_ice_eave">Cold-Climate Double Ice Eave</string>
+    <string name="sub_double_ice_eave">Applies 6 ft ice and water barrier along all eaves</string>
+    <string name="section_roof_facets">Roof Facets (%1$d)</string>
+    <string name="action_add_facet">Add Facet</string>
+    <string name="empty_facets_title">No roof facets added yet</string>
+    <string name="empty_facets_body">Load a standard gable preset or add your first roof plane.</string>
+    <string name="cd_edit_facet">Edit roof facet</string>
+    <string name="cd_delete_facet">Delete roof facet</string>
+
+    <!-- CameraX Optical Reticle -->
+    <string name="reticle_title">Driveway Optical Pitch Reticle</string>
+    <string name="camera_fallback_title">Sensor Inclination Mode</string>
+    <string name="camera_fallback_body">Grant camera permission to overlay live gable framing, or sight slope using the live level reticle.</string>
+    <string name="action_enable_camera">Enable Camera</string>
+    <string name="cd_close">Close</string>
+    <string name="reticle_sensor_live">Accelerometer Reticle Live</string>
+    <string name="reticle_manual_trim">Manual Reticle Trim</string>
+    <string name="action_manual_trim">Manual Trim</string>
+    <string name="action_use_sensor">Use Sensor</string>
+    <string name="action_lock_pitch">Lock %1$s/12 Pitch</string>
+
+    <!-- Takeoff & IRC Ventilation Workbench -->
+    <string name="kpi_gross_squares">Gross Squares</string>
+    <string name="kpi_net_sq">Net %1$s sq</string>
+    <string name="kpi_field_bundles">Field Bundles</string>
+    <string name="kpi_cap_bundles">+%1$d ridge cap bdl</string>
+    <string name="section_material_bom">Material Takeoff List</string>
+    <string name="bom_field_shingles">Field Shingles</string>
+    <string name="bom_hip_ridge_cap">Hip &amp; Ridge Cap</string>
+    <string name="bom_starter_strip">Starter Strip</string>
+    <string name="bom_ice_water">Ice &amp; Water Shield</string>
+    <string name="bom_synthetic_underlayment">Synthetic Underlayment</string>
+    <string name="bom_drip_edge">10-ft Drip Edge</string>
+    <string name="bom_valley_flashing">10-ft W-Valley Flashing</string>
+    <string name="bom_coil_nails">1-1/4 in Coil Nails</string>
+    <string name="unit_bundles">%1$d bdl</string>
+    <string name="unit_rolls">%1$d rolls</string>
+    <string name="unit_sticks">%1$d sticks</string>
+    <string name="unit_boxes">%1$d boxes</string>
+    <string name="section_irc_ventilation">IRC R806.2 NFA Ventilation</string>
+    <string name="vent_status_balanced">BALANCED</string>
+    <string name="vent_status_exhaust_deficit">EXHAUST DEFICIT</string>
+    <string name="vent_status_intake_deficit">INTAKE DEFICIT</string>
+    <string name="vent_status_both_deficit">INTAKE &amp; EXHAUST LOW</string>
+    <string name="vent_ratio_300">IRC 1:300</string>
+    <string name="vent_ratio_150">IRC 1:150</string>
+    <string name="vent_exhaust_readout">Ridge Exhaust: %1$d / %2$d sq in NFA</string>
+    <string name="vent_intake_readout">Soffit Intake: %1$d / %2$d sq in NFA</string>
+    <string name="label_ridge_vent_ft">Ridge Vent: %1$d lin ft</string>
+    <string name="label_soffit_vent_ft">Soffit Vent: %1$d lin ft</string>
+    <string name="cd_decrease_ridge">Decrease ridge vent length</string>
+    <string name="cd_increase_ridge">Increase ridge vent length</string>
+    <string name="cd_decrease_soffit">Decrease soffit vent length</string>
+    <string name="cd_increase_soffit">Increase soffit vent length</string>
+    <string name="vent_recommended_ridge">Recommended ridge vent run: %1$d lin ft</string>
+    <string name="action_share_order">Share Order</string>
+    <string name="action_export_csv">Export CSV</string>
+
+    <!-- Jobs & Quotes Workbench -->
+    <string name="section_job_details">Inspection &amp; Client Quote</string>
+    <string name="field_job_title">Project Title</string>
+    <string name="field_client_name">Client Name</string>
+    <string name="field_job_address">Job Address</string>
+    <string name="action_save_estimate">Save Job</string>
+    <string name="action_edit_rates">Regional Rates</string>
+    <string name="action_rates_pro">Rates (Pro)</string>
+    <string name="section_good_better_best">Good / Better / Best Proposal</string>
+    <string name="badge_steep_slope">STEEP SLOPE RATE</string>
+    <string name="badge_standard_slope">STANDARD SLOPE</string>
+    <string name="tier_good_label">Good • 3-Tab Value</string>
+    <string name="tier_better_label">Better • Architectural Laminate</string>
+    <string name="tier_best_label">Best • Class-4 Impact Designer</string>
+    <string name="tier_cost_breakdown">Mat $%1$d • Lab $%2$d • Tear $%3$d</string>
+    <string name="tier_margin_label">%1$d%% margin</string>
+    <string name="section_margin_analytics">Cost vs Margin Analytics</string>
+    <string name="action_export_pdf">Export Branded PDF Proposal</string>
+    <string name="action_export_pdf_pro">Branded PDF Proposal (Pro)</string>
+    <string name="action_export_json">Export JSON</string>
+    <string name="action_import_json">Import JSON</string>
+    <string name="section_saved_inspections">Saved Roof Jobs (%1$d)</string>
+    <string name="empty_saved_title">No saved inspections</string>
+    <string name="empty_saved_body">Tap Save Job above to store this takeoff offline.</string>
+    <string name="cd_delete_estimate">Delete saved roof job</string>
+
+    <!-- Dialogs & AI Parser -->
+    <string name="title_add_facet">Add Roof Facet</string>
+    <string name="title_edit_facet">Edit Roof Facet</string>
+    <string name="field_facet_name">Facet Name</string>
+    <string name="field_facet_type">Geometry Type</string>
+    <string name="field_length_ft">Length (ft)</string>
+    <string name="field_width_ft">Width (ft)</string>
+    <string name="field_pitch_rise">Pitch (/12)</string>
+    <string name="field_valley_ft">Valley (ft)</string>
+    <string name="field_hip_ft">Hip (ft)</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_close">Close</string>
+    <string name="ai_parser_title">AI Roof &amp; Shingle Parser</string>
+    <string name="ai_parser_subtitle">Pick an aerial roof screenshot or shingle wrapper photo to classify facet complexity and exposure specs.</string>
+    <string name="action_pick_photo">Pick Photo</string>
+    <string name="action_ai_sample">Sample Scan</string>
+    <string name="ai_analyzing">Analyzing roof photo with Gemini 2.5 Flash…</string>
+    <string name="action_apply_ai_spec">Apply Specs to Takeoff</string>
+    <string name="title_regional_rates">Regional Labor &amp; Tear-Off Rates</string>
+    <string name="field_material_sq_rate">Arch Material ($/sq)</string>
+    <string name="field_labor_sq_rate">Base Labor ($/sq)</string>
+    <string name="field_tearoff_sq_rate">Tear-Off ($/sq)</string>
+    <string name="field_tearoff_layers">Tear-Off Layers (0-3)</string>
+    <string name="field_margin_pct" formatted="false">Target Gross Margin (%)</string>
+
+    <!-- Paywall & Billing -->
+    <string name="paywall_title">RidgePitch Pro</string>
+    <string name="paywall_subtitle">Unlock AI aerial/wrapper photo parsing, branded Good/Better/Best PDF proposals, regional tear-off pricing, and encrypted cloud sync.</string>
+    <string name="pro_benefit_ai">Gemini 2.5 Flash aerial roof &amp; shingle wrapper parser</string>
+    <string name="pro_benefit_pdf">Client-ready Good/Better/Best PDF roofing proposals</string>
+    <string name="pro_benefit_sync">Multi-device cloud sync with Google Sign-In</string>
+    <string name="pro_benefit_analytics">Custom tear-off/labor rates &amp; margin analytics</string>
+    <string name="sku_yearly_title">Pro Annual</string>
+    <string name="sku_yearly_badge" formatted="false">Best Value • Save 44%</string>
+    <string name="sku_monthly_title">Pro Monthly</string>
+    <string name="sku_monthly_sub">Flexible job-season access</string>
+    <string name="sku_lifetime_title">Pro Lifetime</string>
+    <string name="sku_lifetime_sub">One-time unlock, zero renewals</string>
+    <string name="billing_pending_notice">Payment pending Google Play confirmation.</string>
+    <string name="debug_pro_preview_title">QA / Debug Pro Preview</string>
+    <string name="debug_pro_preview_sub">Temporarily preview Pro tools for offline testing</string>
+    <string name="action_restore_purchases">Restore</string>
+
+    <!-- Sync & Settings Workbench -->
+    <string name="pro_status_active">RidgePitch Pro Active</string>
+    <string name="pro_status_free">RidgePitch Free Estimator</string>
+    <string name="pro_status_summary" formatted="false">Offline pitch protractor, shingle bundles, NFA ridge-vent math, and CSV exports are always 100% free.</string>
+    <string name="action_manage_pro">View Pro Plans</string>
+    <string name="action_upgrade_pro">Upgrade to Pro</string>
+    <string name="section_cloud_sync">Optional Cloud Backup &amp; Sync</string>
+    <string name="sync_signed_in_as">Signed in as %1$s</string>
+    <string name="sync_optional_ready">Sign in with Google only if you want multi-device Firestore backup.</string>
+    <string name="sync_offline_preview">Offline mode active. All estimates stay private on your device.</string>
+    <string name="action_google_signin">Google Sign-In</string>
+    <string name="action_sign_out">Sign Out</string>
+    <string name="action_sync_now">Sync Now</string>
+    <string name="section_preferences">Workbench Preferences</string>
+    <string name="pref_dynamic_color">Material You Dynamic Color</string>
+    <string name="pref_dynamic_color_sub">Use wallpaper colors instead of Slate &amp; Copper palette</string>
+    <string name="pref_double_ice">Default Double Ice Barrier</string>
+    <string name="pref_double_ice_sub">Start new jobs with 6 ft eave ice-and-water protection</string>
+    <string name="pref_default_vent_code">Default IRC Ventilation Code</string>
+    <string name="app_legal_footer">RidgePitch v%1$s • Northfield Software LTD</string>
+    <string name="action_privacy_policy">Privacy Policy</string>
+</resources>

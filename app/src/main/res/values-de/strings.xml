@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation & Top HUD -->
+    <string name="nav_pitch_facets">Dach</string>
+    <string name="nav_takeoff_nfa">Aufmaß</string>
+    <string name="nav_jobs_quotes">Angebot</string>
+    <string name="nav_sync_pro">Sync &amp; Pro</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_free">GRATIS</string>
+    <string name="cd_open_camera_reticle">CameraX-optisches Dachneigungs-Fadenkreuz öffnen</string>
+
+    <!-- Quick Settings Tile, Shortcuts & Glance Widget -->
+    <string name="tile_sight_pitch">Dachneigung anvisieren</string>
+    <string name="shortcut_sight_short">Neigung messen</string>
+    <string name="shortcut_sight_long">Dachneigung per Kamera anvisieren</string>
+    <string name="shortcut_gable_short">Neues Satteldach</string>
+    <string name="shortcut_gable_long">Neues Satteldach-Aufmaß</string>
+    <string name="widget_name">RidgePitch Aufmaß-Karte</string>
+    <string name="widget_description">Zeigt aktive Dachneigung, Multiplikator, Squares und Schindelpakete.</string>
+    <string name="widget_tap_open">Zum Öffnen der Werkbank antippen</string>
+
+    <!-- Pitch & Facets Workbench -->
+    <string name="label_pitch_protractor">Dachneigungs-Winkelmesser</string>
+    <string name="cd_pitch_protractor_canvas">Interaktiver Dachneigungs-Winkelmesser, aktuell bei %1$s über 12</string>
+    <string name="action_sight_pitch">Neigung anvisieren</string>
+    <string name="cd_decrease_pitch">Neigung um halbe Einheit verringern</string>
+    <string name="cd_increase_pitch">Neigung um halbe Einheit erhöhen</string>
+    <string name="section_roof_presets">Schnell-Dachvorlagen</string>
+    <string name="preset_gable">Satteldach 24x40</string>
+    <string name="preset_hip">Walmdach 30x48</string>
+    <string name="preset_valley">Kehlen-Anbau</string>
+    <string name="preset_gambrel">Mansarddach</string>
+    <string name="action_ai_parse">KI-Foto-Spezifikation</string>
+    <string name="action_ai_parse_pro">KI-Spezifikation (Pro)</string>
+    <string name="section_shingle_spec">Schindelsystem &amp; Verschnitt</string>
+    <string name="shingle_architectural">Laminat (3/sq)</string>
+    <string name="shingle_three_tab">3-Tab (3/sq)</string>
+    <string name="shingle_designer">Designer (4/sq)</string>
+    <string name="label_waste_factor">Verschnittzuschlag: %1$d%%</string>
+    <string name="action_auto_waste">Autom. Verschnitt</string>
+    <string name="label_double_ice_eave">Doppelter Eisschutz (Kaltregionen)</string>
+    <string name="sub_double_ice_eave">Bringt 1,80 m Eis- und Wassersperre an allen Traufen an</string>
+    <string name="section_roof_facets">Dachflächen (%1$d)</string>
+    <string name="action_add_facet">Fläche hinzufügen</string>
+    <string name="empty_facets_title">Noch keine Dachflächen hinzugefügt</string>
+    <string name="empty_facets_body">Laden Sie eine Standard-Satteldachvorlage oder fügen Sie Ihre erste Dachfläche hinzu.</string>
+    <string name="cd_edit_facet">Dachfläche bearbeiten</string>
+    <string name="cd_delete_facet">Dachfläche löschen</string>
+
+    <!-- CameraX Optical Reticle -->
+    <string name="reticle_title">Optisches Neigungs-Fadenkreuz</string>
+    <string name="camera_fallback_title">Sensor-Neigungsmodus</string>
+    <string name="camera_fallback_body">Kameraberechtigung erteilen für Live-Satteldachlinien oder Neigungsmessung per Sensor-Fadenkreuz.</string>
+    <string name="action_enable_camera">Kamera aktivieren</string>
+    <string name="cd_close">Schließen</string>
+    <string name="reticle_sensor_live">Beschleunigungsmesser-Fadenkreuz aktiv</string>
+    <string name="reticle_manual_trim">Manuelle Fadenkreuz-Feineinstellung</string>
+    <string name="action_manual_trim">Manuell anpassen</string>
+    <string name="action_use_sensor">Sensor verwenden</string>
+    <string name="action_lock_pitch">Neigung %1$s/12 sperren</string>
+
+    <!-- Takeoff & IRC Ventilation Workbench -->
+    <string name="kpi_gross_squares">Brutto Squares</string>
+    <string name="kpi_net_sq">Netto %1$s sq</string>
+    <string name="kpi_field_bundles">Feld-Pakete</string>
+    <string name="kpi_cap_bundles">+%1$d Firstkappe bdl</string>
+    <string name="section_material_bom">Material-Stückliste</string>
+    <string name="bom_field_shingles">Feld-Schindeln</string>
+    <string name="bom_hip_ridge_cap">Grat- &amp; Firstkappen</string>
+    <string name="bom_starter_strip">Anfangsstreifen</string>
+    <string name="bom_ice_water">Eis- &amp; Wassersperre</string>
+    <string name="bom_synthetic_underlayment">Synthetische Unterlage</string>
+    <string name="bom_drip_edge">3-m Traufblech</string>
+    <string name="bom_valley_flashing">3-m W-Kehlblech</string>
+    <string name="bom_coil_nails">32 mm Coilnägel</string>
+    <string name="unit_bundles">%1$d bdl</string>
+    <string name="unit_rolls">%1$d Rollen</string>
+    <string name="unit_sticks">%1$d Stangen</string>
+    <string name="unit_boxes">%1$d Kartons</string>
+    <string name="section_irc_ventilation">IRC R806.2 NFA Belüftung</string>
+    <string name="vent_status_balanced">AUSGEGLICHEN</string>
+    <string name="vent_status_exhaust_deficit">ENTLÜFTUNGS-DEFIZIT</string>
+    <string name="vent_status_intake_deficit">ZULÜFTUNGS-DEFIZIT</string>
+    <string name="vent_status_both_deficit">ZULÜFTUNG &amp; ENTLÜFTUNG GERING</string>
+    <string name="vent_ratio_300">IRC 1:300</string>
+    <string name="vent_ratio_150">IRC 1:150</string>
+    <string name="vent_exhaust_readout">First-Entlüftung: %1$d / %2$d sq in NFA</string>
+    <string name="vent_intake_readout">Trauf-Zulüftung: %1$d / %2$d sq in NFA</string>
+    <string name="label_ridge_vent_ft">Firstlüftung: %1$d lfm</string>
+    <string name="label_soffit_vent_ft">Trauflüftung: %1$d lfm</string>
+    <string name="cd_decrease_ridge">Firstlüftungslänge verringern</string>
+    <string name="cd_increase_ridge">Firstlüftungslänge erhöhen</string>
+    <string name="cd_decrease_soffit">Trauflüftungslänge verringern</string>
+    <string name="cd_increase_soffit">Trauflüftungslänge erhöhen</string>
+    <string name="vent_recommended_ridge">Empfohlene Firstlüftungslänge: %1$d lfm</string>
+    <string name="action_share_order">Bestellung teilen</string>
+    <string name="action_export_csv">CSV exportieren</string>
+
+    <!-- Jobs & Quotes Workbench -->
+    <string name="section_job_details">Inspektion &amp; Kundenangebot</string>
+    <string name="field_job_title">Projektbezeichnung</string>
+    <string name="field_client_name">Kundenname</string>
+    <string name="field_job_address">Projektadresse</string>
+    <string name="action_save_estimate">Auftrag speichern</string>
+    <string name="action_edit_rates">Regionale Sätze</string>
+    <string name="action_rates_pro">Sätze (Pro)</string>
+    <string name="section_good_better_best">Gut / Besser / Best Angebot</string>
+    <string name="badge_steep_slope">STEILDACH-ZUSCHLAG</string>
+    <string name="badge_standard_slope">STANDARDNEIGUNG</string>
+    <string name="tier_good_label">Gut • 3-Tab Standard</string>
+    <string name="tier_better_label">Besser • Laminat-Schindeln</string>
+    <string name="tier_best_label">Best • Klasse-4 Designer</string>
+    <string name="tier_cost_breakdown">Mat. $%1$d • Lohn $%2$d • Abriss $%3$d</string>
+    <string name="tier_margin_label">%1$d%% Marge</string>
+    <string name="section_margin_analytics">Kosten- vs. Margen-Analyse</string>
+    <string name="action_export_pdf">PDF-Anbot exportieren</string>
+    <string name="action_export_pdf_pro">PDF-Anbot (Pro)</string>
+    <string name="action_export_json">JSON exportieren</string>
+    <string name="action_import_json">JSON importieren</string>
+    <string name="section_saved_inspections">Gespeicherte Dachprojekte (%1$d)</string>
+    <string name="empty_saved_title">Keine gespeicherten Inspektionen</string>
+    <string name="empty_saved_body">Tippen Sie oben auf „Auftrag speichern“, um dieses Aufmaß offline zu sichern.</string>
+    <string name="cd_delete_estimate">Gespeichertes Dachprojekt löschen</string>
+
+    <!-- Dialogs & AI Parser -->
+    <string name="title_add_facet">Dachfläche hinzufügen</string>
+    <string name="title_edit_facet">Dachfläche bearbeiten</string>
+    <string name="field_facet_name">Flächenname</string>
+    <string name="field_facet_type">Geometrietyp</string>
+    <string name="field_length_ft">Länge (ft)</string>
+    <string name="field_width_ft">Breite (ft)</string>
+    <string name="field_pitch_rise">Neigung (/12)</string>
+    <string name="field_valley_ft">Kehle (ft)</string>
+    <string name="field_hip_ft">Grat (ft)</string>
+    <string name="action_cancel">Abbrechen</string>
+    <string name="action_save">Speichern</string>
+    <string name="action_close">Schließen</string>
+    <string name="ai_parser_title">KI-Dach- &amp; Schindel-Parser</string>
+    <string name="ai_parser_subtitle">Wählen Sie ein Luftbild oder Schindelfoto aus, um Komplexität und Produktspezifikationen zu klassifizieren.</string>
+    <string name="action_pick_photo">Foto auswählen</string>
+    <string name="action_ai_sample">Beispielscan</string>
+    <string name="ai_analyzing">Analysiere Dachfoto mit Gemini 2.5 Flash…</string>
+    <string name="action_apply_ai_spec">Spezifikation übernehmen</string>
+    <string name="title_regional_rates">Regionale Lohn- &amp; Abrisskosten</string>
+    <string name="field_material_sq_rate">Arch.-Material ($/sq)</string>
+    <string name="field_labor_sq_rate">Grundlohn ($/sq)</string>
+    <string name="field_tearoff_sq_rate">Abriss ($/sq)</string>
+    <string name="field_tearoff_layers">Abrisslagen (0-3)</string>
+    <string name="field_margin_pct" formatted="false">Ziel-Bruttomarge (%)</string>
+
+    <!-- Paywall & Billing -->
+    <string name="paywall_title">RidgePitch Pro</string>
+    <string name="paywall_subtitle">Schalten Sie KI-Luftbildparser, professionelle PDF-Anbote, regionale Abrisskosten und Cloud-Sync frei.</string>
+    <string name="pro_benefit_ai">Gemini 2.5 Flash Luftbild- &amp; Schindel-Parser</string>
+    <string name="pro_benefit_pdf">Kundenfertige PDF-Dachdeckerangebote (Gut/Besser/Best)</string>
+    <string name="pro_benefit_sync">Geräteübergreifender Cloud-Sync mit Google-Anmeldung</string>
+    <string name="pro_benefit_analytics">Individuelle Lohnsätze &amp; Margenanalysen</string>
+    <string name="sku_yearly_title">Pro Jährlich</string>
+    <string name="sku_yearly_badge" formatted="false">Bester Wert • 44% sparen</string>
+    <string name="sku_monthly_title">Pro Monatlich</string>
+    <string name="sku_monthly_sub">Flexibel für die Saison</string>
+    <string name="sku_lifetime_title">Pro Auf Lebenszeit</string>
+    <string name="sku_lifetime_sub">Einmalig freischalten, keine Verlängerung</string>
+    <string name="billing_pending_notice">Zahlung wartet auf Google Play Bestätigung.</string>
+    <string name="debug_pro_preview_title">QA / Debug Pro-Vorschau</string>
+    <string name="debug_pro_preview_sub">Pro-Werkzeuge für Offline-Tests vorübergehend testen</string>
+    <string name="action_restore_purchases">Wiederherstellen</string>
+
+    <!-- Sync & Settings Workbench -->
+    <string name="pro_status_active">RidgePitch Pro aktiv</string>
+    <string name="pro_status_free">RidgePitch Gratis-Kalkulator</string>
+    <string name="pro_status_summary" formatted="false">Offline-Neigungsmesser, Schindelpakete, NFA-Firstlüftungsberechnung &amp; CSV-Export sind immer 100% gratis.</string>
+    <string name="action_manage_pro">Pro-Pläne anzeigen</string>
+    <string name="action_upgrade_pro">Auf Pro upgraden</string>
+    <string name="section_cloud_sync">Optionale Cloud-Sicherung &amp; Sync</string>
+    <string name="sync_signed_in_as">Angemeldet als %1$s</string>
+    <string name="sync_optional_ready">Melden Sie sich mit Google an, wenn Sie geräteübergreifende Firestore-Sicherung wünschen.</string>
+    <string name="sync_offline_preview">Offline-Modus aktiv. Alle Angebote bleiben privat auf Ihrem Gerät.</string>
+    <string name="action_google_signin">Mit Google anmelden</string>
+    <string name="action_sign_out">Abmelden</string>
+    <string name="action_sync_now">Jetzt synchronisieren</string>
+    <string name="section_preferences">Werkbank-Einstellungen</string>
+    <string name="pref_dynamic_color">Material You Dynamische Farben</string>
+    <string name="pref_dynamic_color_sub">Hintergrundfarben statt Schiefer &amp; Kupfer verwenden</string>
+    <string name="pref_double_ice">Standard-Doppeleissperre</string>
+    <string name="pref_double_ice_sub">Neue Aufträge mit 1,80 m Trauf-Eisschutz starten</string>
+    <string name="pref_default_vent_code">Standard IRC-Belüftungscode</string>
+    <string name="app_legal_footer">RidgePitch v%1$s • Northfield Software LTD</string>
+    <string name="action_privacy_policy">Datenschutzbestimmungen</string>
+</resources>

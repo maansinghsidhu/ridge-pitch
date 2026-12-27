@@ -1,0 +1,1 @@
+Çevrimdışı çatı eğimi, shingle paketi, saçak ve IRC havalandırma hesabı.

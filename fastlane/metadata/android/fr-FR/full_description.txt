@@ -1,0 +1,14 @@
+Estimez les multiplicateurs de pente, paquets de bardeaux, membranes d'étanchéité, sous-couches, solins et l'équilibre de ventilation IRC en quelques secondes — hors ligne, sans inscription obligatoire et sans publicité.
+
+PRINCIPALES FONCTIONNALITÉS GRATUITES :
+• Goniomètre interactif de pente (2/12 à 18/12) avec multiplicateur en direct et schéma de pan
+• Réticule optique de pente CameraX et accès direct : calculez la pente du toit depuis le sol
+• Métrage complet des matériaux : squares de toiture, paquets de bardeaux 3 têtes / architecturaux / designer, faîtages, bandes de départ, rouleaux d'étanchéité, sous-couche synthétique, larmier, solins de vallée et clous
+• Vérification de ventilation IRC R806.2 1:150 et 1:300 NFA : équilibrez l'extraction de faîtage et l'admission en soffite
+• Exports instantanés en texte brut et CSV pour distributeurs, ainsi qu'un widget d'écran d'accueil Jetpack Glance
+
+OUTILS RIDGEPITCH PRO :
+• Analyseur IA de toiture et emballage de bardeaux par Gemini 2.5 Flash via sélecteur de photos
+• Propositions professionnelles de toiture en PDF avec niveaux Bon / Mieux / Optimal et postes de dépose
+• Tarifs régionaux personnalisés de main-d'œuvre et de forte pente avec analyse de marge bénéficiaire
+• Sauvegarde cloud optionnelle avec Google Sign-In et Firestore

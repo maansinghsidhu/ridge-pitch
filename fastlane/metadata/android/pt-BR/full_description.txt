@@ -1,0 +1,14 @@
+Estime multiplicadores de inclinação de telhados, pacotes de telhas, membrana impermeável, subcobertura, rufos e balanço de ventilação IRC em segundos — offline, sem cadastro obrigatório e sem anúncios.
+
+PRINCIPAIS RECURSOS GRATUITOS:
+• Transferidor interativo de inclinação (2/12 a 18/12) com multiplicador ao vivo e esquema poligonal
+• Retícula óptica de inclinação via CameraX e atalho: meça a inclinação do telhado direto do quintal
+• Medição completa de materiais: squares de telhado, pacotes de 3 abas / arquitetônicas / designer, cumeeiras, fitas iniciais, rolos de membrana, subcobertura sintética, pingadeiras, rufos de vale e pregos
+• Verificação de ventilação IRC R806.2 1:150 e 1:300 NFA: balanceie a exaustão de cumeeira e a entrada em soffit
+• Exportações instantâneas em texto e CSV para distribuidores, além de widget de tela inicial com Jetpack Glance
+
+FERRAMENTAS RIDGEPITCH PRO:
+• Analisador IA de telhados e telhas com Gemini 2.5 Flash via seletor de fotos
+• Propostas profissionais de telhados em PDF com níveis Bom / Melhor / Ótimo e linhas de remoção
+• Tarifas regionais personalizadas de mão de obra e inclinação acentuada com análise de margem de lucro
+• Backup opcional na nuvem com Google Sign-In e Firestore

@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation & Top HUD -->
+    <string name="nav_pitch_facets">坡度</string>
+    <string name="nav_takeoff_nfa">物料</string>
+    <string name="nav_jobs_quotes">报价</string>
+    <string name="nav_sync_pro">同步 &amp; Pro</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_free">FREE</string>
+    <string name="cd_open_camera_reticle">打开 CameraX 光学屋顶坡度十字线</string>
+
+    <!-- Quick Settings Tile, Shortcuts & Glance Widget -->
+    <string name="tile_sight_pitch">测量屋顶坡度</string>
+    <string name="shortcut_sight_short">测坡度</string>
+    <string name="shortcut_sight_long">通过相机测量屋顶坡度</string>
+    <string name="shortcut_gable_short">新建双坡</string>
+    <string name="shortcut_gable_long">新建双坡屋顶物料清单</string>
+    <string name="widget_name">RidgePitch 物料卡片</string>
+    <string name="widget_description">显示当前屋顶坡度、乘数、平方数和瓦片包数。</string>
+    <string name="widget_tap_open">点击打开工作台</string>
+
+    <!-- Pitch & Facets Workbench -->
+    <string name="label_pitch_protractor">屋顶坡度量角器</string>
+    <string name="cd_pitch_protractor_canvas">交互式屋顶坡度量角器（当前 12分之 %1$s）</string>
+    <string name="action_sight_pitch">测坡度</string>
+    <string name="cd_decrease_pitch">坡度减少半档</string>
+    <string name="cd_increase_pitch">坡度增加半档</string>
+    <string name="section_roof_presets">快速屋顶预设</string>
+    <string name="preset_gable">双坡 24x40英尺</string>
+    <string name="preset_hip">四坡 30x48英尺</string>
+    <string name="preset_valley">山谷翼楼</string>
+    <string name="preset_gambrel">曼萨德式屋顶</string>
+    <string name="action_ai_parse">AI照片规格解析</string>
+    <string name="action_ai_parse_pro">AI规格 (Pro)</string>
+    <string name="section_shingle_spec">瓦片系统 &amp; 损耗率</string>
+    <string name="shingle_architectural">建筑型 (3包/sq)</string>
+    <string name="shingle_three_tab">3-Tab (3包/sq)</string>
+    <string name="shingle_designer">设计师型 (4包/sq)</string>
+    <string name="label_waste_factor">损耗预留量: %1$d%%</string>
+    <string name="action_auto_waste">自动损耗计算</string>
+    <string name="label_double_ice_eave">严寒地区双层冰雪防护檐</string>
+    <string name="sub_double_ice_eave">沿所有檐口敷设 6 英尺防水卷材</string>
+    <string name="section_roof_facets">屋面 (%1$d)</string>
+    <string name="action_add_facet">添加屋面</string>
+    <string name="empty_facets_title">尚未添加屋面</string>
+    <string name="empty_facets_body">加载标准双坡预设或添加您的第一个屋面平面。</string>
+    <string name="cd_edit_facet">编辑屋面</string>
+    <string name="cd_delete_facet">删除屋面</string>
+
+    <!-- CameraX Optical Reticle -->
+    <string name="reticle_title">地面光学坡度十字线</string>
+    <string name="camera_fallback_title">传感器倾斜模式</string>
+    <string name="camera_fallback_body">授予相机权限以叠加实时双坡取景，或使用实时水平仪十字线测量坡度。</string>
+    <string name="action_enable_camera">启用相机</string>
+    <string name="cd_close">关闭</string>
+    <string name="reticle_sensor_live">加速度计十字线 实时</string>
+    <string name="reticle_manual_trim">手动十字线微调</string>
+    <string name="action_manual_trim">手动微调</string>
+    <string name="action_use_sensor">使用传感器</string>
+    <string name="action_lock_pitch">锁定 %1$s/12 坡度</string>
+
+    <!-- Takeoff & IRC Ventilation Workbench -->
+    <string name="kpi_gross_squares">总平方数 (Gross)</string>
+    <string name="kpi_net_sq">净面积 %1$s sq</string>
+    <string name="kpi_field_bundles">主屋面瓦片包数</string>
+    <string name="kpi_cap_bundles">+%1$d 屋脊盖片包</string>
+    <string name="section_material_bom">材料物料清单 (BOM)</string>
+    <string name="bom_field_shingles">主屋面瓦片</string>
+    <string name="bom_hip_ridge_cap">四坡 &amp; 屋脊盖片</string>
+    <string name="bom_starter_strip">起始条</string>
+    <string name="bom_ice_water">冰水防护卷材</string>
+    <string name="bom_synthetic_underlayment">合成垫层</string>
+    <string name="bom_drip_edge">10英尺滴水边缘</string>
+    <string name="bom_valley_flashing">10英尺 W型山谷闪光板</string>
+    <string name="bom_coil_nails">1-1/4英寸 卷钉</string>
+    <string name="unit_bundles">%1$d 包</string>
+    <string name="unit_rolls">%1$d 卷</string>
+    <string name="unit_sticks">%1$d 根</string>
+    <string name="unit_boxes">%1$d 箱</string>
+    <string name="section_irc_ventilation">IRC R806.2 NFA 通风计算</string>
+    <string name="vent_status_balanced">通风平衡</string>
+    <string name="vent_status_exhaust_deficit">排气不足</string>
+    <string name="vent_status_intake_deficit">进气不足</string>
+    <string name="vent_status_both_deficit">进排气均不足</string>
+    <string name="vent_ratio_300">IRC 1:300</string>
+    <string name="vent_ratio_150">IRC 1:150</string>
+    <string name="vent_exhaust_readout">屋脊排气: %1$d / %2$d 平方英寸 NFA</string>
+    <string name="vent_intake_readout">檐口进气: %1$d / %2$d 平方英寸 NFA</string>
+    <string name="label_ridge_vent_ft">屋脊通风: %1$d 直线英尺</string>
+    <string name="label_soffit_vent_ft">檐口通风: %1$d 直线英尺</string>
+    <string name="cd_decrease_ridge">减少屋脊通风长度</string>
+    <string name="cd_increase_ridge">增加屋脊通风长度</string>
+    <string name="cd_decrease_soffit">减少檐口通风长度</string>
+    <string name="cd_increase_soffit">增加檐口通风长度</string>
+    <string name="vent_recommended_ridge">推荐屋脊通风长度: %1$d 直线英尺</string>
+    <string name="action_share_order">分享订单</string>
+    <string name="action_export_csv">导出 CSV</string>
+
+    <!-- Jobs & Quotes Workbench -->
+    <string name="section_job_details">现场勘测 &amp; 客户报价</string>
+    <string name="field_job_title">项目名称</string>
+    <string name="field_client_name">客户姓名</string>
+    <string name="field_job_address">施工地址</string>
+    <string name="action_save_estimate">保存勘测</string>
+    <string name="action_edit_rates">地区费率</string>
+    <string name="action_rates_pro">费率 (Pro)</string>
+    <string name="section_good_better_best">好 / 更好 / 最佳 方案</string>
+    <string name="badge_steep_slope">陡坡加收费率</string>
+    <string name="badge_standard_slope">标准坡度</string>
+    <string name="tier_good_label">好 • 3-Tab 经济型</string>
+    <string name="tier_better_label">更好 • 建筑层压型</string>
+    <string name="tier_best_label">最佳 • 4级抗冲击设计师型</string>
+    <string name="tier_cost_breakdown">材料 $%1$d • 人工 $%2$d • 拆除 $%3$d</string>
+    <string name="tier_margin_label">毛利率 %1$d%%</string>
+    <string name="section_margin_analytics">成本与毛利率分析</string>
+    <string name="action_export_pdf">导出品牌 PDF 方案</string>
+    <string name="action_export_pdf_pro">品牌 PDF 方案 (Pro)</string>
+    <string name="action_export_json">导出 JSON</string>
+    <string name="action_import_json">导入 JSON</string>
+    <string name="section_saved_inspections">已保存的屋顶勘测 (%1$d)</string>
+    <string name="empty_saved_title">暂无保存的勘测</string>
+    <string name="empty_saved_body">点击上方的“保存勘测”以将此物料清单离线存储。</string>
+    <string name="cd_delete_estimate">删除已保存的屋顶勘测</string>
+
+    <!-- Dialogs & AI Parser -->
+    <string name="title_add_facet">添加屋面</string>
+    <string name="title_edit_facet">编辑屋面</string>
+    <string name="field_facet_name">屋面名称</string>
+    <string name="field_facet_type">几何类型</string>
+    <string name="field_length_ft">长度 (英尺)</string>
+    <string name="field_width_ft">宽度 (英尺)</string>
+    <string name="field_pitch_rise">坡度 (/12)</string>
+    <string name="field_valley_ft">山谷 (英尺)</string>
+    <string name="field_hip_ft">四坡 (英尺)</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_save">保存</string>
+    <string name="action_close">关闭</string>
+    <string name="ai_parser_title">AI 屋顶 &amp; 瓦片解析器</string>
+    <string name="ai_parser_subtitle">选择屋顶航拍截图或瓦片外包装照片，以分类屋面复杂度和规格。</string>
+    <string name="action_pick_photo">选择照片</string>
+    <string name="action_ai_sample">示例扫描</string>
+    <string name="ai_analyzing">正在使用 Gemini 2.5 Flash 分析屋顶照片…</string>
+    <string name="action_apply_ai_spec">将规格应用至物料清单</string>
+    <string name="title_regional_rates">地区人工 &amp; 拆除费率</string>
+    <string name="field_material_sq_rate">建筑材料单价 ($/sq)</string>
+    <string name="field_labor_sq_rate">基础人工单价 ($/sq)</string>
+    <string name="field_tearoff_sq_rate">拆除单价 ($/sq)</string>
+    <string name="field_tearoff_layers">拆除层数 (0-3)</string>
+    <string name="field_margin_pct" formatted="false">目标毛利率 (%)</string>
+
+    <!-- Paywall & Billing -->
+    <string name="paywall_title">RidgePitch Pro</string>
+    <string name="paywall_subtitle">解锁 AI 航拍/包装照片解析、品牌好/更好/最佳 PDF 方案、地区拆除定价以及加密云同步。</string>
+    <string name="pro_benefit_ai">Gemini 2.5 Flash 航空屋顶 &amp; 瓦片包装解析器</string>
+    <string name="pro_benefit_pdf">客户就绪的好/更好/最佳 PDF 屋顶方案</string>
+    <string name="pro_benefit_sync">通过 Google 登录实现多设备云同步</string>
+    <string name="pro_benefit_analytics">自定义拆除/人工费率 &amp; 毛利率分析</string>
+    <string name="sku_yearly_title">Pro 年付版</string>
+    <string name="sku_yearly_badge" formatted="false">超值 • 节省 44%</string>
+    <string name="sku_monthly_title">Pro 月付版</string>
+    <string name="sku_monthly_sub">灵活适应屋顶旺季</string>
+    <string name="sku_lifetime_title">Pro 终身买断</string>
+    <string name="sku_lifetime_sub">一次买断，终身免续费</string>
+    <string name="billing_pending_notice">正在等待 Google Play 确认支付。</string>
+    <string name="debug_pro_preview_title">QA / 调试 Pro 预览</string>
+    <string name="debug_pro_preview_sub">临时预览 Pro 工具以便进行离线测试</string>
+    <string name="action_restore_purchases">恢复购买</string>
+
+    <!-- Sync & Settings Workbench -->
+    <string name="pro_status_active">RidgePitch Pro 已激活</string>
+    <string name="pro_status_free">RidgePitch 免费版估算器</string>
+    <string name="pro_status_summary" formatted="false">离线坡度量角器、瓦片包数、NFA 屋脊通风计算及 CSV 导出始终 100% 免费。</string>
+    <string name="action_manage_pro">查看 Pro 方案</string>
+    <string name="action_upgrade_pro">升级至 Pro</string>
+    <string name="section_cloud_sync">可选云备份 &amp; 同步</string>
+    <string name="sync_signed_in_as">已登录为 %1$s</string>
+    <string name="sync_optional_ready">仅在需要多设备 Firestore 备份时使用 Google 登录。</string>
+    <string name="sync_offline_preview">离线模式已激活。所有估算均隐私保存在您的设备上。</string>
+    <string name="action_google_signin">Google 登录</string>
+    <string name="action_sign_out">退出登录</string>
+    <string name="action_sync_now">立即同步</string>
+    <string name="section_preferences">工作台偏好设置</string>
+    <string name="pref_dynamic_color">Material You 动态取色</string>
+    <string name="pref_dynamic_color_sub">使用壁纸颜色代替石板色与古铜色调色板</string>
+    <string name="pref_double_ice">默认双层冰雪防护层</string>
+    <string name="pref_double_ice_sub">以 6 英尺檐口防冰防水保护启动新勘测</string>
+    <string name="pref_default_vent_code">默认 IRC 通风规范代码</string>
+    <string name="app_legal_footer">RidgePitch v%1$s • Northfield Software LTD</string>
+    <string name="action_privacy_policy">隐私政策</string>
+</resources>

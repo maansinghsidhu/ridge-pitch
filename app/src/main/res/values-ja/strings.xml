@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation & Top HUD -->
+    <string name="nav_pitch_facets">勾配</string>
+    <string name="nav_takeoff_nfa">積算</string>
+    <string name="nav_jobs_quotes">見積</string>
+    <string name="nav_sync_pro">同期 &amp; Pro</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_free">FREE</string>
+    <string name="cd_open_camera_reticle">CameraX光学屋根勾配レティクルを開く</string>
+
+    <!-- Quick Settings Tile, Shortcuts & Glance Widget -->
+    <string name="tile_sight_pitch">屋根勾配を測る</string>
+    <string name="shortcut_sight_short">勾配測量</string>
+    <string name="shortcut_sight_long">カメラで屋根勾配を測る</string>
+    <string name="shortcut_gable_short">新規切妻</string>
+    <string name="shortcut_gable_long">新規切妻屋根積算</string>
+    <string name="widget_name">RidgePitch 積算カード</string>
+    <string name="widget_description">アクティブな屋根勾配、係数、スクエア、シングル束数を表示します。</string>
+    <string name="widget_tap_open">タップしてワークベンチを開く</string>
+
+    <!-- Pitch & Facets Workbench -->
+    <string name="label_pitch_protractor">屋根勾配分度器</string>
+    <string name="cd_pitch_protractor_canvas">インタラクティブな屋根勾配分度器（現在 12分の %1$s）</string>
+    <string name="action_sight_pitch">勾配測量</string>
+    <string name="cd_decrease_pitch">勾配を0.5段減らす</string>
+    <string name="cd_increase_pitch">勾配を0.5段増やす</string>
+    <string name="section_roof_presets">クイック屋根プリセット</string>
+    <string name="preset_gable">切妻 24x40フィート</string>
+    <string name="preset_hip">寄せ棟 30x48フィート</string>
+    <string name="preset_valley">谷間ウィング</string>
+    <string name="preset_gambrel">マンサード屋根</string>
+    <string name="action_ai_parse">AI写真仕様解析</string>
+    <string name="action_ai_parse_pro">AI仕様 (Pro)</string>
+    <string name="section_shingle_spec">シングルシステム &amp; 廃棄ロス</string>
+    <string name="shingle_architectural">アーキテクチュラル (3束/sq)</string>
+    <string name="shingle_three_tab">3タブ (3束/sq)</string>
+    <string name="shingle_designer">デザイナー (4束/sq)</string>
+    <string name="label_waste_factor">廃棄ロス許容量: %1$d%%</string>
+    <string name="action_auto_waste">自動ロス計算</string>
+    <string name="label_double_ice_eave">寒冷地用二重アイスバリア</string>
+    <string name="sub_double_ice_eave">すべての軒先に6フィートの防水シートを適用</string>
+    <string name="section_roof_facets">屋根面 (%1$d)</string>
+    <string name="action_add_facet">面を追加</string>
+    <string name="empty_facets_title">屋根面がまだ追加されていません</string>
+    <string name="empty_facets_body">標準の切妻プリセットを読み込むか、最初の屋根面を追加してください。</string>
+    <string name="cd_edit_facet">屋根面を編集</string>
+    <string name="cd_delete_facet">屋根面を削除</string>
+
+    <!-- CameraX Optical Reticle -->
+    <string name="reticle_title">地上光学勾配レティクル</string>
+    <string name="camera_fallback_title">センサー傾斜モード</string>
+    <string name="camera_fallback_body">カメラ権限を許可してライブ切妻フレーミングを重ねるか、ライブ水平レティクルで傾斜を測ります。</string>
+    <string name="action_enable_camera">カメラを有効化</string>
+    <string name="cd_close">閉じる</string>
+    <string name="reticle_sensor_live">加速度センサーレティクル ライブ</string>
+    <string name="reticle_manual_trim">手動レティクル調整</string>
+    <string name="action_manual_trim">手動調整</string>
+    <string name="action_use_sensor">センサーを使用</string>
+    <string name="action_lock_pitch">勾配 %1$s/12 をロック</string>
+
+    <!-- Takeoff & IRC Ventilation Workbench -->
+    <string name="kpi_gross_squares">総スクエア</string>
+    <string name="kpi_net_sq">正味 %1$s sq</string>
+    <string name="kpi_field_bundles">フィールド束数</string>
+    <string name="kpi_cap_bundles">+%1$d 棟キャップ束</string>
+    <string name="section_material_bom">資材積算リスト</string>
+    <string name="bom_field_shingles">フィールドシングル</string>
+    <string name="bom_hip_ridge_cap">寄せ棟 &amp; 棟キャップ</string>
+    <string name="bom_starter_strip">スターターストリップ</string>
+    <string name="bom_ice_water">アイス &amp; ウォーターシールド</string>
+    <string name="bom_synthetic_underlayment">合成アンダーライメント</string>
+    <string name="bom_drip_edge">10フィート 軒先水切り</string>
+    <string name="bom_valley_flashing">10フィート W谷水切り</string>
+    <string name="bom_coil_nails">1-1/4インチ コイルネイル</string>
+    <string name="unit_bundles">%1$d 束</string>
+    <string name="unit_rolls">%1$d ロール</string>
+    <string name="unit_sticks">%1$d 本</string>
+    <string name="unit_boxes">%1$d 箱</string>
+    <string name="section_irc_ventilation">IRC R806.2 NFA 換気計算</string>
+    <string name="vent_status_balanced">バランス良好</string>
+    <string name="vent_status_exhaust_deficit">排気不足</string>
+    <string name="vent_status_intake_deficit">吸気不足</string>
+    <string name="vent_status_both_deficit">吸排気ともに不足</string>
+    <string name="vent_ratio_300">IRC 1:300</string>
+    <string name="vent_ratio_150">IRC 1:150</string>
+    <string name="vent_exhaust_readout">棟排気: %1$d / %2$d 平方インチ NFA</string>
+    <string name="vent_intake_readout">軒天吸気: %1$d / %2$d 平方インチ NFA</string>
+    <string name="label_ridge_vent_ft">棟換気: %1$d リニアフィート</string>
+    <string name="label_soffit_vent_ft">軒天換気: %1$d リニアフィート</string>
+    <string name="cd_decrease_ridge">棟換気長さを減らす</string>
+    <string name="cd_increase_ridge">棟換気長さを増やす</string>
+    <string name="cd_decrease_soffit">軒天換気長さを減らす</string>
+    <string name="cd_increase_soffit">軒天換気長さを増やす</string>
+    <string name="vent_recommended_ridge">推奨棟換気長: %1$d リニアフィート</string>
+    <string name="action_share_order">注文を共有</string>
+    <string name="action_export_csv">CSVエクスポート</string>
+
+    <!-- Jobs & Quotes Workbench -->
+    <string name="section_job_details">現地調査 &amp; 顧客見積</string>
+    <string name="field_job_title">プロジェクト名</string>
+    <string name="field_client_name">顧客名</string>
+    <string name="field_job_address">現場住所</string>
+    <string name="action_save_estimate">案件を保存</string>
+    <string name="action_edit_rates">地域別単価</string>
+    <string name="action_rates_pro">単価 (Pro)</string>
+    <string name="section_good_better_best">良 / 更に良 / 最善 提案</string>
+    <string name="badge_steep_slope">急勾配割増料金</string>
+    <string name="badge_standard_slope">標準勾配</string>
+    <string name="tier_good_label">良 • 3タブエコノミー</string>
+    <string name="tier_better_label">更に良 • アーキテクチュラル</string>
+    <string name="tier_best_label">最善 • クラス4耐衝撃デザイナー</string>
+    <string name="tier_cost_breakdown">材料 $%1$d • 労務 $%2$d • 撤去 $%3$d</string>
+    <string name="tier_margin_label">利益率 %1$d%%</string>
+    <string name="section_margin_analytics">原価 vs 利益率分析</string>
+    <string name="action_export_pdf">ブランド付きPDF提案書出力</string>
+    <string name="action_export_pdf_pro">ブランド付PDF提案書 (Pro)</string>
+    <string name="action_export_json">JSONエクスポート</string>
+    <string name="action_import_json">JSONインポート</string>
+    <string name="section_saved_inspections">保存済み屋根案件 (%1$d)</string>
+    <string name="empty_saved_title">保存された調査案件はありません</string>
+    kpi_gross_squares<string name="empty_saved_body">上記の「案件を保存」をタップして、この積算をオフラインで保存してください。</string>
+    <string name="cd_delete_estimate">保存された屋根案件を削除</string>
+
+    <!-- Dialogs & AI Parser -->
+    <string name="title_add_facet">屋根面を追加</string>
+    <string name="title_edit_facet">屋根面を編集</string>
+    <string name="field_facet_name">面名</string>
+    <string name="field_facet_type">幾何形状</string>
+    <string name="field_length_ft">長さ (フィート)</string>
+    <string name="field_width_ft">幅 (フィート)</string>
+    <string name="field_pitch_rise">勾配 (/12)</string>
+    <string name="field_valley_ft">谷 (フィート)</string>
+    <string name="field_hip_ft">寄せ棟 (フィート)</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="action_save">保存</string>
+    <string name="action_close">閉じる</string>
+    <string name="ai_parser_title">AI 屋根 &amp; シングルパーサー</string>
+    <string name="ai_parser_subtitle">屋根の航空写真やシングルの包装写真を選択して、面の複雑さと仕様を分類します。</string>
+    <string name="action_pick_photo">写真を選択</string>
+    <string name="action_ai_sample">サンプルスキャン</string>
+    <string name="ai_analyzing">Gemini 2.5 Flashで屋根写真を分析中…</string>
+    <string name="action_apply_ai_spec">仕様を積算に適用</string>
+    <string name="title_regional_rates">地域別労務 &amp; 撤去単価</string>
+    <string name="field_material_sq_rate">アーキ材料単価 ($/sq)</string>
+    <string name="field_labor_sq_rate">基礎労務単価 ($/sq)</string>
+    <string name="field_tearoff_sq_rate">撤去単価 ($/sq)</string>
+    <string name="field_tearoff_layers">撤去層数 (0〜3)</string>
+    <string name="field_margin_pct" formatted="false">目標粗利益率 (%)</string>
+
+    <!-- Paywall & Billing -->
+    <string name="paywall_title">RidgePitch Pro</string>
+    <string name="paywall_subtitle">AI航空写真/包装写真解析、ブランド付き良/更に良/最善PDF提案書、地域別撤去価格、暗号化クラウド同期をアンロック。</string>
+    <string name="pro_benefit_ai">Gemini 2.5 Flash 航空屋根 &amp; シングル包装パーサー</string>
+    <string name="pro_benefit_pdf">顧客向けの良/更に良/最善 PDF屋根提案書</string>
+    <string name="pro_benefit_sync">Googleログインによるマルチデバイスクラウド同期</string>
+    <string name="pro_benefit_analytics">カスタム撤去/労務単価 &amp; 利益率分析</string>
+    <string name="sku_yearly_title">Pro 年間プラン</string>
+    <string name="sku_yearly_badge" formatted="false">最得 • 44%オフ</string>
+    <string name="sku_monthly_title">Pro 月間プラン</string>
+    <string name="sku_monthly_sub">繁忙期に合わせた柔軟なアクセス</string>
+    <string name="sku_lifetime_title">Pro 買い切り</string>
+    <string name="sku_lifetime_sub">一度の購入で更新料なし</string>
+    <string name="billing_pending_notice">Google Playの確認待ちです。</string>
+    <string name="debug_pro_preview_title">QA / デバッグ Proプレビュー</string>
+    <string name="debug_pro_preview_sub">オフラインテスト用に一時的にPro機能をプレビュー</string>
+    <string name="action_restore_purchases">購入を復元</string>
+
+    <!-- Sync & Settings Workbench -->
+    <string name="pro_status_active">RidgePitch Pro アクティブ</string>
+    <string name="pro_status_free">RidgePitch フリーエスティメイター</string>
+    <string name="pro_status_summary" formatted="false">オフライン勾配分度器、シングル束数、NFA棟換気計算、CSVエクスポートは常に完全無料です。</string>
+    <string name="action_manage_pro">Proプランを見る</string>
+    <string name="action_upgrade_pro">Proにアップグレード</string>
+    <string name="section_cloud_sync">オプションのクラウドバックアップ &amp; 同期</string>
+    <string name="sync_signed_in_as">%1$s としてサインイン中</string>
+    <string name="sync_optional_ready">複数デバイスでFirestoreバックアップを行う場合のみGoogleサインインしてください。</string>
+    <string name="sync_offline_preview">オフラインモード有効。すべての見積はデバイス上にのみプライベートに保存されます。</string>
+    <string name="action_google_signin">Googleサインイン</string>
+    <string name="action_sign_out">サインアウト</string>
+    <string name="action_sync_now">今すぐ同期</string>
+    <string name="section_preferences">ワークベンチ設定</string>
+    <string name="pref_dynamic_color">Material You ダイナミックカラー</string>
+    <string name="pref_dynamic_color_sub">スレート &amp; カッパーパレットの代わりに壁紙の色を使用</string>
+    <string name="pref_double_ice">デフォルト二重アイスバリア</string>
+    <string name="pref_double_ice_sub">新規案件で6フィートの軒先防水アイスバリアをデフォルト適用</string>
+    <string name="pref_default_vent_code">デフォルトIRC換気コード</string>
+    <string name="app_legal_footer">RidgePitch v%1$s • Northfield Software LTD</string>
+    <string name="action_privacy_policy">プライバシーポリシー</string>
+</resources>

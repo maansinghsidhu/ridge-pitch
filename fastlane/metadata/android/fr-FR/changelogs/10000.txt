@@ -1,0 +1,1 @@
+Version initiale avec goniomètre de pente hors ligne, calculs de paquets de bardeaux, métrage NFA de faîtage, exports CSV et prise en charge optionnelle de Gemini AI et de la synchro cloud Pro.

@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation & Top HUD -->
+    <string name="nav_pitch_facets">Kemiringan</string>
+    <string name="nav_takeoff_nfa">Takeoff</string>
+    <string name="nav_jobs_quotes">Penawaran</string>
+    <string name="nav_sync_pro">Sinkron &amp; Pro</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_free">GRATIS</string>
+    <string name="cd_open_camera_reticle">Buka retikel kemiringan optik CameraX</string>
+
+    <!-- Quick Settings Tile, Shortcuts & Glance Widget -->
+    <string name="tile_sight_pitch">Ukur Kemiringan Atap</string>
+    <string name="shortcut_sight_short">Ukur Kemiringan</string>
+    <string name="shortcut_sight_long">Ukur Kemiringan Atap via Kamera</string>
+    <string name="shortcut_gable_short">Gable Baru</string>
+    <string name="shortcut_gable_long">Takeoff Atap Gable Baru</string>
+    <string name="widget_name">Kartu Takeoff RidgePitch</string>
+    <string name="widget_description">Menampilkan kemiringan atap aktif, pengali, square, dan bundel sirap.</string>
+    <string name="widget_tap_open">Ketuk untuk membuka workbench</string>
+    
+    <!-- Pitch & Facets Workbench -->
+    <string name="label_pitch_protractor">Busur Kemiringan Atap</string>
+    <string name="cd_pitch_protractor_canvas">Busur kemiringan atap interaktif saat ini pada %1$s dari 12</string>
+    <string name="action_sight_pitch">Ukur Kemiringan</string>
+    <string name="cd_decrease_pitch">Kurangi kemiringan setengah unit</string>
+    <string name="cd_increase_pitch">Tambah kemiringan setengah unit</string>
+    <string name="section_roof_presets">Preset Atap Cepat</string>
+    <string name="preset_gable">Gable 24x40</string>
+    <string name="preset_hip">Hip 30x48</string>
+    <string name="preset_valley">Valley Wing</string>
+    <string name="preset_gambrel">Gambrel Barn</string>
+    <string name="action_ai_parse">Spesifikasi Foto AI</string>
+    <string name="action_ai_parse_pro">Spesifikasi AI (Pro)</string>
+    <string name="section_shingle_spec">Sistem Sirap &amp; Limbah</string>
+    <string name="shingle_architectural">Arsitektural (3/sq)</string>
+    <string name="shingle_three_tab">3-Tab (3/sq)</string>
+    <string name="shingle_designer">Desainer (4/sq)</string>
+    <string name="label_waste_factor">Tunjangan Limbah: %1$d%%</string>
+    <string name="action_auto_waste">Limbah Otomatis</string>
+    <string name="label_double_ice_eave">Penghalang Es Ganda Iklim Dingin</string>
+    <string name="sub_double_ice_eave">Menerapkan penghalang es dan air 6 kaki di sepanjang semua eaves</string>
+    <string name="section_roof_facets">Sisi Atap (%1$d)</string>
+    <string name="action_add_facet">Tambah Sisi</string>
+    <string name="empty_facets_title">Belum ada sisi atap yang ditambahkan</string>
+    <string name="empty_facets_body">Muat preset gable standar atau tambahkan bidang atap pertama Anda.</string>
+    <string name="cd_edit_facet">Edit sisi atap</string>
+    <string name="cd_delete_facet">Hapus sisi atap</string>
+
+    <!-- CameraX Optical Reticle -->
+    <string name="reticle_title">Retikel Kemiringan Optik Jalan Masuk</string>
+    <string name="camera_fallback_title">Mode Kemiringan Sensor</string>
+    <string name="camera_fallback_body">Berikan izin kamera untuk melapisi bingkai gable langsung, atau ukur kemiringan menggunakan retikel level langsung.</string>
+    <string name="action_enable_camera">Aktifkan Kamera</string>
+    <string name="cd_close">Tutup</string>
+    <string name="reticle_sensor_live">Retikel Akselerometer Langsung</string>
+    <string name="reticle_manual_trim">Pemangkasan Retikel Manual</string>
+    <string name="action_manual_trim">Trim Manual</string>
+    <string name="action_use_sensor">Gunakan Sensor</string>
+    <string name="action_lock_pitch">Kunci Kemiringan %1$s/12</string>
+
+    <!-- Takeoff & IRC Ventilation Workbench -->
+    <string name="kpi_gross_squares">Square Kotor</string>
+    <string name="kpi_net_sq">Net %1$s sq</string>
+    <string name="kpi_field_bundles">Bundel Lapangan</string>
+    <string name="kpi_cap_bundles">+%1$d bdl tutup bubungan</string>
+    <string name="section_material_bom">Daftar Takeoff Material</string>
+    <string name="bom_field_shingles">Sirap Lapangan</string>
+    <string name="bom_hip_ridge_cap">Tutup Hip &amp; Bubungan</string>
+    <string name="bom_starter_strip">Strip Awal</string>
+    <string name="bom_ice_water">Perisai Es &amp; Air</string>
+    <string name="bom_synthetic_underlayment">Underlayment Sintetis</string>
+    <string name="bom_drip_edge">Tepi Tetes 10-ft</string>
+    <string name="bom_valley_flashing">Flashing Lembah W 10-ft</string>
+    <string name="bom_coil_nails">Paku Kumparan 1-1/4 in</string>
+    <string name="unit_bundles">%1$d bdl</string>
+    <string name="unit_rolls">%1$d gulung</string>
+    <string name="unit_sticks">%1$d batang</string>
+    <string name="unit_boxes">%1$d kotak</string>
+    <string name="section_irc_ventilation">Ventilasi NFA IRC R806.2</string>
+    <string name="vent_status_balanced">SEIMBANG</string>
+    <string name="vent_status_exhaust_deficit">DEFISIT PEMBUANGAN</string>
+    <string name="vent_status_intake_deficit">DEFISIT UDARA MASUK</string>
+    <string name="vent_status_both_deficit">UDARA MASUK &amp; PEMBUANGAN RENDAH</string>
+    <string name="vent_ratio_300">IRC 1:300</string>
+    <string name="vent_ratio_150">IRC 1:150</string>
+    <string name="vent_exhaust_readout">Pembuangan Bubungan: %1$d / %2$d sq in NFA</string>
+    <string name="vent_intake_readout">Udara Masuk Soffit: %1$d / %2$d sq in NFA</string>
+    <string name="label_ridge_vent_ft">Ventilasi Bubungan: %1$d lin ft</string>
+    <string name="label_soffit_vent_ft">Ventilasi Soffit: %1$d lin ft</string>
+    <string name="cd_decrease_ridge">Kurangi panjang ventilasi bubungan</string>
+    <string name="cd_increase_ridge">Tambah panjang ventilasi bubungan</string>
+    <string name="cd_decrease_soffit">Kurangi panjang ventilasi soffit</string>
+    <string name="cd_increase_soffit">Tambah panjang ventilasi soffit</string>
+    <string name="vent_recommended_ridge">Panjang ventilasi bubungan yang disarankan: %1$d lin ft</string>
+    <string name="action_share_order">Bagikan Pesanan</string>
+    <string name="action_export_csv">Ekspor CSV</string>
+
+    <!-- Jobs & Quotes Workbench -->
+    <string name="section_job_details">Inspeksi &amp; Penawaran Klien</string>
+    <string name="field_job_title">Judul Proyek</string>
+    <string name="field_client_name">Nama Klien</string>
+    <string name="field_job_address">Alamat Pekerjaan</string>
+    <string name="action_save_estimate">Simpan Pekerjaan</string>
+    <string name="action_edit_rates">Tarif Regional</string>
+    <string name="action_rates_pro">Tarif (Pro)</string>
+    <string name="section_good_better_best">Proposal Bagus / Lebih Baik / Terbaik</string>
+    <string name="badge_steep_slope">TARIF KEMIRINGAN CURAM</string>
+    <string name="badge_standard_slope">KEMIRINGAN STANDAR</string>
+    <string name="tier_good_label">Bagus • Nilai 3-Tab</string>
+    <string name="tier_better_label">Lebih Baik • Laminasi Arsitektural</string>
+    <string name="tier_best_label">Terbaik • Desainer Dampak Kelas-4</string>
+    <string name="tier_cost_breakdown">Mat $%1$d • Tenaga $%2$d • Bongkar $%3$d</string>
+    <string name="tier_margin_label">margin %1$d%%</string>
+    <string name="section_margin_analytics">Analitik Biaya vs Margin</string>
+    <string name="action_export_pdf">Ekspor Proposal PDF Bermerek</string>
+    <string name="action_export_pdf_pro">Proposal PDF Bermerek (Pro)</string>
+    <string name="action_export_json">Ekspor JSON</string>
+    <string name="action_import_json">Impor JSON</string>
+    <string name="section_saved_inspections">Pekerjaan Atap Tersimpan (%1$d)</string>
+    <string name="empty_saved_title">Tidak ada inspeksi tersimpan</string>
+    <string name="empty_saved_body">Ketuk Simpan Pekerjaan di atas untuk menyimpan takeoff ini secara offline.</string>
+    <string name="cd_delete_estimate">Hapus pekerjaan atap tersimpan</string>
+
+    <!-- Dialogs & AI Parser -->
+    <string name="title_add_facet">Tambah Sisi Atap</string>
+    <string name="title_edit_facet">Edit Sisi Atap</string>
+    <string name="field_facet_name">Nama Sisi</string>
+    <string name="field_facet_type">Jenis Geometri</string>
+    <string name="field_length_ft">Panjang (ft)</string>
+    <string name="field_width_ft">Lebar (ft)</string>
+    <string name="field_pitch_rise">Kemiringan (/12)</string>
+    <string name="field_valley_ft">Valley (ft)</string>
+    <string name="field_hip_ft">Hip (ft)</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_close">Tutup</string>
+    <string name="ai_parser_title">Parser Atap &amp; Sirap AI</string>
+    <string name="ai_parser_subtitle">Pilih tangkapan layar atap udara atau foto pembungkus sirap untuk mengklasifikasikan kompleksitas sisi dan spesifikasi paparan.</string>
+    <string name="action_pick_photo">Pilih Foto</string>
+    <string name="action_ai_sample">Pemindaian Sampel</string>
+    <string name="ai_analyzing">Menganalisis foto atap dengan Gemini 2.5 Flash…</string>
+    <string name="action_apply_ai_spec">Terapkan Spesifikasi ke Takeoff</string>
+    <string name="title_regional_rates">Tarif Tenaga Kerja &amp; Pembongkaran Regional</string>
+    <string name="field_material_sq_rate">Material Arsitektural ($/sq)</string>
+    <string name="field_labor_sq_rate">Tenaga Kerja Dasar ($/sq)</string>
+    <string name="field_tearoff_sq_rate">Pembongkaran ($/sq)</string>
+    <string name="field_tearoff_layers">Lapisan Pembongkaran (0-3)</string>
+    <string name="field_margin_pct" formatted="false">Target Margin Kotor (%)</string>
+
+    <!-- Paywall & Billing -->
+    <string name="paywall_title">RidgePitch Pro</string>
+    <string name="paywall_subtitle">Buka parsing foto udara/pembungkus AI, proposal PDF Bagus/Lebih Baik/Terbaik bermerek, harga pembongkaran regional, dan sinkronisasi cloud terenkripsi.</string>
+    <string name="pro_benefit_ai">Parser atap udara &amp; pembungkus sirap Gemini 2.5 Flash</string>
+    <string name="pro_benefit_pdf">Proposal atap PDF Bagus/Lebih Baik/Terbaik siap klien</string>
+    <string name="pro_benefit_sync">Sinkronisasi cloud multi-perangkat dengan Google Sign-In</string>
+    <string name="pro_benefit_analytics">Tarif pembongkaran/tenaga kerja kustom &amp; analitik margin</string>
+    <string name="sku_yearly_title">Pro Tahunan</string>
+    <string name="sku_yearly_badge" formatted="false">Nilai Terbaik • Hemat 44%</string>
+    <string name="sku_monthly_title">Pro Bulanan</string>
+    <string name="sku_monthly_sub">Akses musim kerja fleksibel</string>
+    <string name="sku_lifetime_title">Pro Seumur Hidup</string>
+    <string name="sku_lifetime_sub">Buka kunci satu kali, tanpa perpanjangan</string>
+    <string name="billing_pending_notice">Pembayaran menunggu konfirmasi Google Play.</string>
+    <string name="debug_pro_preview_title">Pratinjau QA / Debug Pro</string>
+    <string name="debug_pro_preview_sub">Pratinjau alat Pro sementara untuk pengujian offline</string>
+    <string name="action_restore_purchases">Pulihkan</string>
+
+    <!-- Sync & Settings Workbench -->
+    <string name="pro_status_active">RidgePitch Pro Aktif</string>
+    <string name="pro_status_free">Estimator Gratis RidgePitch</string>
+    <string name="pro_status_summary" formatted="false">Busur kemiringan offline, bundel sirap, matematika ventilasi bubungan NFA, dan ekspor CSV selalu 100% gratis.</string>
+    <string name="action_manage_pro">Lihat Paket Pro</string>
+    <string name="action_upgrade_pro">Tingkatkan ke Pro</string>
+    <string name="section_cloud_sync">Cadangan &amp; Sinkronisasi Cloud Opsional</string>
+    <string name="sync_signed_in_as">Masuk sebagai %1$s</string>
+    <string name="sync_optional_ready">Masuk dengan Google hanya jika Anda ingin cadangan Firestore multi-perangkat.</string>
+    <string name="sync_offline_preview">Mode offline aktif. Semua estimasi tetap pribadi di perangkat Anda.</string>
+    <string name="action_google_signin">Google Sign-In</string>
+    <string name="action_sign_out">Keluar</string>
+    <string name="action_sync_now">Sinkronkan Sekarang</string>
+    <string name="section_preferences">Preferensi Workbench</string>
+    <string name="pref_dynamic_color">Warna Dinamis Material You</string>
+    <string name="pref_dynamic_color_sub">Gunakan warna wallpaper alih-alih palet Slate &amp; Copper</string>
+    <string name="pref_double_ice">Penghalang Es Ganda Default</string>
+    <string name="pref_double_ice_sub">Mulai pekerjaan baru dengan perlindungan es dan air eave 6 kaki</string>
+    <string name="pref_default_vent_code">Kode Ventilasi IRC Default</string>
+    <string name="app_legal_footer">RidgePitch v%1$s • Northfield Software LTD</string>
+    <string name="action_privacy_policy">Kebijakan Privasi</string>
+</resources>

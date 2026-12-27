@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation & Top HUD -->
+    <string name="nav_pitch_facets">Eğim</string>
+    <string name="nav_takeoff_nfa">Metraj</string>
+    <string name="nav_jobs_quotes">Teklifler</string>
+    <string name="nav_sync_pro">Eşitle &amp; Pro</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_free">ÜCRETSİZ</string>
+    <string name="cd_open_camera_reticle">CameraX optik çatı eğimi retikülünü aç</string>
+
+    <!-- Quick Settings Tile, Shortcuts & Glance Widget -->
+    <string name="tile_sight_pitch">Çatı Eğimi Nişanla</string>
+    <string name="shortcut_sight_short">Eğim Ölç</string>
+    <string name="shortcut_sight_long">Kamera ile Çatı Eğimi Nişanla</string>
+    <string name="shortcut_gable_short">Yeni Beşik Çatı</string>
+    <string name="shortcut_gable_long">Yeni Beşik Çatı Metrajı</string>
+    <string name="widget_name">RidgePitch Metraj Kartı</string>
+    <string name="widget_description">Aktif çatı eğimini, katsayıyı, kareleri ve shingle paketlerini gösterir.</string>
+    <string name="widget_tap_open">Çalışma tezgahını açmak için dokunun</string>
+
+    <!-- Pitch & Facets Workbench -->
+    <string name="label_pitch_protractor">Çatı Eğimi Açıölçeri</string>
+    <string name="cd_pitch_protractor_canvas">İnteraktif çatı eğimi açıölçeri şu an 12\'de %1$s</string>
+    <string name="action_sight_pitch">Eğim Nişanla</string>
+    <string name="cd_decrease_pitch">Eğimi yarım birim azalt</string>
+    <string name="cd_increase_pitch">Eğimi yarım birim artır</string>
+    <string name="section_roof_presets">Hızlı Çatı Hazır Ayarları</string>
+    <string name="preset_gable">Beşik Çatı 24x40</string>
+    <string name="preset_hip">Kırma Çatı 30x48</string>
+    <string name="preset_valley">Vadi Kanadı</string>
+    <string name="preset_gambrel">Mansard Çatı</string>
+    <string name="action_ai_parse">Yapay Zeka Fotoğraf Şartnamesi</string>
+    <string name="action_ai_parse_pro">Yapay Zeka Şartnamesi (Pro)</string>
+    <string name="section_shingle_spec">Shingle Sistemi &amp; Fire</string>
+    <string name="shingle_architectural">Lamine (3/sq)</string>
+    <string name="shingle_three_tab">3-Tab (3/sq)</string>
+    <string name="shingle_designer">Tasarım (4/sq)</string>
+    <string name="label_waste_factor">Fire Payı: %1$d%%</string>
+    <string name="action_auto_waste">Oto Fire</string>
+    <string name="label_double_ice_eave">Soğuk İklim Çift Buz Saçağı</string>
+    <string name="sub_double_ice_eave">Tüm saçaklar boyunca 1.80 m buz ve su bariyeri uygular</string>
+    <string name="section_roof_facets">Çatı Yüzeyleri (%1$d)</string>
+    <string name="action_add_facet">Yüzey Ekle</string>
+    <string name="empty_facets_title">Henüz çatı yüzeyi eklenmedi</string>
+    <string name="empty_facets_body">Standart bir beşik çatı şablonu yükleyin veya ilk çatı düzleminizi ekleyin.</string>
+    <string name="cd_edit_facet">Çatı yüzeyini düzenle</string>
+    <string name="cd_delete_facet">Çatı yüzeyini sil</string>
+
+    <!-- CameraX Optical Reticle -->
+    <string name="reticle_title">Optik Eğim Retikülü</string>
+    <string name="camera_fallback_title">Sensör Eğim Modu</string>
+    <string name="camera_fallback_body">Canlı çatı çizgileri veya ivmeölçer retikülü ile eğim ölçmek için kamera izni verin.</string>
+    <string name="action_enable_camera">Kamerayı Etkinleştir</string>
+    <string name="cd_close">Kapat</string>
+    <string name="reticle_sensor_live">İvmeölçer Retikülü Canlı</string>
+    <string name="reticle_manual_trim">Manuel Retikül Ayarı</string>
+    <string name="action_manual_trim">Manuel Ayar</string>
+    <string name="action_use_sensor">Sensör Kullan</string>
+    <string name="action_lock_pitch">%1$s/12 Eğimi Kilitle</string>
+
+    <!-- Takeoff & IRC Ventilation Workbench -->
+    <string name="kpi_gross_squares">Brüt Kare (Squares)</string>
+    <string name="kpi_net_sq">Net %1$s sq</string>
+    <string name="kpi_field_bundles">Saha Paketleri</string>
+    <string name="kpi_cap_bundles">+%1$d mahya bdl</string>
+    <string name="section_material_bom">Malzeme Metraj Listesi</string>
+    <string name="bom_field_shingles">Saha Shingle\'ları</string>
+    <string name="bom_hip_ridge_cap">Mahya &amp; Kalkan Kapağı</string>
+    <string name="bom_starter_strip">Başlangıç Şeridi</string>
+    <string name="bom_ice_water">Buz &amp; Su Bariyeri</string>
+    <string name="bom_synthetic_underlayment">Sentetik Alt Örtü</string>
+    <string name="bom_drip_edge">3m Damlalık Profili</string>
+    <string name="bom_valley_flashing">3m W-Vadi Sacı</string>
+    <string name="bom_coil_nails">32mm Bobin Çivisi</string>
+    <string name="unit_bundles">%1$d bdl</string>
+    <string name="unit_rolls">%1$d rulo</string>
+    <string name="unit_sticks">%1$d çubuk</string>
+    <string name="unit_boxes">%1$d kutu</string>
+    <string name="section_irc_ventilation">IRC R806.2 NFA Havalandırma</string>
+    <string name="vent_status_balanced">DENGELİ</string>
+    <string name="vent_status_exhaust_deficit">EGZOZ AÇIĞI</string>
+    <string name="vent_status_intake_deficit">GİRİŞ AÇIĞI</string>
+    <string name="vent_status_both_deficit">GİRİŞ VE EGZOZ DÜŞÜK</string>
+    <string name="vent_ratio_300">IRC 1:300</string>
+    <string name="vent_ratio_150">IRC 1:150</string>
+    <string name="vent_exhaust_readout">Mahya Egzoz: %1$d / %2$d sq in NFA</string>
+    <string name="vent_intake_readout">Saçak Giriş: %1$d / %2$d sq in NFA</string>
+    <string name="label_ridge_vent_ft">Mahya Havalandırma: %1$d tül</string>
+    <string name="label_soffit_vent_ft">Saçak Havalandırma: %1$d tül</string>
+    <string name="cd_decrease_ridge">Mahya havalandırma uzunluğunu azalt</string>
+    <string name="cd_increase_ridge">Mahya havalandırma uzunluğunu artır</string>
+    <string name="cd_decrease_soffit">Saçak havalandırma uzunluğunu azalt</string>
+    <string name="cd_increase_soffit">Saçak havalandırma uzunluğunu artır</string>
+    <string name="vent_recommended_ridge">Önerilen mahya havalandırma boyu: %1$d tül</string>
+    <string name="action_share_order">Siparişi Paylaş</string>
+    <string name="action_export_csv">CSV Dışa Aktar</string>
+
+    <!-- Jobs & Quotes Workbench -->
+    <string name="section_job_details">İnceleme &amp; Müşteri Teklifi</string>
+    <string name="field_job_title">Proje Adı</string>
+    <string name="field_client_name">Müşteri Adı</string>
+    <string name="field_job_address">Şantiye Adresi</string>
+    <string name="action_save_estimate">İşi Kaydet</string>
+    <string name="action_edit_rates">Bölgesel Oranlar</string>
+    <string name="action_rates_pro">Oranlar (Pro)</string>
+    <string name="section_good_better_best">İyi / Daha İyi / En İyi Teklif</string>
+    <string name="badge_steep_slope">DİK EĞİM ORANI</string>
+    <string name="badge_standard_slope">STANDART EĞİM</string>
+    <string name="tier_good_label">İyi • 3-Tab Ekonomik</string>
+    <string name="tier_better_label">Daha İyi • Lamine Shingle</string>
+    <string name="tier_best_label">En İyi • Sınıf-4 Dayanıklı Tasarım</string>
+    <string name="tier_cost_breakdown">Malz $%1$d • İşç $%2$d • Söküm $%3$d</string>
+    <string name="tier_margin_label">%1$d%% kâr marjı</string>
+    <string name="section_margin_analytics">Maliyet ve Kâr Marjı Analitiği</string>
+    <string name="action_export_pdf">Markalı PDF Teklifi Dışa Aktar</string>
+    <string name="action_export_pdf_pro">Markalı PDF Teklifi (Pro)</string>
+    <string name="action_export_json">JSON Dışa Aktar</string>
+    <string name="action_import_json">JSON İçe Aktar</string>
+    <string name="section_saved_inspections">Kaydedilen Çatı İşleri (%1$d)</string>
+    <string name="empty_saved_title">Kayıtlı inceleme yok</string>
+    <string name="empty_saved_body">Bu metrajı çevrimdışı saklamak için yukarıdan İşi Kaydet\'e dokunun.</string>
+    <string name="cd_delete_estimate">Kayıtlı çatı işini sil</string>
+
+    <!-- Dialogs & AI Parser -->
+    <string name="title_add_facet">Çatı Yüzeyi Ekle</string>
+    <string name="title_edit_facet">Çatı Yüzeyini Düzenle</string>
+    <string name="field_facet_name">Yüzey Adı</string>
+    <string name="field_facet_type">Geometri Türü</string>
+    <string name="field_length_ft">Uzunluk (ft)</string>
+    <string name="field_width_ft">Genişlik (ft)</string>
+    <string name="field_pitch_rise">Eğim Yüksekliği (/12)</string>
+    <string name="field_valley_ft">Vadi (ft)</string>
+    <string name="field_hip_ft">Mahya (ft)</string>
+    <string name="action_cancel">İptal</string>
+    <string name="action_save">Kaydet</string>
+    <string name="action_close">Kapat</string>
+    <string name="ai_parser_title">Yapay Zeka Çatı &amp; Shingle Ayrıştırıcı</string>
+    <string name="ai_parser_subtitle">Yüzey karmaşıklığını ve özelliklerini sınıflandırmak için hava fotoğrafları veya shingle paketi seçin.</string>
+    <string name="action_pick_photo">Fotoğraf Seç</string>
+    <string name="action_ai_sample">Örnek Tarama</string>
+    <string name="ai_analyzing">Gemini 2.5 Flash ile çatı fotoğrafı analiz ediliyor…</string>
+    <string name="action_apply_ai_spec">Şartnameyi Metraja Uygula</string>
+    <string name="title_regional_rates">Bölgesel İşçilik &amp; Söküm Ücretleri</string>
+    <string name="field_material_sq_rate">Arch. Malzeme ($/sq)</string>
+    <string name="field_labor_sq_rate">Temel İşçilik ($/sq)</string>
+    <string name="field_tearoff_sq_rate">Söküm ($/sq)</string>
+    <string name="field_tearoff_layers">Söküm Katmanı (0-3)</string>
+    <string name="field_margin_pct" formatted="false">Hedef Brüt Kâr Marjı (%)</string>
+
+    <!-- Paywall & Billing -->
+    <string name="paywall_title">RidgePitch Pro</string>
+    <string name="paywall_subtitle">Yapay zeka hava fotoğrafı ayrıştırıcısını, markalı PDF tekliflerini, bölgesel söküm fiyatlarını ve bulut eşitlemesini açın.</string>
+    <string name="pro_benefit_ai">Gemini 2.5 Flash hava fotoğrafı ve shingle paket ayrıştırıcısı</string>
+    <string name="pro_benefit_pdf">Müşteriye hazır İyi / Daha İyi / En İyi PDF çatı teklifleri</string>
+    <string name="pro_benefit_sync">Google ile çoklu cihaz bulut eşitlemesi</string>
+    <string name="pro_benefit_analytics">Özel söküm/işçilik oranları ve kâr marjı analitiği</string>
+    <string name="sku_yearly_title">Pro Yıllık</string>
+    <string name="sku_yearly_badge" formatted="false">En İyi Değer • %44 Tasarruf</string>
+    <string name="sku_monthly_title">Pro Aylık</string>
+    <string name="sku_monthly_sub">Esnek iş sezonu erişimi</string>
+    <string name="sku_lifetime_title">Pro Ömür Boyu</string>
+    <string name="sku_lifetime_sub">Tek seferlik kilit açma, yenileme yok</string>
+    <string name="billing_pending_notice">Ödeme Google Play onayı bekleniyor.</string>
+    <string name="debug_pro_preview_title">QA / Hata Ayıklama Pro Önizlemesi</string>
+    <string name="debug_pro_preview_sub">Çevrimdışı test için Pro araçlarını geçici olarak önizleyin</string>
+    <string name="action_restore_purchases">Geri Yükle</string>
+
+    <!-- Sync & Settings Workbench -->
+    <string name="pro_status_active">RidgePitch Pro Aktif</string>
+    <string name="pro_status_free">RidgePitch Ücretsiz Tahminci</string>
+    <string name="pro_status_summary" formatted="false">Çevrimdışı açıölçer, shingle paketleri, NFA mahya havalandırma hesabı ve CSV dışa aktarımları her zaman %100 ücretsizdir.</string>
+    <string name="action_manage_pro">Pro Planlarını Görüntüle</string>
+    <string name="action_upgrade_pro">Pro\'ya Yükselt</string>
+    <string name="section_cloud_sync">İsteğe Bağlı Bulut Yedekleme &amp; Eşitleme</string>
+    <string name="sync_signed_in_as">%1$s olarak oturum açıldı</string>
+    <string name="sync_optional_ready">Çoklu cihaz Firestore yedeği istiyorsanız Google ile oturum açın.</string>
+    <string name="sync_offline_preview">Çevrimdışı mod aktif. Tüm tahminler cihazınızda gizli kalır.</string>
+    <string name="action_google_signin">Google ile Oturum Aç</string>
+    <string name="action_sign_out">Çıkış Yap</string>
+    <string name="action_sync_now">Şimdi Eşitle</string>
+    <string name="section_preferences">Çalışma Tezgahı Tercihleri</string>
+    <string name="pref_dynamic_color">Material You Dinamik Renkler</string>
+    <string name="pref_dynamic_color_sub">Arduvaz &amp; Bakır paleti yerine duvar kağıdı renklerini kullan</string>
+    <string name="pref_double_ice">Varsayılan Çift Buz Bariyeri</string>
+    <string name="pref_double_ice_sub">Yeni işleri 1.80m saçak buz-su korumasıyla başlat</string>
+    <string name="pref_default_vent_code">Varsayılan IRC Havalandırma Kodu</string>
+    <string name="app_legal_footer">RidgePitch v%1$s • Northfield Software LTD</string>
+    <string name="action_privacy_policy">Gizlilik Politikası</string>
+</resources>

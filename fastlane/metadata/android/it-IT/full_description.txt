@@ -1,0 +1,14 @@
+Calcola moltiplicatori di pendenza, pacchi di tegole, membrana impermeabile, sottofondo, lamiere e bilanciamento ventilazione IRC in secondi — offline, senza registrazione e senza pubblicità.
+
+CARATTERISTICHE GRATUITE PRINCIPALI:
+• Goniometro interattivo per falde (da 2/12 a 18/12) con moltiplicatore di pendenza e schema geometrico
+• Reticolo ottico CameraX e Quick Settings Tile: punta la pendenza del tetto direttamente dal vialetto
+• Computo metrico completo: square di copertura, pacchi di tegole 3-tab / laminate / designer, colmi, strisce di partenza, membrana ghiaccio/acqua, sottofondo sintetico, gocciolatoi, lamiere valle e chiodi
+• Verifica ventilazione IRC R806.2 1:150 & 1:300 NFA: bilancia gli sfiati di colmo con le prese d'aria in gronda
+• Esportazione ordini in CSV e widget widget Jetpack Glance per la schermata iniziale
+
+STRUMENTI RIDGEPITCH PRO:
+• Parser IA Gemini 2.5 Flash per foto aeree e confezioni di tegole tramite selettore foto
+• Preventivi PDF professionali pronti per il cliente con opzioni Buono / Migliore / Top e linee di smaltimento
+• Tariffe regionali personalizzate per manodopera, pendenze forti e analisi dei margini di profitto
+• Accesso Google opzionale e backup Cloud Firestore multi-dispositivo

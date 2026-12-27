@@ -1,0 +1,14 @@
+Çatınızın eğim katsayısını, shingle paketlerini, buz-su bariyerini, alt örtüyü, saçak saclarını ve IRC mahya havalandırma dengesini saniyeler içinde hesaplayın — tamamen çevrimdışı, üyeliksiz ve reklamlar olmadan.
+
+TEMEL ÜCRETSİZ ÖZELLİKLER:
+• Canlı eğim katsayısı ve yüzey şeması ile İnteraktif Çatı Eğimi Açıölçeri (2/12 - 18/12)
+• CameraX Optik Eğim Retikülü ve Hızlı Ayarlar Kutucuğu: Çatı eğimini doğrudan araba yolundan nişanlayın
+• Eksiksiz Çatı Malzeme Metrajı: Çatı kareleri, lamine / 3-tab / tasarım shingle paketleri, mahya başlıkları, başlangıç şeridi, buz ve su rulosu, sentetik alt örtü, damlalık, vadi sacı ve çiviler
+• IRC R806.2 1:150 & 1:300 NFA Havalandırma Kontrolü: Mahya egzozunu saçak girişiyle dengeleyin
+• Anında CSV dağıtıcı sipariş dışa aktarımı ve Jetpack Glance ana ekran widget'ı
+
+RIDGEPITCH PRO ARAÇLARI:
+• Fotoğraf seçici ile Gemini 2.5 Flash Yapay Zeka Hava Fotoğrafı ve Shingle Ayrıştırıcı
+• İyi / Daha İyi / En İyi shingle kademeleri ve söküm maliyetleriyle müşteriye hazır markalı PDF çatı teklifleri
+• Kâr marjı analitiği ile özel bölgesel işçilik, dik eğim ve söküm metrekare ücretleri
+• İsteğe bağlı Google ile Oturum Açma ve Firestore üzerinden çoklu cihaz bulut yedekleme

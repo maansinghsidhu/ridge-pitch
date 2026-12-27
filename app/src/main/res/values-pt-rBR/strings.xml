@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">RidgePitch</string>
+
+    <!-- Navigation & Top HUD -->
+    <string name="nav_pitch_facets">Inclinação</string>
+    <string name="nav_takeoff_nfa">Medição</string>
+    <string name="nav_jobs_quotes">Orçamentos</string>
+    <string name="nav_sync_pro">Sync e Pro</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_free">GRÁTIS</string>
+    <string name="cd_open_camera_reticle">Abrir retícula óptica de inclinação CameraX</string>
+
+    <!-- Quick Settings Tile, Shortcuts & Glance Widget -->
+    <string name="tile_sight_pitch">Medir Inclinação</string>
+    <string name="shortcut_sight_short">Ver Inclinação</string>
+    <string name="shortcut_sight_long">Medir inclinação do telhado pela câmera</string>
+    <string name="shortcut_gable_short">Novo Duas Águas</string>
+    <string name="shortcut_gable_long">Nova medição de telhado duas águas</string>
+    <string name="widget_name">Cartão de Medição RidgePitch</string>
+    <string name="widget_description">Exibe inclinação ativa, multiplicador, squares e pacotes de telhas.</string>
+    <string name="widget_tap_open">Toque para abrir o painel</string>
+
+    <!-- Pitch & Facets Workbench -->
+    <string name="label_pitch_protractor">Transferidor de Inclinação</string>
+    <string name="cd_pitch_protractor_canvas">Transferidor interativo de inclinação atualmente em %1$s sobre 12</string>
+    <string name="action_sight_pitch">Medir Inclinação</string>
+    <string name="cd_decrease_pitch">Diminuir inclinação em meia unidade</string>
+    <string name="cd_increase_pitch">Aumentar inclinação em meia unidade</string>
+    <string name="section_roof_presets">Predefinições de Telhado</string>
+    <string name="preset_gable">Duas águas 24x40</string>
+    <string name="preset_hip">Quatro águas 30x48</string>
+    <string name="preset_valley">Água furtada</string>
+    <string name="preset_gambrel">Celeiro holandês</string>
+    <string name="action_ai_parse">Especificação IA</string>
+    <string name="action_ai_parse_pro">Especificação IA (Pro)</string>
+    <string name="section_shingle_spec">Sistema de Telhas e Desperdício</string>
+    <string name="shingle_architectural">Arquitetônicas (3/sq)</string>
+    <string name="shingle_three_tab">3 abas (3/sq)</string>
+    <string name="shingle_designer">Designer (4/sq)</string>
+    <string name="label_waste_factor">Margem de desperdício: %1$d%%</string>
+    <string name="action_auto_waste">Desperdício Auto</string>
+    <string name="label_double_ice_eave">Barreira dupla de gelo no beiral</string>
+    <string name="sub_double_ice_eave">Aplica barreira impermeável de 6 pés em todos os beirais</string>
+    <string name="section_roof_facets">Águas do Telhado (%1$d)</string>
+    <string name="action_add_facet">Adicionar Água</string>
+    <string name="empty_facets_title">Nenhuma água adicionada</string>
+    <string name="empty_facets_body">Carregue uma predefinição padrão ou adicione sua primeira água de telhado.</string>
+    <string name="cd_edit_facet">Editar água do telhado</string>
+    <string name="cd_delete_facet">Excluir água do telhado</string>
+
+    <!-- CameraX Optical Reticle -->
+    <string name="reticle_title">Retícula Óptica de Entrada</string>
+    <string name="camera_fallback_title">Modo de Inclinação por Sensor</string>
+    <string name="camera_fallback_body">Conceda permissão de câmera para sobrepor estrutura ou medir inclinação com a retícula de nível.</string>
+    <string name="action_enable_camera">Ativar Câmera</string>
+    <string name="cd_close">Fechar</string>
+    <string name="reticle_sensor_live">Retícula de Acelerômetro Ativa</string>
+    <string name="reticle_manual_trim">Ajuste Manual da Retícula</string>
+    <string name="action_manual_trim">Ajuste Manual</string>
+    <string name="action_use_sensor">Usar Sensor</string>
+    <string name="action_lock_pitch">Bloquear Inclinação %1$s/12</string>
+
+    <!-- Takeoff & IRC Ventilation Workbench -->
+    <string name="kpi_gross_squares">Squares Brutos</string>
+    <string name="kpi_net_sq">Líquido %1$s sq</string>
+    <string name="kpi_field_bundles">Pacotes de Campo</string>
+    <string name="kpi_cap_bundles">+%1$d pac cumeeira</string>
+    <string name="section_material_bom">Lista de Materiais</string>
+    <string name="bom_field_shingles">Telhas de Campo</string>
+    <string name="bom_hip_ridge_cap">Cumeeira e Espigão</string>
+    <string name="bom_starter_strip">Fita Inicial</string>
+    <string name="bom_ice_water">Membrana Impermeável</string>
+    <string name="bom_synthetic_underlayment">Subcobertura Sintética</string>
+    <string name="bom_drip_edge">Pingadeira de 10 pés</string>
+    <string name="bom_valley_flashing">Rufos de Vale em W de 10 pés</string>
+    <string name="bom_coil_nails">Pregos em Bobina de 1-1/4 pol</string>
+    <string name="unit_bundles">%1$d pac</string>
+    <string name="unit_rolls">%1$d rolos</string>
+    <string name="unit_sticks">%1$d varas</string>
+    <string name="unit_boxes">%1$d caixas</string>
+    <string name="section_irc_ventilation">Ventilação IRC R806.2 NFA</string>
+    <string name="vent_status_balanced">BALANCEADO</string>
+    <string name="vent_status_exhaust_deficit">DÉFICIT DE EXAUSTÃO</string>
+    <string name="vent_status_intake_deficit">DÉFICIT DE ENTRADA</string>
+    <string name="vent_status_both_deficit">ENTRADA E EXAUSTÃO BAIXAS</string>
+    <string name="vent_ratio_300">IRC 1:300</string>
+    <string name="vent_ratio_150">IRC 1:150</string>
+    <string name="vent_exhaust_readout">Exaustão Cumeeira: %1$d / %2$d pol² NFA</string>
+    <string name="vent_intake_readout">Entrada Soffit: %1$d / %2$d pol² NFA</string>
+    <string name="label_ridge_vent_ft">Ventilação de Cumeeira: %1$d pé lin</string>
+    <string name="label_soffit_vent_ft">Ventilação de Soffit: %1$d pé lin</string>
+    <string name="cd_decrease_ridge">Reduzir comprimento da ventilação de cumeeira</string>
+    <string name="cd_increase_ridge">Aumentar comprimento da ventilação de cumeeira</string>
+    <string name="cd_decrease_soffit">Reduzir comprimento da ventilação de soffit</string>
+    <string name="cd_increase_soffit">Aumentar comprimento da ventilação de soffit</string>
+    <string name="vent_recommended_ridge">Corrida recomendada de cumeeira: %1$d pé lin</string>
+    <string name="action_share_order">Compartilhar Pedido</string>
+    <string name="action_export_csv">Exportar CSV</string>
+
+    <!-- Jobs & Quotes Workbench -->
+    <string name="section_job_details">Inspeção e Orçamento</string>
+    <string name="field_job_title">Título do Projeto</string>
+    <string name="field_client_name">Nome do Cliente</string>
+    <string name="field_job_address">Endereço da Obra</string>
+    <string name="action_save_estimate">Salvar Obra</string>
+    <string name="action_edit_rates">Tarifas Regionais</string>
+    <string name="action_rates_pro">Tarifas (Pro)</string>
+    <string name="section_good_better_best">Proposta Bom / Melhor / Ótimo</string>
+    <string name="badge_steep_slope">TARIFA DE INCLINAÇÃO ACENTUADA</string>
+    <string name="badge_standard_slope">INCLINAÇÃO PADRÃO</string>
+    <string name="tier_good_label">Bom • Valor 3 Abas</string>
+    <string name="tier_better_label">Melhor • Laminada Arquitetônica</string>
+    <string name="tier_best_label">Ótimo • Impacto Classe 4 Designer</string>
+    <string name="tier_cost_breakdown">Mat $%1$d • Mão $%2$d • Rem $%3$d</string>
+    <string name="tier_margin_label">%1$d%% margem</string>
+    <string name="section_margin_analytics">Análise de Custo vs Margem</string>
+    <string name="action_export_pdf">Exportar Proposta PDF</string>
+    <string name="action_export_pdf_pro">Proposta PDF (Pro)</string>
+    <string name="action_export_json">Exportar JSON</string>
+    <string name="action_import_json">Importar JSON</string>
+    <string name="section_saved_inspections">Obras Salvas (%1$d)</string>
+    <string name="empty_saved_title">Nenhuma inspeção salva</string>
+    <string name="empty_saved_body">Toque em Salvar Obra acima para armazenar este cálculo offline.</string>
+    <string name="cd_delete_estimate">Excluir obra salva</string>
+
+    <!-- Dialogs & AI Parser -->
+    <string name="title_add_facet">Adicionar Água de Telhado</string>
+    <string name="title_edit_facet">Editar Água de Telhado</string>
+    <string name="field_facet_name">Nome da Água</string>
+    <string name="field_facet_type">Tipo de Geometria</string>
+    <string name="field_length_ft">Comprimento (pés)</string>
+    <string name="field_width_ft">Largura (pés)</string>
+    <string name="field_pitch_rise">Inclinação (/12)</string>
+    <string name="field_valley_ft">Vale (pés)</string>
+    <string name="field_hip_ft">Espigão (pés)</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_save">Salvar</string>
+    <string name="action_close">Fechar</string>
+    <string name="ai_parser_title">Analisador IA de Telhas e Telhado</string>
+    <string name="ai_parser_subtitle">Selecione uma foto aérea de telhado ou embalagem de telhas para classificar complexidade e especificações.</string>
+    <string name="action_pick_photo">Escolher Foto</string>
+    <string name="action_ai_sample">Exemplo de Varredura</string>
+    <string name="ai_analyzing">Analisando foto com Gemini 2.5 Flash…</string>
+    <string name="action_apply_ai_spec">Aplicar Especificações à Medição</string>
+    <string name="title_regional_rates">Tarifas de Mão de Obra e Remoção</string>
+    <string name="field_material_sq_rate">Material Arch ($/sq)</string>
+    <string name="field_labor_sq_rate">Mão de Obra Base ($/sq)</string>
+    <string name="field_tearoff_sq_rate">Remoção ($/sq)</string>
+    <string name="field_tearoff_layers">Camadas de Remoção (0-3)</string>
+    <string name="field_margin_pct" formatted="false">Margem Bruta Alvo (%)</string>
+
+    <!-- Paywall & Billing -->
+    <string name="paywall_title">RidgePitch Pro</string>
+    <string name="paywall_subtitle">Desbloqueie análise IA aérea, propostas PDF personalizadas, tarifas de remoção regionais e sincronização cloud criptografada.</string>
+    <string name="pro_benefit_ai">Analisador IA de águas e telhas com Gemini 2.5 Flash</string>
+    <string name="pro_benefit_pdf">Propostas PDF profissionais Bom/Melhor/Ótimo</string>
+    <string name="pro_benefit_sync">Sincronização multi-dispositivo com Google Sign-In</string>
+    <string name="pro_benefit_analytics">Tarifas de remoção personalizadas e análise de margens</string>
+    <string name="sku_yearly_title">Pro Anual</string>
+    <string name="sku_yearly_badge" formatted="false">Melhor Valor • Economize 44%</string>
+    <string name="sku_monthly_title">Pro Mensal</string>
+    <string name="sku_monthly_sub">Acesso flexível por temporada</string>
+    <string name="sku_lifetime_title">Pro Vitalício</string>
+    <string name="sku_lifetime_sub">Pagamento único, sem renovações</string>
+    <string name="billing_pending_notice">Pagamento pendente de confirmação do Google Play.</string>
+    <string name="debug_pro_preview_title">Prévia Pro / Depuração QA</string>
+    <string name="debug_pro_preview_sub">Testar temporariamente ferramentas Pro offline</string>
+    <string name="action_restore_purchases">Restaurar</string>
+
+    <!-- Sync & Settings Workbench -->
+    <string name="pro_status_active">RidgePitch Pro Ativo</string>
+    <string name="pro_status_free">RidgePitch Estimador Gratuito</string>
+    <string name="pro_status_summary" formatted="false">Transferidor offline, pacotes de telhas, cálculos NFA de cumereira e exportações CSV são 100% gratuitos.</string>
+    <string name="action_manage_pro">Ver Planos Pro</string>
+    <string name="action_upgrade_pro">Atualizar para Pro</string>
+    <string name="section_cloud_sync">Backup e Sincronización Cloud</string>
+    <string name="sync_signed_in_as">Conectado como %1$s</string>
+    <string name="sync_optional_ready">Entre com o Google apenas se desejar backup no Firestore.</string>
+    <string name="sync_offline_preview">Modo offline ativo. Seus orçamentos permanecem privados no seu dispositivo.</string>
+    <string name="action_google_signin">Entrar com o Google</string>
+    <string name="action_sign_out">Sair</string>
+    <string name="action_sync_now">Sincronizar</string>
+    <string name="section_preferences">Preferências do Painel</string>
+    <string name="pref_dynamic_color">Cor Dinâmica Material You</string>
+    <string name="pref_dynamic_color_sub">Usar cores do plano de fundo em vez da paleta Ardósia e Cobre</string>
+    <string name="pref_double_ice">Barreira Dupla de Gelo Padrão</string>
+    <string name="pref_double_ice_sub">Iniciar obras com proteção de 6 pés nos beirais</string>
+    <string name="pref_default_vent_code">Código de Ventilação IRC Padrão</string>
+    <string name="app_legal_footer">RidgePitch v%1$s • Northfield Software LTD</string>
+    <string name="action_privacy_policy">Política de Privacidade</string>
+</resources>
