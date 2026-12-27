@@ -44,8 +44,9 @@ class CloudSyncRepository(context: Context) {
     )
     val state: StateFlow<CloudSyncState> = _state.asStateFlow()
 
-    private fun isFirebaseReady(): Boolean =
-        runCatching { FirebaseApp.getApps(appContext).isNotEmpty() }.getOrDefault(false)
+    private fun isFirebaseReady(): Boolean {
+        return runCatching { FirebaseApp.getApps(appContext).isNotEmpty() }.getOrDefault(false)
+    }
 
     private fun tenantAuthOrNull(): FirebaseAuth? {
         if (!isFirebaseReady()) return null

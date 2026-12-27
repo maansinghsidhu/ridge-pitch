@@ -126,7 +126,7 @@ fun CameraPitchReticleDialog(
                             future.addListener(
                                 {
                                     runCatching {
-                                        val provider = future.get()
+                                        val provider: ProcessCameraProvider = future.get()
                                         val preview = Preview.Builder().build().also {
                                             it.surfaceProvider = previewView.surfaceProvider
                                         }

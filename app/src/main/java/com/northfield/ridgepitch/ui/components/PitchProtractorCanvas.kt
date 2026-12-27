@@ -59,7 +59,6 @@ import com.northfield.ridgepitch.ui.theme.TabularMetricMedium
 import com.northfield.ridgepitch.ui.theme.TabularMetricSmall
 import kotlin.math.cos
 import kotlin.math.roundToInt
-import kotlin.math.sin
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
@@ -345,10 +344,11 @@ fun PitchProtractorCanvasCard(
                             val angleRad = Math.toRadians(angleDeg.toDouble())
                             val tickX = planLeft + (planRight - planLeft) * 0.5f
                             val arrowEndY = planBottom - 10f
+                            val offsetX = (cos(angleRad) * 6.0).toFloat()
                             drawLine(
                                 pineColor,
                                 Offset(tickX, planTop + 10f),
-                                Offset(tickX + (cos(angleRad) * 6).toFloat(), arrowEndY + (sin(angleRad) * 0f)),
+                                Offset(tickX + offsetX, arrowEndY),
                                 3f,
                             )
                         }

@@ -26,8 +26,9 @@ object RoofTakeoffEngine {
     private const val STEEP_SLOPE_THRESHOLD_RISE = 7.0
     private const val LOW_SLOPE_DOUBLE_ICE_RISE = 4.0
 
-    fun clampRise(risePer12: Double): Double =
-        risePer12.coerceIn(MIN_RISE_PER_12, MAX_RISE_PER_12)
+    fun clampRise(risePer12: Double): Double {
+        return risePer12.coerceIn(MIN_RISE_PER_12, MAX_RISE_PER_12)
+    }
 
     fun pitchMultiplier(risePer12: Double): Double {
         val safeRise = clampRise(risePer12)
@@ -446,12 +447,15 @@ object RoofTakeoffEngine {
         }
     }
 
-    fun formatOneDecimal(value: Double): String =
-        String.format(java.util.Locale.US, "%.1f", value)
+    fun formatOneDecimal(value: Double): String {
+        return String.format(java.util.Locale.US, "%.1f", value)
+    }
 
-    fun formatTwoDecimals(value: Double): String =
-        String.format(java.util.Locale.US, "%.2f", value)
+    fun formatTwoDecimals(value: Double): String {
+        return String.format(java.util.Locale.US, "%.2f", value)
+    }
 
-    fun formatThreeDecimals(value: Double): String =
-        String.format(java.util.Locale.US, "%.3f", value)
+    fun formatThreeDecimals(value: Double): String {
+        return String.format(java.util.Locale.US, "%.3f", value)
+    }
 }

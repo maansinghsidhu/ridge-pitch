@@ -197,9 +197,7 @@ class RidgePitchViewModel @JvmOverloads constructor(
             state.copy(
                 facets = template.facets,
                 selectedFacetId = template.facets.firstOrNull()?.id,
-                ventilationInput = template.ventilationInput.copy(
-                    codeRatio = state.settings.defaultVentRatio,
-                ),
+                ventilationInput = template.ventilationInput.copy(codeRatio = state.settings.defaultVentRatio),
                 wasteOverridePct = null,
             )
         }

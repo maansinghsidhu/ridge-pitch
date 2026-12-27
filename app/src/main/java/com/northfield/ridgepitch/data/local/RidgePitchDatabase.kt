@@ -21,13 +21,12 @@ abstract class RidgePitchDatabase : RoomDatabase() {
         @Volatile
         private var instance: RidgePitchDatabase? = null
 
-        fun getInstance(context: Context): RidgePitchDatabase =
-            instance ?: synchronized(this) {
-                instance ?: Room.databaseBuilder(
-                    context.applicationContext,
-                    RidgePitchDatabase::class.java,
-                    "ridge_pitch.db",
-                ).build().also { instance = it }
-            }
+        fun getInstance(context: Context): RidgePitchDatabase = instance ?: synchronized(this) {
+            instance ?: Room.databaseBuilder(
+                context.applicationContext,
+                RidgePitchDatabase::class.java,
+                "ridge_pitch.db",
+            ).build().also { instance = it }
+        }
     }
 }

@@ -246,10 +246,9 @@ class RoofExportManager(context: Context) {
         }
     }
 
-    fun buildShareTextIntent(text: String, subject: String): Intent =
-        Intent(Intent.ACTION_SEND).apply {
-            type = "text/plain"
-            putExtra(Intent.EXTRA_SUBJECT, subject)
-            putExtra(Intent.EXTRA_TEXT, text)
-        }
+    fun buildShareTextIntent(text: String, subject: String): Intent = Intent(Intent.ACTION_SEND).apply {
+        type = "text/plain"
+        putExtra(Intent.EXTRA_SUBJECT, subject)
+        putExtra(Intent.EXTRA_TEXT, text)
+    }
 }

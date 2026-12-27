@@ -97,8 +97,9 @@ object ExportSanitizer {
         appendLine(sanitizeCsvCell(notes))
     }
 
-    fun encodeBackupJson(payload: EstimateBackupPayload): String =
-        jsonCodec.encodeToString(EstimateBackupPayload.serializer(), payload)
+    fun encodeBackupJson(payload: EstimateBackupPayload): String {
+        return jsonCodec.encodeToString(EstimateBackupPayload.serializer(), payload)
+    }
 
     fun decodeBoundedBackupJson(rawBytes: ByteArray): Result<EstimateBackupPayload> {
         if (rawBytes.size > MAX_JSON_IMPORT_BYTES) {
