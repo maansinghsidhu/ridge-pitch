@@ -35,8 +35,8 @@ import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
-import kotlinx.coroutines.flow.collect
-import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.launchIn
+import kotlinx.coroutines.flow.onEach
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import java.io.File
@@ -122,23 +122,29 @@ class RidgePitchViewModel @JvmOverloads constructor(
             repository.seedInitialDataIfEmpty()
         }
 
-        viewModelScope.launch {
-            combine(
-                repository.settingsFlow,
-                repository.savedEstimatesFlow,
-                billingRepository.state,
-                cloudSyncRepository.state,
-            ) { settings, estimates, billing, sync ->
-                _uiState.update { prev ->
-                    prev.copy(
-                        settings = settings,
-                        savedEstimates = estimates,
-                        billingState = billing,
-                        cloudSyncState = sync,
-                    )
-                }
-            }.collect()
-        }
+        repository.settingsFlow
+            .onEach { settings ->
+                _uiState.update { it.copy(settings = settings) }
+            }
+            .launchIn(viewModelScope)
+
+        repository.savedEstimatesFlow
+            .onEach { estimates ->
+                _uiState.update { it.copy(savedEstimates = estimates) }
+            }
+            .launchIn(viewModelScope)
+
+        billingRepository.state
+            .onEach { billing ->
+                _uiState.update { it.copy(billingState = billing) }
+            }
+            .launchIn(viewModelScope)
+
+        cloudSyncRepository.state
+            .onEach { sync ->
+                _uiState.update { it.copy(cloudSyncState = sync) }
+            }
+            .launchIn(viewModelScope)
     }
 
     fun onResumeLifecycle() {
@@ -471,21 +477,30 @@ class RidgePitchViewModel @JvmOverloads constructor(
     }
 
     fun toggleDynamicColor(enabled: Boolean) {
+        _uiState.update {
+            it.copy(settings = it.settings.copy(useDynamicColor = enabled))
+        }
         viewModelScope.launch {
             repository.preferences.setDynamicColor(enabled)
         }
     }
 
     fun setDefaultVentRatio(ratio: VentilationCodeRatio) {
+        _uiState.update {
+            it.copy(
+                settings = it.settings.copy(defaultVentRatio = ratio),
+                ventilationInput = it.ventilationInput.copy(codeRatio = ratio),
+            )
+        }
         viewModelScope.launch {
             repository.preferences.setDefaultVentRatio(ratio)
-        }
-        _uiState.update {
-            it.copy(ventilationInput = it.ventilationInput.copy(codeRatio = ratio))
         }
     }
 
     fun setDoubleIceDefault(enabled: Boolean) {
+        _uiState.update {
+            it.copy(settings = it.settings.copy(doubleIceEavesDefault = enabled))
+        }
         viewModelScope.launch {
             repository.preferences.setDoubleIceEavesDefault(enabled)
         }
@@ -493,6 +508,9 @@ class RidgePitchViewModel @JvmOverloads constructor(
 
     fun toggleDebugProPreview(enabled: Boolean) {
         if (!BuildConfig.DEBUG) return
+        _uiState.update {
+            it.copy(settings = it.settings.copy(debugProPreview = enabled))
+        }
         viewModelScope.launch {
             repository.preferences.setDebugProPreview(enabled)
         }
