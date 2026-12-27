@@ -6,12 +6,12 @@ import android.hardware.SensorEvent
 import android.hardware.SensorEventListener
 import android.hardware.SensorManager
 import com.northfield.ridgepitch.domain.RoofTakeoffEngine
-import kotlin.math.abs
-import kotlin.math.atan2
-import kotlin.math.sqrt
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlin.math.abs
+import kotlin.math.atan2
+import kotlin.math.sqrt
 
 data class LivePitchReading(
     val degrees: Double = 26.6,

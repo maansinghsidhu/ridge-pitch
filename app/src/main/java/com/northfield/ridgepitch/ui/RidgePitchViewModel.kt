@@ -29,8 +29,6 @@ import com.northfield.ridgepitch.domain.ShingleType
 import com.northfield.ridgepitch.domain.VentilationCodeRatio
 import com.northfield.ridgepitch.domain.VentilationInput
 import com.northfield.ridgepitch.widget.RidgePitchGlanceWidget
-import java.io.File
-import java.util.UUID
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharedFlow
@@ -40,6 +38,8 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import java.io.File
+import java.util.UUID
 
 enum class WorkbenchMode {
     FACETS,

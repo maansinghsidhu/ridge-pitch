@@ -12,10 +12,10 @@ import com.google.firebase.ai.type.content
 import com.northfield.ridgepitch.domain.AiRoofSpecSuggestion
 import com.northfield.ridgepitch.domain.FacetType
 import com.northfield.ridgepitch.domain.ShingleType
-import kotlin.math.min
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.json.Json
+import kotlin.math.min
 
 class RoofSpecAiParser(context: Context) {
 
