@@ -1,5 +1,6 @@
 package com.northfield.ridgepitch.superpower
 
+import android.annotation.SuppressLint
 import android.app.PendingIntent
 import android.content.Intent
 import android.os.Build
@@ -32,9 +33,15 @@ class SightPitchTileService : TileService() {
             )
             startActivityAndCollapse(pendingIntent)
         } else {
-            @Suppress("DEPRECATION")
-            startActivityAndCollapse(intent)
+            startLegacyTileActivity(intent)
         }
+    }
+
+    // Legacy pre-API 34 fallback; API 34+ uses PendingIntent above.
+    @Suppress("DEPRECATION")
+    @SuppressLint("StartActivityAndCollapseDeprecated")
+    private fun startLegacyTileActivity(intent: Intent) {
+        startActivityAndCollapse(intent)
     }
 
     companion object {
