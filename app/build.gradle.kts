@@ -148,6 +148,7 @@ spotless {
                 "ktlint_function_naming_ignore_when_annotated_with" to "Composable",
                 "ktlint_standard_backing-property-naming" to "disabled",
                 "ktlint_standard_multiline-expression-wrapping" to "disabled",
+                "ktlint_standard_function-expression-body" to "disabled",
             ),
         )
     }

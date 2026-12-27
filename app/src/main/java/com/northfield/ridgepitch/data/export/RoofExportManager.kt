@@ -14,12 +14,12 @@ import com.northfield.ridgepitch.domain.RegionalRates
 import com.northfield.ridgepitch.domain.RoofTakeoffEngine
 import com.northfield.ridgepitch.domain.RoofTakeoffResult
 import com.northfield.ridgepitch.domain.ShingleSpec
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.withContext
 import java.io.File
 import java.io.FileOutputStream
 import java.util.Locale
 import kotlin.math.roundToInt
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 
 class RoofExportManager(context: Context) {
 
