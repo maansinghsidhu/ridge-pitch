@@ -56,10 +56,8 @@ class RoofExportManager(context: Context) {
                     val read = input.read(buffer)
                     if (read == -1) break
                     total += read
-                    if (total > maxAllowed) {
-                        throw IllegalArgumentException(
-                            "Backup exceeds ${maxAllowed / 1024} KB limit.",
-                        )
+                    require(total <= maxAllowed) {
+                        "Backup exceeds ${maxAllowed / 1024} KB limit."
                     }
                     out.write(buffer, 0, read)
                 }
