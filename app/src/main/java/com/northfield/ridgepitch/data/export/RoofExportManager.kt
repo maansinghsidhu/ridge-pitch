@@ -70,6 +70,46 @@ class RoofExportManager(context: Context) {
         val page = document.startPage(pageInfo)
         val canvas = page.canvas
 
+        drawProposalHeader(canvas)
+
+        val bodyBoldPaint = Paint().apply {
+            color = 0xFF18191C.toInt()
+            textSize = 13f
+            typeface = Typeface.create(Typeface.SANS_SERIF, Typeface.BOLD)
+            isAntiAlias = true
+        }
+        val bodyPaint = Paint().apply {
+            color = 0xFF33363B.toInt()
+            textSize = 11f
+            isAntiAlias = true
+        }
+        val monoPaint = Paint().apply {
+            color = 0xFF18191C.toInt()
+            textSize = 11f
+            typeface = Typeface.MONOSPACE
+            isAntiAlias = true
+        }
+
+        var y = 132f
+        canvas.drawText("Project: $jobTitle", 36f, y, bodyBoldPaint)
+        y += 18f
+        val clientText = clientName.ifBlank { "Homeowner" }
+        val addrText = address.ifBlank { "On-Site Inspection" }
+        canvas.drawText("Client: $clientText  |  Address: $addrText", 36f, y, bodyPaint)
+        y += 26f
+
+        y = drawTakeoffSection(canvas, y, shingleSpec, takeoff, bodyBoldPaint, bodyPaint, monoPaint)
+        drawProposalTiers(canvas, y, rates, comparison, bodyBoldPaint, bodyPaint, monoPaint)
+
+        document.finishPage(page)
+        FileOutputStream(outFile).use { stream ->
+            document.writeTo(stream)
+        }
+        document.close()
+        outFile
+    }
+
+    private fun drawProposalHeader(canvas: android.graphics.Canvas) {
         val headerPaint = Paint().apply {
             color = 0xFF141518.toInt()
             style = Paint.Style.FILL
@@ -89,48 +129,28 @@ class RoofExportManager(context: Context) {
             textSize = 11f
             isAntiAlias = true
         }
-        val bodyBoldPaint = Paint().apply {
-            color = 0xFF18191C.toInt()
-            textSize = 13f
-            typeface = Typeface.create(Typeface.SANS_SERIF, Typeface.BOLD)
-            isAntiAlias = true
-        }
-        val bodyPaint = Paint().apply {
-            color = 0xFF33363B.toInt()
-            textSize = 11f
-            isAntiAlias = true
-        }
-        val monoPaint = Paint().apply {
-            color = 0xFF18191C.toInt()
-            textSize = 11f
-            typeface = Typeface.MONOSPACE
-            isAntiAlias = true
-        }
-
         canvas.drawRect(0f, 0f, 612f, 96f, headerPaint)
         canvas.drawRect(0f, 96f, 612f, 102f, accentPaint)
         canvas.drawText("RIDGEPITCH ROOFING PROPOSAL", 36f, 44f, titlePaint)
         canvas.drawText("Northfield Software LTD • High-Altitude Slate & Copper Estimate", 36f, 68f, subHeaderPaint)
+    }
 
-        var y = 132f
-        canvas.drawText("Project: $jobTitle", 36f, y, bodyBoldPaint)
-        y += 18f
-        val clientText = clientName.ifBlank { "Homeowner" }
-        val addrText = address.ifBlank { "On-Site Inspection" }
-        canvas.drawText("Client: $clientText  |  Address: $addrText", 36f, y, bodyPaint)
-        y += 26f
-
+    private fun drawTakeoffSection(
+        canvas: android.graphics.Canvas,
+        startY: Float,
+        shingleSpec: ShingleSpec,
+        takeoff: RoofTakeoffResult,
+        bodyBoldPaint: Paint,
+        bodyPaint: Paint,
+        monoPaint: Paint,
+    ): Float {
+        var y = startY
         canvas.drawText("ROOF GEOMETRY & MATERIAL TAKEOFF", 36f, y, bodyBoldPaint)
         y += 18f
         val pitchStr = RoofTakeoffEngine.formatRise(takeoff.primaryPitchRise)
         val degStr = RoofTakeoffEngine.formatOneDecimal(takeoff.primarySlopeDegrees)
         val multStr = RoofTakeoffEngine.formatThreeDecimals(takeoff.weightedPitchMultiplier)
-        canvas.drawText(
-            "Primary Pitch: $pitchStr/12 ($degStr deg, x$multStr)",
-            36f,
-            y,
-            monoPaint,
-        )
+        canvas.drawText("Primary Pitch: $pitchStr/12 ($degStr deg, x$multStr)", 36f, y, monoPaint)
         y += 16f
         val slopedAreaStr = "${takeoff.totalSlopedSqFt.roundToInt()} sq ft"
         val grossSqStr = RoofTakeoffEngine.formatTwoDecimals(takeoff.grossSquares)
@@ -168,8 +188,19 @@ class RoofExportManager(context: Context) {
             y,
             bodyPaint,
         )
-        y += 30f
+        return y + 30f
+    }
 
+    private fun drawProposalTiers(
+        canvas: android.graphics.Canvas,
+        startY: Float,
+        rates: RegionalRates,
+        comparison: ProposalComparison,
+        bodyBoldPaint: Paint,
+        bodyPaint: Paint,
+        monoPaint: Paint,
+    ) {
+        var y = startY
         canvas.drawText("GOOD / BETTER / BEST SHINGLE TIER COMPARISON", 36f, y, bodyBoldPaint)
         y += 18f
         val tiers = listOf(
@@ -188,15 +219,9 @@ class RoofExportManager(context: Context) {
                 est.tearOffAndDisposalCost,
                 est.clientTotalPrice,
             )
-            canvas.drawText(
-                tierSummary,
-                44f,
-                y,
-                monoPaint,
-            )
+            canvas.drawText(tierSummary, 44f, y, monoPaint)
             y += 22f
         }
-
         y += 16f
         canvas.drawText(
             "Includes ${rates.tearOffLayers}-layer tear-off, dump ($${rates.disposalFlatFee.roundToInt()}), " +
@@ -205,13 +230,6 @@ class RoofExportManager(context: Context) {
             y,
             bodyPaint,
         )
-
-        document.finishPage(page)
-        FileOutputStream(outFile).use { stream ->
-            document.writeTo(stream)
-        }
-        document.close()
-        outFile
     }
 
     fun buildShareFileIntent(file: File, mimeType: String, subject: String): Intent {
