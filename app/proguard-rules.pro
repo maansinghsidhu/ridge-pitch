@@ -16,6 +16,7 @@
 -keepclasseswithmembers class com.northfield.ridgepitch.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
+-keep @kotlinx.serialization.Serializable enum com.northfield.ridgepitch.** { *; }
 
 # Room Entities & Database
 -keep class * extends androidx.room.RoomDatabase

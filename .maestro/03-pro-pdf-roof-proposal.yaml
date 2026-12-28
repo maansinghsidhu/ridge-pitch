@@ -1,0 +1,58 @@
+appId: com.northfield.ridgepitch
+---
+- launchApp:
+    clearState: false
+- tapOn:
+    id: "nav_tab_sync"
+- tapOn:
+    id: "btn_open_paywall"
+- assertVisible:
+    id: "sheet_paywall"
+- scrollUntilVisible:
+    element:
+      id: "switch_debug_pro_preview"
+    direction: DOWN
+- tapOn:
+    id: "switch_debug_pro_preview"
+- tapOn:
+    id: "btn_dismiss_paywall"
+- takeScreenshot: "03-pro-unlocked"
+- tapOn:
+    id: "nav_tab_facets"
+- tapOn:
+    id: "btn_ai_spec_parser"
+- assertVisible:
+    id: "sheet_ai_parser"
+- tapOn:
+    id: "btn_ai_sample_analyze"
+- extendedWaitUntil:
+    visible:
+      id: "btn_apply_ai_spec"
+    timeout: 5000
+- tapOn:
+    id: "btn_apply_ai_spec"
+- tapOn:
+    id: "nav_tab_jobs"
+- scrollUntilVisible:
+    element:
+      id: "card_tier_best"
+    direction: DOWN
+- assertVisible:
+    id: "card_tier_good"
+- assertVisible:
+    id: "card_tier_better"
+- assertVisible:
+    id: "card_tier_best"
+- scrollUntilVisible:
+    element:
+      id: "btn_save_job"
+    direction: UP
+- tapOn:
+    id: "btn_save_job"
+- tapOn:
+    id: "btn_edit_rates"
+- assertVisible:
+    id: "dialog_regional_rates"
+- tapOn:
+    id: "btn_save_rates"
+- takeScreenshot: "03-pro-pdf-roof-proposal"

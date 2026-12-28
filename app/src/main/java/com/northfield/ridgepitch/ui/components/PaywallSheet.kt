@@ -1,6 +1,8 @@
 package com.northfield.ridgepitch.ui.components
 
 import android.app.Activity
+import android.content.Context
+import android.content.ContextWrapper
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -54,7 +56,7 @@ fun PaywallSheet(
     onDismiss: () -> Unit,
 ) {
     val context = LocalContext.current
-    val activity = context as? Activity
+    val activity = context.findActivity()
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
 
     ModalBottomSheet(
@@ -149,6 +151,16 @@ fun PaywallSheet(
                     text = stringResource(R.string.billing_pending_notice),
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.primary,
+                )
+            }
+
+            billingState.lastBillingMessage?.let { billingMsg ->
+                Spacer(modifier = Modifier.height(8.dp))
+                Text(
+                    text = billingMsg,
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.primary,
+                    modifier = Modifier.testTag("text_billing_status"),
                 )
             }
 
@@ -262,4 +274,10 @@ private fun SkuOptionCard(
             }
         }
     }
+}
+
+tailrec fun Context.findActivity(): Activity? = when (this) {
+    is Activity -> this
+    is ContextWrapper -> baseContext.findActivity()
+    else -> null
 }

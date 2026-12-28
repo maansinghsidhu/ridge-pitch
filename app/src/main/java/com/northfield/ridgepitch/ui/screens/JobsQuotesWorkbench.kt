@@ -8,6 +8,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -142,7 +143,7 @@ fun JobsQuotesWorkbench(
                             onClick = { if (isPro) onOpenRatesEditor() else onOpenPaywall() },
                             modifier = Modifier
                                 .weight(1f)
-                                .height(48.dp)
+                                .heightIn(min = 48.dp)
                                 .testTag("btn_edit_rates"),
                         ) {
                             Icon(Icons.Outlined.Tune, contentDescription = null)
@@ -153,7 +154,6 @@ fun JobsQuotesWorkbench(
                                 } else {
                                     stringResource(R.string.action_rates_pro)
                                 },
-                                maxLines = 1,
                             )
                         }
                     }
@@ -180,6 +180,7 @@ fun JobsQuotesWorkbench(
                         Text(
                             text = stringResource(R.string.section_good_better_best),
                             style = MaterialTheme.typography.titleLarge,
+                            modifier = Modifier.weight(1f),
                         )
                         Text(
                             text = if (comparison.steepSlopeApplied) {

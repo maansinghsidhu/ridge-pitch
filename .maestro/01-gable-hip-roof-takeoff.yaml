@@ -1,0 +1,42 @@
+appId: com.northfield.ridgepitch
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "text_active_pitch_readout"
+- assertVisible:
+    id: "text_pitch_multiplier"
+- scrollUntilVisible:
+    element:
+      id: "preset_hip_estate"
+    direction: DOWN
+- tapOn:
+    id: "preset_hip_estate"
+- scrollUntilVisible:
+    element:
+      id: "text_active_pitch_readout"
+    direction: UP
+- assertVisible:
+    text: "7/12.*"
+- tapOn:
+    id: "chip_pitch_10"
+- assertVisible:
+    text: "10/12.*"
+- tapOn:
+    id: "btn_open_camera_reticle"
+- assertVisible:
+    id: "dialog_camera_reticle"
+- assertVisible:
+    id: "text_reticle_pitch"
+- tapOn:
+    id: "btn_lock_sighted_pitch"
+- assertNotVisible:
+    id: "dialog_camera_reticle"
+- takeScreenshot: "01-gable-hip-protractor"
+- tapOn:
+    id: "nav_tab_takeoff"
+- assertVisible:
+    id: "text_gross_squares"
+- assertVisible:
+    id: "text_field_bundles"
+- takeScreenshot: "01-gable-hip-takeoff"
